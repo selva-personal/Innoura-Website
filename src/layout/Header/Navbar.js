@@ -82,15 +82,13 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             <ul className="nav col-12 col-md-auto justify-content-center main-menu">
               <li className="nav-item dropdown">
                 <a
-                  className="nav-link dropdown-toggle"
-                  href="#"
-                  role="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
+                  className="nav-link"
                 >
+                  <Link href="">
                   Home
+                  </Link>
                 </a>
-                <div className="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
+                {/* <div className="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
                   <div className="dropdown-grid rounded-custom width-full">
                     <div className="dropdown-grid-item">
                       <h6 className="drop-heading">Different Home</h6>
@@ -129,25 +127,21 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                       ))}
                     </div>
                   </div>
-                </div>
+                </div> */}
               </li>
-              <li>
-                <Link href="about-us">
-                  <a className="nav-link">About</a>
-                </Link>
-              </li>
+             
               <li>
                 <Link href="services">
                   <a className="nav-link">Services</a>
                 </Link>
               </li>
-
               <li>
-                <Link href="pricing">
-                  <a className="nav-link">Pricing</a>
+                <Link href="blogs">
+                  <a className="nav-link">Blogs</a>
                 </Link>
               </li>
-              <li className="nav-item dropdown">
+            
+              {/* <li className="nav-item dropdown">
                 <a
                   className="nav-link dropdown-toggle"
                   href="#"
@@ -191,21 +185,24 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                     </div>
                   </div>
                 </div>
+              </li> */}
+              <li>
+                <Link href="about-us">
+                  <a className="nav-link">About</a>
+                </Link>
               </li>
             </ul>
           </div>
 
           <div className="action-btns text-end me-5 me-lg-0 d-none d-md-block d-lg-block">
-            <Link href="login">
-              <a className="btn btn-link text-decoration-none me-2">Sign In</a>
-            </Link>
-            <Link href="request-demo">
+          
+            <Link href="contact-us">
               <a
                 className={
                   insurance ? 'ins-btn ins-primary-btn' : 'btn btn-primary'
                 }
               >
-                Get Started
+               Contact Us
               </a>
             </Link>
           </div>
