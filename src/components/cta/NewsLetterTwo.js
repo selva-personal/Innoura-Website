@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 export default function NewsLetterTwo() {
   return (
@@ -9,16 +9,14 @@ export default function NewsLetterTwo() {
             <div className="col-lg-6 col-md-12">
               <div className="digi-newsletter">
                 <div>
-                  <span className="span-arrow text-pink">
-                    Best Yout website
-                  </span>
-                  <img src="/arro-right.svg" alt="arrow" />
+                  <span className="span-arrow text-pink"></span>
+                  {/* <img src="/arro-right.svg" alt="arrow" /> */}
                 </div>
-                <h2>Test your Website for Free with Quiety</h2>
+                <h2>Test your Website for Free with Innoura</h2>
                 <p>
-                  Intrinsicly cultivate user-centric collaboration and
-                  idea-sharing after value-added processes repurpose unique
-                  models and global schemas.
+                  Boost tool performance through algorithm optimization and
+                  minimizing resource consumption, while leveraging parallel
+                  processing techniques.
                 </p>
                 <form className="mt-4">
                   <div className="position-relative digi-news-form">
