@@ -69,7 +69,7 @@ const ServiceOne = ({ bgDark }) => {
                           bgDark ? "text-warning" : "text-primary"
                         }`}
                       />
-                      High-converting
+                      High-converting 
                     </li>
                     <li className="py-1">
                       <FaCheckCircle

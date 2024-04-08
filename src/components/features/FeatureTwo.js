@@ -5,7 +5,7 @@ import SectionTitle from "../common/SectionTitle";
 
 const FeatureTwo = ({ cardDark }) => {
   return (
-    <>
+  
       <section
         className={`feature-section ptb-120 ${
           cardDark ? "bg-dark" : "bg-light"
@@ -216,7 +216,7 @@ const FeatureTwo = ({ cardDark }) => {
           </div>
         </div>
       </section>
-    </>
+  
   );
 };
 

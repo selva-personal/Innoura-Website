@@ -56,7 +56,7 @@ const PageHeader = ({ title, desc, integration, blogtags }) => {
                 blogtags ? 'justify-content-center text-center' : ''
               }`}
             >
-              <div className="col-lg-8 col-md-12">
+              <div className="col-lg-12  col-md-12" style={{textAlign:"center"}}>
                 <h1 className="display-5 fw-bold">{title}</h1>
                 <p className="lead">{desc}</p>
               </div>
