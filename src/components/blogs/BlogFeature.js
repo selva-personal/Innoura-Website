@@ -9,7 +9,7 @@ const BlogFeature = () => {
   return (
     <section className="masonary-blog-section ptb-120">
       <div className="container">
-        <div className="row">
+        {/* <div className="row">
           <div className="col-lg-6 col-md-12">
             <div className="single-article feature-article rounded-custom my-3">
               <Link href="/blog-single">
@@ -122,7 +122,7 @@ const BlogFeature = () => {
               </div>
             </div>
           </div>
-        </div>
+        </div> */}
         <div className="row">
           {blogFeatureData.map((blog, i) => (
             <div key={i + 1} className="col-lg-4 col-md-6">
@@ -154,8 +154,16 @@ const BlogFeature = () => {
                     </a>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
+                  <Link href="/blog-single">
+                    <a>
+                      <h2 className="h5 article-title limit-2-line-text">
+                       Learn More 
+                      </h2>
+                    </a>
+                  </Link>
+         
 
-                  <a href="#!">
+                  {/* <a href="#!">
                     <div className="d-flex align-items-center pt-4">
                       <div className="avatar">
                         <img
@@ -172,14 +180,14 @@ const BlogFeature = () => {
                         </span>
                       </div>
                     </div>
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="row justify-content-center align-items-center mt-5">
+        {/* <div className="row justify-content-center align-items-center mt-5">
           <div className="col-auto my-1">
             <a href="#!" className="btn btn-soft-primary btn-sm">
               Previous
@@ -211,7 +219,7 @@ const BlogFeature = () => {
               Next
             </a>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );
