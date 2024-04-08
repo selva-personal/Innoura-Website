@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 export default function DigiWhyChoose() {
   return (
@@ -34,12 +34,17 @@ export default function DigiWhyChoose() {
               </div>
               <h2>Why Working With Us?</h2>
               <p>
-                Compellingly orchestrate resource sucking leadership skills
+                {/* Compellingly orchestrate resource sucking leadership skills
                 without collaborative technology. Holisticly pontificate
                 resource maximizing imperatives after world-class Globally
                 communicate effective schemas without low-risk materials.
                 Interactively transition tactical fabricate corporate
-                meta-services .
+                meta-services . */}
+                Enhance performance testing with early defect detection, unified
+                team, flexible operations, metrics-driven governance. Boost
+                revenue, productivity, uptime, and competitive edge. Deliver
+                zero-defect systems, accelerate user experience, and streamline
+                time-to-market.
               </p>
               <div>
                 <ul className="list-unstyled mb-0 mt-5">
