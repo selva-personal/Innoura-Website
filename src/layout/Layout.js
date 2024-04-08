@@ -11,8 +11,8 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
       <Head>
         <title>
           {title
-            ? `Quiety | ${title}`
-            : "Quiety - Next Js Software & IT Solutions React Template"}
+            ? `Innoura | ${title}`
+            : "Innoura Website"}
         </title>
         {desc && <meta name="description" content={desc} />}
         <link rel="icon" href="/favicon.png" />

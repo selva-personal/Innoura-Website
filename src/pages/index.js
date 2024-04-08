@@ -10,21 +10,23 @@ import TestimonialOne from "@components/testimonial/TestimonialOne";
 import WorkProcessOne from "@components/workprocess/WorkProcessOne";
 import HeroSectionOne from "@components/hero-section/HeroSectionOne";
 import FeatureImgContentOne from "@components/feature-img-content/FeatureImgContentOne";
+import DigitalMarketing from "./digital-marketing";
 
 export default function Home() {
   return (
-    <Layout>
-      <Navbar navDark />
-      <HeroSectionOne />
-      <FeatureOne />
-      <FeatureImgContentOne />
-      <TestimonialOne darkBg />
-      <WorkProcessOne />
-      <PricingOne header="true" />
-      <FaqOne />
-      <IntegrationOne />
-      <SupportOne />
-      <Footer footerGradient />
-    </Layout>
+    // <Layout>
+    //   <Navbar navDark />
+    //   <HeroSectionOne />
+    //   <FeatureOne />
+    //   <FeatureImgContentOne />
+    //   <TestimonialOne darkBg />
+    //   <WorkProcessOne />
+    //   <PricingOne header="true" />
+    //   <FaqOne />
+    //   <IntegrationOne />
+    //   <SupportOne />
+    //   <Footer footerGradient />
+    // </Layout>
+    <DigitalMarketing />
   );
 }
