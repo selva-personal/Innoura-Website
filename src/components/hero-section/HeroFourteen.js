@@ -18,32 +18,31 @@ export default function HeroFourteen() {
           <div className="col-lg-5 col-md-6">
             <div className="digi-hero-text mt-5 mt-lg-0">
               <div>
-                <span className="span-arrow">Best Digital Agency</span>
-                <img src="/arro-right.svg" alt="arrow" />
+                {/* <span className="span-arrow">Best Digital Agency</span> */}
+                {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h1 className="display-5 fw-bold mb-3">
-                We Are the
-                <span className="text-orange fw-bold"> Brilliants </span>
-                in Terms of digital Marketing
+              We help in identifying your system performance bottlenecks
+                {/* <span className="text-orange fw-bold"> Brilliants </span> */}
+               
               </h1>
               <p className="m-0">
-                End-to-end payments and financial management in a single
-                solution. Meet the right platform to help realize.
+              Complete performance Engineering, Testing Solutions and Securtiy testing
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
                 <Link href="/contact-us">
                   <a className="btn rounded-pill bg-orange me-3">
-                    Download Now
+                    Contact Us
                   </a>
                 </Link>
-                <a
+                {/* <a
                   href="#!"
                   onClick={() => setOpen(true)}
                   type="button"
                   className="text-decoration-none popup-youtube d-inline-flex align-items-center watch-now-btn mt-3 mt-lg-0 mt-md-0"
                 >
                   <FiPlay className="me-2 text-dark fs-xl" /> How It Works
-                </a>
+                </a> */}
               </div>
             </div>
           </div>

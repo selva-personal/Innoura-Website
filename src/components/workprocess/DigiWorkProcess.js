@@ -1,5 +1,5 @@
-import React from 'react';
-import Link from 'next/link';
+import React from "react";
+import Link from "next/link";
 
 export default function DigiWorkProcess() {
   return (
@@ -13,20 +13,18 @@ export default function DigiWorkProcess() {
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div>
               <h2>
-                Our Bulletproof Prcess to win on
-                <span className="text-orange">Social Media</span>
+                Our Solution for Cost-Effective Performance Defect Prevention
+                {/* <span className="text-orange">Social Media</span> */}
               </h2>
               <p>
-                Compellingly orchestrate resource sucking leadership skills
-                without collaborative technology. Holisticly pontificate
-                resource maximizing imperatives after world-class Globally
-                communicate effective schemas without low-risk materials.
-                Interactively transition tactical fabricate corporate
-                meta-services.
+                Our bullet proof process: Preventing performance defects is
+                cheaper than fixing them. However, identifying and reproducing
+                bottlenecks in advance can be challenging, leading to costly
+                repercussions in terms of time and resources.
               </p>
               <Link href="/request-for-demo">
                 <a className="btn rounded-pill bg-orange mt-3">
-                  {' '}
+                  {" "}
                   Request a Quoate
                 </a>
               </Link>
@@ -45,11 +43,11 @@ export default function DigiWorkProcess() {
                       />
                     </div>
                     <div>
-                      <span className="text-orange fw-bold">Step 1</span>
-                      <h6>Social Media Content Plan</h6>
+                      {/* <span className="text-orange fw-bold">Step 1</span> */}
+                      <h6>Costly Performance Defects</h6>
                       <p className="m-0">
-                        Compellingly orchestrate resource sucking leadership
-                        skills without collaborative technology.
+                        Most performance defects end up costing more than it
+                        would have cost to prevent them.
                       </p>
                     </div>
                   </li>
@@ -62,11 +60,11 @@ export default function DigiWorkProcess() {
                       />
                     </div>
                     <div>
-                      <span className="text-orange fw-bold">Step 2</span>
-                      <h6>Publishing & Execution</h6>
+                      {/* <span className="text-orange fw-bold">Step 2</span> */}
+                      <h6>Anticipating Bottlenecks Proactively</h6>
                       <p className="m-0">
-                        Compellingly orchestrate resource sucking leadership
-                        skills without collaborative technology.
+                        Identifying and reproducing these bottleneck beforehand
+                        becomes a huge task.
                       </p>
                     </div>
                   </li>
@@ -79,11 +77,12 @@ export default function DigiWorkProcess() {
                       />
                     </div>
                     <div>
-                      <span className="text-orange fw-bold">Step 3</span>
-                      <h6>Measure & Scale</h6>
+                      {/* <span className="text-orange fw-bold">Step 3</span> */}
+                      <h6>Impact of Defects</h6>
                       <p className="m-0">
-                        Compellingly orchestrate resource sucking leadership
-                        skills without collaborative technology.
+                        Defects are expensive when they occur, both the direct
+                        costs of fixing the defects and the indirect costs
+                        because of lost business, and lost development time.
                       </p>
                     </div>
                   </li>
