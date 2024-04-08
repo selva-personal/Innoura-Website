@@ -135,13 +135,13 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Automated Reports</h3>
+                  <h3 className="h5">Performance testing</h3>
                   <p className="mb-0">
                     Synergistically pursue accurate initiatives without
                     economically imperatives.
                   </p>
                 </div>
-                <Link href="/service-single">
+                <Link href="/perforamance-testing-services">
                   <a className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
@@ -163,13 +163,13 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">User Journey Flow</h3>
+                  <h3 className="h5">Continuous profiling</h3>
                   <p className="mb-0">
                     Quickly productize prospective value before collaborative
                     benefits.
                   </p>
                 </div>
-                <Link href="/service-single">
+                <Link href="/continuous-profiling-services">
                   <a className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
@@ -191,13 +191,13 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Compare A/B Testing</h3>
+                  <h3 className="h5">Gc log analyzer</h3>
                   <p className="mb-0">
                     Credibly disintermediate functional processes for team
                     driven action.
                   </p>
                 </div>
-                <Link href="/service-single">
+                <Link href="/gc-log-analyzer-services">
                   <a className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
@@ -219,13 +219,13 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Easy Customization</h3>
+                  <h3 className="h5">Deep profiling solution</h3>
                   <p className="mb-0">
                     Dynamically develop ubiquitous opportunities whereas
                     relationships.
                   </p>
                 </div>
-                <Link href="/service-single">
+                <Link href="/deep-profiling-services">
                   <a className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
