@@ -14,19 +14,7 @@ import DigitalMarketing from "./digital-marketing";
 
 export default function Home() {
   return (
-    // <Layout>
-    //   <Navbar navDark />
-    //   <HeroSectionOne />
-    //   <FeatureOne />
-    //   <FeatureImgContentOne />
-    //   <TestimonialOne darkBg />
-    //   <WorkProcessOne />
-    //   <PricingOne header="true" />
-    //   <FaqOne />
-    //   <IntegrationOne />
-    //   <SupportOne />
-    //   <Footer footerGradient />
-    // </Layout>
+   
     <DigitalMarketing />
   );
 }
