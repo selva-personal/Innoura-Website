@@ -154,7 +154,7 @@ const BlogFeature = () => {
                     </a>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
-                  <Link href="/blog-single">
+                  <Link href={`/${blog.path}`}>
                     <a>
                       <h2 className="h5 article-title limit-2-line-text">
                        Learn More 

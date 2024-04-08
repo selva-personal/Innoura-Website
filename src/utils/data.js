@@ -899,7 +899,7 @@ const ourTeam = [
 //blog data
 const blogFeatureData = [
   {
-    image: "/blog/blog-1.jpg",
+    image: "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
     type: "Design",
     header: "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
@@ -907,9 +907,10 @@ const blogFeatureData = [
     author: "Jane Martin",
     data: "April 24, 2021",
     class: "bg-warning-soft",
+    path:"unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing"
   },
   {
-    image: "/blog/blog-2.jpg",
+    image: "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
     type: "Customer",
     header: "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
@@ -917,9 +918,10 @@ const blogFeatureData = [
     author: "Veronica P. Byrd",
     data: "April 24, 2021",
     class: "bg-primary-soft",
+    path:"comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools"
   },
   {
-    image: "/blog/blog-3.jpg",
+    image: "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
     type: "Development",
     header: "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
@@ -927,27 +929,29 @@ const blogFeatureData = [
     author: "Martin Gilbert",
     data: "May 20, 2021",
     class: "bg-danger-soft",
-    path:""
+    path:"software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"
   },
   {
-    image: "/blog/blog-4.jpg",
+    image: "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
     type: "Marketing",
-    header: "Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
+    header: "Evaluating Software Health: The Role of Performance Testing Techniques",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
     profilePic: "/testimonial/4.jpg",
     author: "Raymond H. Martin",
     data: "June 10, 2021",
     class: "bg-primary-soft",
+    path:"evaluating-software-health-the-role-of-performance-testing-techniques"
   },
   {
-    image: "/blog/blog-5.jpg",
+    image: "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
     type: "UI/UX",
-    header: "Evaluating Software Health: The Role of Performance Testing Techniques",
+    header: "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
     profilePic: "/testimonial/5.jpg",
     author: "Luthar Martin",
     data: "July 24, 2021",
     class: "bg-warning-soft",
+    path:"maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics"
   },
   
 ];
