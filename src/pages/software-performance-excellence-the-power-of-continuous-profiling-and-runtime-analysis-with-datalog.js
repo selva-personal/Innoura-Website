@@ -3,6 +3,7 @@ import Layout from "@layout/Layout";
 import Footer from "@layout/Footer/Footer";
 import Navbar from "@layout/Header/Navbar";
 import PageHeader from "@components/common/PageHeader";
+import Circle from "@components/common/Circle";
 
 const SoftwarePerformanceExcellence = () => {
   return (
@@ -95,7 +96,8 @@ const SoftwarePerformanceExcellence = () => {
                   <div className="mt-3">
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>1. </b>
+                      <Circle textColor={"text-primary"} />
+
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>Real-Time Metrics Collection:</b> Datadog constantly
@@ -107,7 +109,7 @@ const SoftwarePerformanceExcellence = () => {
                     </div>
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>2. </b>
+                      <Circle textColor={"text-primary"} />
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>Customizable Dashboards:</b> Datadog gives
@@ -119,7 +121,8 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>3. </b>
+                      <Circle textColor={"text-primary"} />
+
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>Intelligent Alerting: </b> Datadog's alerting
@@ -132,7 +135,8 @@ const SoftwarePerformanceExcellence = () => {
                     </div>
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>4. </b>
+                      <Circle textColor={"text-primary"} />
+
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>
@@ -146,7 +150,8 @@ const SoftwarePerformanceExcellence = () => {
                     </div>
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>5. </b>
+                      <Circle textColor={"text-primary"} />
+
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>Anomaly Detection: </b> Datadog employs device
@@ -157,7 +162,8 @@ const SoftwarePerformanceExcellence = () => {
                     </div>
                     <div style={{ display: "flex" }}>
                       <p>
-                        <b>6. </b>
+                      <Circle textColor={"text-primary"} />
+
                       </p>
                       <p style={{ textAlign: "justify" }}>
                         <b>Trace Analytics: </b> Datadog's trace analytics
@@ -179,7 +185,7 @@ const SoftwarePerformanceExcellence = () => {
                   <div className="mt-3">
                     <div>
                       <p>
-                        <b>1. Early Detection of Performance Issues: </b>
+                        <b>1. Early Detection of Performance Issues </b>
                         <p style={{ textAlign: "justify" }}> 
                         Datadog constantly collects and aggregates overall
                         performance metrics from throughout the complete
@@ -193,7 +199,7 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div>
                       <p>
-                        <b>2. Improved Resource Utilization: </b>
+                        <b>2. Improved Resource Utilization </b>
                         <p style={{ textAlign: "justify" }}>
                         By figuring out regions of code that eat immoderate CPU,
                         reminiscence, or different assets, companies can
@@ -207,7 +213,7 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div>
                       <p>
-                        <b>3. Enhanced User Experience: </b>
+                        <b>3. Enhanced User Experience </b>
                         <p style={{ textAlign: "justify" }}> 
                         Datadog constantly collects and aggregates overall
                         performance metrics from throughout the complete
@@ -221,7 +227,7 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div>
                       <p>
-                        <b>4. Data-Driven Decision Making: </b>
+                        <b>4. Data-Driven Decision Making </b>
                         <p style={{ textAlign: "justify" }}>
                         With get right of entry to to real-time runtime
                         evaluation data, corporations can make knowledgeable
@@ -234,7 +240,7 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div>
                       <p>
-                        <b>5. Faster Time to Resolution: </b>
+                        <b>5. Faster Time to Resolution </b>
                         <p style={{ textAlign: "justify" }}>
                         Continuous profiling permits companies to fast diagnose
                         and troubleshoot overall performance problems,
@@ -247,7 +253,7 @@ const SoftwarePerformanceExcellence = () => {
 
                     <div>
                       <p>
-                        <b>6. Continuous Improvement: </b>
+                        <b>6. Continuous Improvement </b>
                         <p style={{ textAlign: "justify" }}>
                         By incorporating non-stop profiling into their
                         development techniques, companies foster a way of life
