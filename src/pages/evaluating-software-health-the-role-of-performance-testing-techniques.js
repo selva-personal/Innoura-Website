@@ -18,7 +18,7 @@ const Blog5 = (bgDark) => {
         <div className="container" style={{textAlign:"justify"}}>
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src={"image"} alt="image" />
+              <img src="/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg" alt="image" style={{width:"100%"}} />
               <div className="blog-details-wrap">
                 <p>
                   {
@@ -305,7 +305,7 @@ const Blog5 = (bgDark) => {
         </div>
       </section>
 
-      <Footer footerLight />
+      <Footer  />
     </Layout>
   );
 };

@@ -12,10 +12,10 @@ const UnveilingThePowerOfPerformanceTesting = () => {
       <PageHeader title="Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing" />
       <section className="blog-details ptb-120">
         <div className="container">
-          <div className="row justify-content-between">
-            <div className="col-lg-12 pe-5">
-              <img src={"/public/blog/business-chart-visual-graphics-report-concept.jpg"} alt="image" />
-              <div className="blog-details-wrap">
+          <div className="row justify-content-between ">
+            <div className="col-lg-12 pe-5 ">
+              <img src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg" alt="image" style={{width:"100%"}} />
+              <div className="blog-details-wrap mt-3">
                 <p style={{ textAlign: "justify" }}>
                   {
                     "In the fast-paced world of software development, delivering high-performing applications is non-negotiable. Users expect seamless experiences, lightning-fast response times, and uninterrupted functionality. To meet these demands, developers rely on performance testing, a critical process that evaluates a system's ability to perform under various conditions. Among the essential techniques within performance testing, stress testing takes center stage, pushing software to its limits to uncover weaknesses and enhance overall performance."
@@ -153,7 +153,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
         </div>
       </section>
 
-      <Footer footerLight />
+      <Footer  />
     </Layout>
   );
 };
