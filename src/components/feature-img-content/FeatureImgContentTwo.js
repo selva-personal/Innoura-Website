@@ -19,9 +19,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
               <h4 className="h5 text-primary">Our Values</h4>
               <h2>The Core Values that Drive Everything</h2>
               <p>
-                Quickly incubate functional channels with multidisciplinary
-                architectures. Authoritatively fabricate formulate exceptional
-                innovation.
+              Boost productivity, speed time-to-market, and ensure robust performance with streamlined engineering and governance.
               </p>
               <ul className="list-unstyled mt-5">
                 <li className="d-flex align-items-start mb-4">
@@ -31,10 +29,9 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Pixel Perfect Design</h3>
+                    <h3 className="h5">Improved Productivity</h3>
                     <p>
-                      Progressively foster enterprise-wide systems whereas
-                      equity invested web-readiness harness installed.
+                    Achieve up to 30% increase in productivity through accelerator tools, reduced performance testing cycles, and a streamlined engineering process.
                     </p>
                   </div>
                 </li>
@@ -45,11 +42,9 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Unique &amp; Minimal Design</h3>
+                    <h3 className="h5">Enhanced Performance and Time-to-Market</h3>
                     <p>
-                      Dramatically administrate progressive metrics without
-                      error-free globally simplify standardized engineer
-                      efficient strategic.
+                    Gain a competitive edge with faster time-to-market, optimized solutions for deployment, and continuous improvement for high-performing systems.
                     </p>
                   </div>
                 </li>
@@ -60,11 +55,10 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Efficiency & Accountability</h3>
+                    <h3 className="h5">Robust Performance Testing and Governance</h3>
                     <p>
-                      Objectively transition prospective collaboration and
-                      idea-sharing without focused maintain focused niche
-                      markets niches.
+                    Ensure optimized solutions with zero performance testing defects, early detection of issues, and a unified team approach to performance testing and engineering.
+
                     </p>
                   </div>
                 </li>
