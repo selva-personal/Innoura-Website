@@ -13,7 +13,7 @@ const Blogs = () => {
       <PageHeader
         title="Our Latest News and Blogs"
         desc="Completely integrate equity invested partnerships without revolutionary systems. Monotonectally network pandemic e-services via bricks-and-clicks information."
-        blogtags
+        // blogtags
       />
       <BlogFeature />
       <Footer />
