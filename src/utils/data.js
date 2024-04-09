@@ -896,69 +896,160 @@ const ourTeam = [
   },
 ];
 
-//blog data
-const blogFeatureData = [
+// FAQ
+
+export const faqQuestions = [
   {
-    image: "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
+    question: "What is Performance Testing and Why is it Important?",
+    answer:
+      "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+  },
+  {
+    question: "What are the Key Benefits of Performance Testing?",
+    answer:
+      "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
+  },
+  {
+    question:
+      "What Services Does Innoura Technologies Offer in Performance Testing?",
+    answer:
+      "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+  },
+  {
+    question:
+      " What is Continuous Profiling and How Does it Benefit Software Development?",
+    answer:
+      "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+  },
+  {
+    question:
+      "How Does Innoura GC Log Analyzer Assist in Identifying Performance Issues?",
+    answer:
+      "Innoura GC Log Analyzer helps visualize GC events, analyze memory usage, identify potential memory leaks, analyze pauses, and provide recommendations for optimization. It aids in identifying patterns and trends indicative of performance issues.",
+  },
+  {
+    question:
+      "What Solutions Does Innoura Technologies Provide for Deep Profiling?",
+    answer:
+      "Innoura Technologies offers memory profiling, thread profiling, network profiling, and database profiling solutions to address memory leaks, thread-related issues, slow network communication, and inefficient database queries.",
+  },
+];
+//blog data
+ const blogFeatureData = [
+  {
+    image:
+      "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
     type: "Design",
+
+    header:
+      "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
+    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+
     header: "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
+
     profilePic: "/testimonial/6.jpg",
     author: "Rasiga Elagovan",
     data: "March 20, 2024",
     class: "bg-warning-soft",
+
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+
     path:"unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
     readingTime:"2mins"
+
   },
   {
-    image: "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
+    image:
+      "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
     type: "Customer",
+
+    header:
+      "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
+    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
     header: "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
+
     profilePic: "/testimonial/1.jpg",
     author: "Rasiga Elagovan",
     data: "March 24, 2024",
     class: "bg-primary-soft",
+
+    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
+
     readingTime:"3mins",
     path:"comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools"
+
   },
   {
-    image: "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
+    image:
+      "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
     type: "Development",
+
+    header:
+      "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
+    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+
     header: "Maximizing Software Performance with Datadog's Continuous Profiling",
     info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
+
     profilePic: "/testimonial/3.jpg",
     author: "Rasiga Elagovan",
     data: "March 29, 2024",
     class: "bg-danger-soft",
+
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+
     readingTime:"3mins",
     path:"software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"
+
   },
   {
-    image: "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
+    image:
+      "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
     type: "Marketing",
+
+    header:
+      "Evaluating Software Health: The Role of Performance Testing Techniques",
+    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+
     header: "Maximizing Software Performance with Deep Profile Solutions",
     info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
+
     profilePic: "/testimonial/4.jpg",
     author: "Rasiga Elagovan",
     data: "April 1, 2024",
     class: "bg-primary-soft",
+
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+
     readingTime:"4mins",
     path:"evaluating-software-health-the-role-of-performance-testing-techniques"
+
   },
   {
-    image: "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
+    image:
+      "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
     type: "UI/UX",
+
+    header:
+      "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
+    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+
     header: "In software development, app health impacts user experience and operations.",
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
+
     profilePic: "/testimonial/5.jpg",
     author: "Rasiga Elagovan",
     data: "April 5, 2024",
     class: "bg-warning-soft",
+
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+
     readingTime:"2mins",
     path:"maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics"
+
   },
-  
 ];
 
 //career data
