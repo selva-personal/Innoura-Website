@@ -84,7 +84,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <a
                   className="nav-link"
                 >
-                  <Link href="">
+                  <Link href="/">
                   Home
                   </Link>
                 </a>
