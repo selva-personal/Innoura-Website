@@ -92,7 +92,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                   <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                     <div className="footer-single-col">
-                      <h3>Pages</h3>
+                      <h3>Address 1</h3>
                       <ul className="list-unstyled footer-nav-list mb-lg-0">
                         {footerPages.map((page, i) => (
                           <li key={i + 1}>
@@ -109,7 +109,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                   <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                     <div className="footer-single-col">
-                      <h3>Template</h3>
+                      <h3>Address 2</h3>
                       <ul className="list-unstyled footer-nav-list mb-lg-0">
                         {footerTemplate.map((template, i) => (
                           <li key={i + 1}>

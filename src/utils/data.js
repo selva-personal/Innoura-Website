@@ -192,7 +192,7 @@ const footerPrimaryPages = [
     href: "/",
   },
   {
-    title: "About Us",
+    title: "About ",
     href: "/about-us",
   },
   {
@@ -200,70 +200,70 @@ const footerPrimaryPages = [
     href: "/services",
   },
   {
-    title: "Career",
+    title: "Blogs",
     href: "/career",
   },
-  {
-    title: "Integrations",
-    href: "/integrations",
-  },
-  {
-    title: "Integrations Single",
-    href: "/integration-single",
-  },
+  // {
+  //   title: "Integrations",
+  //   href: "/integrations",
+  // },
+  // {
+  //   title: "Integrations Single",
+  //   href: "/integration-single",
+  // },
 ];
 
 const footerPages = [
-  {
-    title: "Pricing",
-    href: "/pricing",
-  },
-  {
-    title: "Blog",
-    href: "/blogs",
-  },
-  {
-    title: "Blog Details",
-    href: "/blog-single",
-  },
-  {
-    title: "Contact",
-    href: "/contact-us",
-  },
-  {
-    title: "Career Single",
-    href: "/career-single",
-  },
-  {
-    title: "Services Single",
-    href: "/single-service",
-  },
+  // {
+  //   title: "Pricing",
+  //   href: "/pricing",
+  // },
+  // {
+  //   title: "Blog",
+  //   href: "/blogs",
+  // },
+  // {
+  //   title: "Blog Details",
+  //   href: "/blog-single",
+  // },
+  // {
+  //   title: "Contact",
+  //   href: "/contact-us",
+  // },
+  // {
+  //   title: "Career Single",
+  //   href: "/career-single",
+  // },
+  // {
+  //   title: "Services Single",
+  //   href: "/single-service",
+  // },
 ];
 const footerTemplate = [
-  {
-    title: "Contact",
-    href: "/contact-us",
-  },
-  {
-    title: "Support",
-    href: "/help-center",
-  },
-  {
-    title: "Support Single",
-    href: "/help-center-single",
-  },
-  {
-    title: "Request for Demo",
-    href: "/request-demo",
-  },
-  {
-    title: "Coming Soon",
-    href: "/coming-soon",
-  },
-  {
-    title: "Career Single",
-    href: "/career-single",
-  },
+  // {
+  //   title: "Contact",
+  //   href: "/contact-us",
+  // },
+  // {
+  //   title: "Support",
+  //   href: "/help-center",
+  // },
+  // {
+  //   title: "Support Single",
+  //   href: "/help-center-single",
+  // },
+  // {
+  //   title: "Request for Demo",
+  //   href: "/request-demo",
+  // },
+  // {
+  //   title: "Coming Soon",
+  //   href: "/coming-soon",
+  // },
+  // {
+  //   title: "Career Single",
+  //   href: "/career-single",
+  // },
 ];
 
 //navbar data

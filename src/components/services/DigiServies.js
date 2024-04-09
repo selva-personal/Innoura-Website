@@ -25,7 +25,7 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-1.svg" alt="icon" />
-              <h3 className="h5">Performance testing</h3>
+              <h3 className="h5">Performance Testing</h3>
               <p>
               Cloud scaling boosts app scalability. Testing optimizes performance, removes bottlenecks.
               </p>
@@ -43,7 +43,7 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-2.svg" alt="icon" />
-              <h3 className="h5">Continuous profiling</h3>
+              <h3 className="h5">Continuous Profiling</h3>
               <p>
               Early issue spotting hastens market entry. Real-time monitoring, low-overhead sampling aid profiling.
               </p>
@@ -61,7 +61,7 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-3.svg" alt="icon" />
-              <h3 className="h5">Gc log analyzer</h3>
+              <h3 className="h5">GC Log Analyzer</h3>
               <p>
               Innoura GC Log Analyzer visualizes trends, memory, pauses, offers optimization advice.
               </p>
@@ -79,7 +79,7 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-4.svg" alt="icon" />
-              <h3 className="h5">Deep profiling solution</h3>
+              <h3 className="h5">Deep Profiling Solution</h3>
               <p>
               Memory profiling finds leaks, excessive usage. Thread profiling detects deadlocks, race conditions.
               </p>
