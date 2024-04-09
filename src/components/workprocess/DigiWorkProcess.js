@@ -13,11 +13,11 @@ export default function DigiWorkProcess() {
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div>
               <h2>
-                Our Solution for Cost-Effective Performance Defect Prevention
-                {/* <span className="text-orange">Social Media</span> */}
+                Our <span className="text-orange" style={{color:"#ff3951"}}>Solution</span>  for Cost-Effective Performance Defect Prevention
+                
               </h2>
               <p>
-                Our bullet proof process: Preventing performance defects is
+                Preventing performance defects is
                 cheaper than fixing them. However, identifying and reproducing
                 bottlenecks in advance can be challenging, leading to costly
                 repercussions in terms of time and resources.
@@ -37,7 +37,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center mb-3">
                     <div className="me-3">
                       <img
-                        src="/icons/st-1.png"
+                        src="/home-service/logo-1.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
@@ -54,7 +54,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center mb-3">
                     <div className="me-3">
                       <img
-                        src="/icons/st-2.png"
+                        src="/home-service/logo-2.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
@@ -71,7 +71,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center">
                     <div className="me-3">
                       <img
-                        src="/icons/st-3.png"
+                        src="/home-service/logo-3.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
@@ -80,9 +80,7 @@ export default function DigiWorkProcess() {
                       {/* <span className="text-orange fw-bold">Step 3</span> */}
                       <h6>Impact of Defects</h6>
                       <p className="m-0">
-                        Defects are expensive when they occur, both the direct
-                        costs of fixing the defects and the indirect costs
-                        because of lost business, and lost development time.
+                      Defects' expense includes direct fix costs and indirect losses from business and development time.
                       </p>
                     </div>
                   </li>

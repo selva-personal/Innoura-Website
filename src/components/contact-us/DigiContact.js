@@ -23,14 +23,14 @@ export default function DigiContact() {
                   <div className="bg-white contact-box mb-4 mb-md-0">
                     <img src="/icons/c-i-1.svg" alt="icon" />
                     <h4 className="h5">Email Address</h4>
-                    <p className="fw-bold">themetags@support.com</p>
+                    <p className="fw-bold">contact@innoura.com</p>
                   </div>
                 </li>
                 <li>
                   <div className="bg-white contact-box">
                     <img src="/icons/c-i-2.svg" alt="icon" />
                     <h4 className="h5">Phone</h4>
-                    <p className="fw-bold">+80 1789 1456 456</p>
+                    <p className="fw-bold">+1 (302) 956-4566</p>
                   </div>
                 </li>
               </ul>

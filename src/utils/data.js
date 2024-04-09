@@ -192,7 +192,7 @@ const footerPrimaryPages = [
     href: "/",
   },
   {
-    title: "About Us",
+    title: "About ",
     href: "/about-us",
   },
   {
@@ -200,70 +200,71 @@ const footerPrimaryPages = [
     href: "/services",
   },
   {
-    title: "Career",
+    title: "Blogs",
     href: "/career",
   },
-  {
-    title: "Integrations",
-    href: "/integrations",
-  },
-  {
-    title: "Integrations Single",
-    href: "/integration-single",
-  },
+  // {
+  //   title: "Integrations",
+  //   href: "/integrations",
+  // },
+  // {
+  //   title: "Integrations Single",
+  //   href: "/integration-single",
+  // },
 ];
 
 const footerPages = [
   {
-    title: "Pricing",
-    href: "/pricing",
+    title: " contact@innoura.com",
+    href: "/contact-us",
   },
   {
-    title: "Blog",
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
+    
     href: "/blogs",
   },
   {
-    title: "Blog Details",
+    title: "",
     href: "/blog-single",
   },
   {
-    title: "Contact",
+    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
   {
-    title: "Career Single",
+    title: "+1 (302) 956-4566",
     href: "/career-single",
   },
-  {
-    title: "Services Single",
-    href: "/single-service",
-  },
+  // {
+  //   title: "Services Single",
+  //   href: "/single-service",
+  // },
 ];
 const footerTemplate = [
-  {
-    title: "Contact",
-    href: "/contact-us",
-  },
-  {
-    title: "Support",
-    href: "/help-center",
-  },
-  {
-    title: "Support Single",
-    href: "/help-center-single",
-  },
-  {
-    title: "Request for Demo",
-    href: "/request-demo",
-  },
-  {
-    title: "Coming Soon",
-    href: "/coming-soon",
-  },
-  {
-    title: "Career Single",
-    href: "/career-single",
-  },
+  // {
+  //   title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097",
+  //   href: "/contact-us",
+  // },
+  // {
+  //   title: "Support",
+  //   href: "/help-center",
+  // },
+  // {
+  //   title: "Support Single",
+  //   href: "/help-center-single",
+  // },
+  // {
+  //   title: "Request for Demo",
+  //   href: "/request-demo",
+  // },
+  // {
+  //   title: "Coming Soon",
+  //   href: "/coming-soon",
+  // },
+  // {
+  //   title: "Career Single",
+  //   href: "/career-single",
+  // },
 ];
 
 //navbar data

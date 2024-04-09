@@ -10,9 +10,13 @@ export default function NewsLetterTwo() {
               <div className="digi-newsletter">
                 <div>
                   <span className="span-arrow text-pink"></span>
-                  {/* <img src="/arro-right.svg" alt="arrow" /> */}
+                  <span className="span-arrow " style={{color:"#ff3951"}}>Best Your Website </span>
+                  <img src="/arro-right.svg" alt="arrow" />
                 </div>
-                <h2>Test your Website for Free with Innoura</h2>
+                <h2>Test your Website for Free 
+                <span className="text-orange" style={{color:"#ff3951"}}> Innoura</span>
+                   </h2>
+                 
                 <p>
                   Boost tool performance through algorithm optimization and
                   minimizing resource consumption, while leveraging parallel

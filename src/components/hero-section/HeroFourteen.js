@@ -22,7 +22,7 @@ export default function HeroFourteen() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h1 className="display-5 fw-bold mb-3">
-              We help in identifying your system performance bottlenecks
+              We help in identifying your system Performance bottlenecks
                 {/* <span className="text-orange fw-bold"> Brilliants </span> */}
                
               </h1>
@@ -32,7 +32,7 @@ export default function HeroFourteen() {
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
                 <Link href="/contact-us">
                   <a className="btn rounded-pill bg-orange me-3">
-                    Contact Us
+                  Let's Connect
                   </a>
                 </Link>
                 {/* <a
