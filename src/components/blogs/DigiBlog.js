@@ -7,7 +7,7 @@ export default function DigiBlog() {
     <section className="dg-news pt-120 pb-60">
       <div className="container">
         <div className="row justify-content-between align-items-end mb-5">
-          <div className="col-lg-6 col-md-6">
+          {/* <div className="col-lg-6 col-md-6">
             <div>
               <div>
                 <span className="span-arrow">News & Blogs</span>
@@ -24,7 +24,7 @@ export default function DigiBlog() {
                 </a>
               </Link>
             </div>
-          </div>
+          </div> */}
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
@@ -33,24 +33,24 @@ export default function DigiBlog() {
                 <a>
                   <div className="digi-blog-thumb">
                     <img
-                      src="/blog/d-blog-1.jpg"
+                      src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg"
                       className="img-fluid w-100 rounded-top"
                       alt="Person"
+                      style={{height:"215px"}}
                     />
-                    <span className="d-tag marketing">Marketing</span>
+                    {/* <span className="d-tag marketing">Marketing</span> */}
                   </div>
                   <div className="mt-4 digi-blog-info">
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2022
                     </span>
                     <h4>
-                      5 SEO Factors to Consider for your Website to rank Better
+                    Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing
                     </h4>
                     <p>
-                      Holisticly innovate principle-centered evia eth
-                      Eincentivize sticky processes
+                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
                     </p>
-                    <Link href="/blog-single">
+                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing">
                       <a className="read-more-link text-decoration-none">
                         Explore More{" "}
                         <i>
@@ -69,24 +69,24 @@ export default function DigiBlog() {
                 <a>
                   <div className="digi-blog-thumb">
                     <img
-                      src="/blog/d-blog-2.jpg"
+                      src="/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg"
                       className="img-fluid w-100 rounded-top"
                       alt="Person"
+                      style={{height:"214px"}}
                     />
-                    <span className="d-tag design">Marketing</span>
+                    {/* <span className="d-tag design">Marketing</span> */}
                   </div>
                   <div className="mt-4 digi-blog-info">
                     <span className="fs-sm text-muted fw-normal">
-                      <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2022
+                      <i className="fal fa-calendar-minus me-2"></i>24 Apr, 2024
                     </span>
                     <h4>
-                      5 SEO Factors to Consider for your Website to rank Better
+                    Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools
                     </h4>
                     <p>
-                      Holisticly innovate principle-centered evia eth
-                      Eincentivize sticky processes
+                    Garbage collection (GC) is essential in managing memory for Java applications. Analyzing logs helps optimize performance.
                     </p>
-                    <Link href="/blog-single">
+                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools">
                       <a className="read-more-link text-decoration-none">
                         {" "}
                         Explore More{" "}
@@ -101,6 +101,43 @@ export default function DigiBlog() {
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
+            <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-0">
+              <Link href="/blog-single">
+                <a>
+                  <div className="digi-blog-thumb">
+                    <img
+                      src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg"
+                      className="img-fluid w-100 rounded-top"
+                      alt="Person"
+                      style={{height:"214px"}}
+                    />
+                    {/* <span className="d-tag design">Marketing</span> */}
+                  </div>
+                  <div className="mt-4 digi-blog-info">
+                    <span className="fs-sm text-muted fw-normal">
+                      <i className="fal fa-calendar-minus me-2"></i>28 Apr, 2024
+                    </span>
+                    <h4>
+                    Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog
+                    </h4>
+                    <p>
+                    In software development, ensuring top performance is essential. Continuous profiling provides insights.
+                    </p>
+                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog">
+                      <a className="read-more-link text-decoration-none">
+                        {" "}
+                        Explore More{" "}
+                        <i>
+                          <FiArrowRight />
+                        </i>
+                      </a>
+                    </Link>
+                  </div>
+                </a>
+              </Link>
+            </div>
+          </div>
+          {/* <div className="col-lg-4 col-md-6">
             <div className="digi-blog-list">
               <div className="list-header">
                 <h5>The Top Three Insights</h5>
@@ -162,7 +199,7 @@ export default function DigiBlog() {
                 </ul>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>
