@@ -13,7 +13,7 @@ import Rating from '../../components/common/Rating';
 
 const Footer = ({ footerLight, style, footerGradient }) => {
   return (
-    <>
+   
       <footer className='footer-section'>
           <div
           className={`footer-top ptb-120 ${footerLight ? 'footer-light' : 'bg-dark'} ${
@@ -189,7 +189,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
             </div>
           </div>
         </footer>
-    </>
+   
   );
 };
 

@@ -19,7 +19,7 @@ const Blog4 = (bgDark) => {
         <div className="container" style={{textAlign:"justify"}}>
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src={"image"} alt="image" />
+              <img src="/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg" alt="image" style={{width:"100%"}} />
               <div className="blog-details-wrap">
                 <p>
                   {
@@ -45,7 +45,7 @@ const Blog4 = (bgDark) => {
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
                   <h2 className="h2  ">{"Benefits of Deep Profile Solutions"}</h2>
-                  <h3 className="h3 mt-2">{"1. Enhanced Performance Optimization:"}</h3>
+                  <h3 className="h3 mt-2">{"1. Enhanced Performance Optimization"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -53,7 +53,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"2. Improved Scalability:"}</h3>
+                  <h3 className="h3 mt-2">{"2. Improved Scalability"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -61,7 +61,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"3. Proactive Issue Detection:"}</h3>
+                  <h3 className="h3 mt-2">{"3. Proactive Issue Detection"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -69,7 +69,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"4. Targeted Optimization:"}</h3>
+                  <h3 className="h3 mt-2">{"4. Targeted Optimization"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -77,7 +77,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"5. Data-Driven Decision Making:"}</h3>
+                  <h3 className="h3 mt-2">{"5. Data-Driven Decision Making"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -99,7 +99,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"1. Performance is Key to User Satisfaction:"}</h3>
+                  <h3 className="h3 mt-2">{"1. Performance is Key to User Satisfaction"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -107,7 +107,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"2. Cost-Efficiency and Resource Optimization:"}</h3>
+                  <h3 className="h3 mt-2">{"2. Cost-Efficiency and Resource Optimization"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -115,7 +115,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"3. Competitive Advantage:"}</h3>
+                  <h3 className="h3 mt-2">{"3. Competitive Advantage"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -123,7 +123,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"4. Future-Proofing and Scalability:"}</h3>
+                  <h3 className="h3 mt-2">{"4. Future-Proofing and Scalability"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -131,7 +131,7 @@ const Blog4 = (bgDark) => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"5. Compliance and Reliability:"}</h3>
+                  <h3 className="h3 mt-2">{"5. Compliance and Reliability"}</h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -165,7 +165,7 @@ const Blog4 = (bgDark) => {
         </div>
       </section>
 
-      <Footer footerLight />
+      <Footer  />
     </Layout>
   );
 };
