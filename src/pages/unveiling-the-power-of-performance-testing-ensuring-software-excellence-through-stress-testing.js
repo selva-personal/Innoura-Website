@@ -153,7 +153,9 @@ const UnveilingThePowerOfPerformanceTesting = () => {
         </div>
       </section>
 
+
       <Footer  />
+
     </Layout>
   );
 };
