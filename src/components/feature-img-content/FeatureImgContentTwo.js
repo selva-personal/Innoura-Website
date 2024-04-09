@@ -84,7 +84,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
               <Image
                 width={493}
                 height={662}
-                src="/feature-img3.jpg"
+                src="/about/core-team.jpg"
                 alt="feature image"
                 className="img-fluid rounded-custom"
               />
