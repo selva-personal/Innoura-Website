@@ -214,26 +214,27 @@ const footerPrimaryPages = [
 ];
 
 const footerPages = [
-  // {
-  //   title: "Pricing",
-  //   href: "/pricing",
-  // },
-  // {
-  //   title: "Blog",
-  //   href: "/blogs",
-  // },
-  // {
-  //   title: "Blog Details",
-  //   href: "/blog-single",
-  // },
-  // {
-  //   title: "Contact",
-  //   href: "/contact-us",
-  // },
-  // {
-  //   title: "Career Single",
-  //   href: "/career-single",
-  // },
+  {
+    title: " contact@innoura.com",
+    href: "/contact-us",
+  },
+  {
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
+    
+    href: "/blogs",
+  },
+  {
+    title: "",
+    href: "/blog-single",
+  },
+  {
+    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+    href: "/contact-us",
+  },
+  {
+    title: "+1 (302) 956-4566",
+    href: "/career-single",
+  },
   // {
   //   title: "Services Single",
   //   href: "/single-service",
@@ -241,7 +242,7 @@ const footerPages = [
 ];
 const footerTemplate = [
   // {
-  //   title: "Contact",
+  //   title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097",
   //   href: "/contact-us",
   // },
   // {

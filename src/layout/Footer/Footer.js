@@ -92,7 +92,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                   <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                     <div className="footer-single-col">
-                      <h3>Address 1</h3>
+                      <h3>Contact Us</h3>
                       <ul className="list-unstyled footer-nav-list mb-lg-0">
                         {footerPages.map((page, i) => (
                           <li key={i + 1}>
@@ -109,7 +109,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                   <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                     <div className="footer-single-col">
-                      <h3>Address 2</h3>
+                      {/* <h3>India</h3> */}
                       <ul className="list-unstyled footer-nav-list mb-lg-0">
                         {footerTemplate.map((template, i) => (
                           <li key={i + 1}>
@@ -141,12 +141,12 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                 <div className="col-md-7 col-lg-7">
                   <div className="copyright-text">
                     <p className="mb-lg-0 mb-md-0">
-                      &copy; 2022 Quiety Rights Reserved. Designed By{' '}
+                       © 2024 Innoura Technologies. All rights reserved.
                       <a
                         href="https://themetags.com/"
                         className="text-decoration-none"
                       >
-                        ThemeTags
+                       
                       </a>
                     </p>
                   </div>

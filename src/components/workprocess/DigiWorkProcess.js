@@ -37,7 +37,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center mb-3">
                     <div className="me-3">
                       <img
-                        src="/home-solution/logo-1.png"
+                        src="/home-service/logo-1.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
@@ -54,7 +54,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center mb-3">
                     <div className="me-3">
                       <img
-                        src="/home-solution/logo-2.png"
+                        src="/home-service/logo-2.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
@@ -71,7 +71,7 @@ export default function DigiWorkProcess() {
                   <li className="d-md-flex justify-content-between align-items-center">
                     <div className="me-3">
                       <img
-                        src="/home-solution/logo-3.png"
+                        src="/home-service/logo-3.png"
                         className="img-fluid mb-3 mb-md-0"
                         alt="icons"
                       />
