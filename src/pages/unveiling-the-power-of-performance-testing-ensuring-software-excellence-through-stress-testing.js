@@ -43,10 +43,10 @@ const UnveilingThePowerOfPerformanceTesting = () => {
 
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">{"Types of Performance Testing"}</h1>
+                  <h2 className="h2">{"Types of Performance Testing"}</h2>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Load Testing"}</h2>
+                    <h3 className="h3">{"Load Testing"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -57,7 +57,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Stress Testing"}</h2>
+                    <h3 className="h3">{"Stress Testing"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -67,7 +67,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                     </div>
                   </div>
                   <div className="mt-4">
-                    <h2 className="h2">{"Soak Testing"}</h2>
+                    <h3 className="h3">{"Soak Testing"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -77,7 +77,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                     </div>
                   </div>
                   <div className="mt-4">
-                    <h2 className="h2">{"Spike Testing"}</h2>
+                    <h3 className="h3">{"Spike Testing"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -94,7 +94,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                   <h1 className="h1">{"Pros of Performance Testing"}</h1>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Enhanced User Experience"}</h2>
+                    <h3 className="h3">{"Enhanced User Experience"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -105,7 +105,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Improved Reliability"}</h2>
+                    <h3 className="h3">{"Improved Reliability"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -116,7 +116,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Cost Savings"}</h2>
+                    <h3 className="h3">{"Cost Savings"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {
@@ -127,7 +127,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h2 className="h2">{"Competitive Advantage"}</h2>
+                    <h3 className="h3">{"Competitive Advantage"}</h3>
                     <div >
                       <p style={{ textAlign: "justify" }}>
                         {

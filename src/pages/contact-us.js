@@ -5,6 +5,7 @@ import Navbar from '@layout/Header/Navbar';
 import PageHeader from '@components/common/PageHeader';
 import ContactCard from '@components/contact-us/ContactCard';
 import ContactForm from '@components/contact-us/ContactForm';
+import ContactFAQ from '@components/contact-us/ContactFaq';
 
 const ContactUs = () => {
   return (
@@ -16,6 +17,7 @@ const ContactUs = () => {
       />
       <ContactCard />
       <ContactForm />
+      <ContactFAQ/>
       <Footer />
     </Layout>
   );

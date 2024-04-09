@@ -13,10 +13,9 @@ const ContactForm = () => {
         <div className="row justify-content-lg-between align-items-center">
           <div className="col-lg-6 col-md-8">
             <div className="section-heading">
-              <h2>Talk to Our Sales & Marketing Department Team</h2>
+              <h2>Connect with Our Software Optimization Experts Today!</h2>
               <p>
-                Collaboratively promote client-focused convergence vis-a-vis
-                customer directed alignments via standardized infrastructures.
+              Get in touch to explore how we can enhance software performance through AI, elevate user experience, and drive business success.
               </p>
             </div>
             <form action="#" className="register-form">
