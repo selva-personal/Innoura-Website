@@ -146,7 +146,7 @@ const BlogFeature = () => {
                       {blog.type}
                     </a>
                   </div>
-                  <Link href="/blog-single">
+                  <Link href={`/${blog.path}`}>
                     <a>
                       <h2 className="h5 article-title limit-2-line-text">
                         {blog.header}
@@ -154,25 +154,21 @@ const BlogFeature = () => {
                     </a>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
-                  <Link href={`/${blog.path}`}>
-                    <a>
-                      <h2 className="h5 article-title limit-2-line-text">
-                       Learn More 
-                      </h2>
-                    </a>
-                  </Link>
+                
          
 
-                  {/* <a href="#!">
+                 <div style={{display:"flex", width:"100%" , justifyContent:"space-between"}}>
+                  <div style={{ }}>
+                  <a href="#!">
                     <div className="d-flex align-items-center pt-4">
-                      <div className="avatar">
+                      {/* <div className="avatar">
                         <img
                           src={blog.profilePic}
                           alt="avatar"
                           width="40"
                           className="img-fluid rounded-circle me-3"
                         />
-                      </div>
+                      </div> */}
                       <div className="avatar-info">
                         <h6 className="mb-0 avatar-name">{blog.author} </h6>
                         <span className="small fw-medium text-muted">
@@ -180,7 +176,17 @@ const BlogFeature = () => {
                         </span>
                       </div>
                     </div>
-                  </a> */}
+                  </a>
+                  </div>
+                  <div style={{ paddingTop:"24px"}}>
+                  <h6 className="mb-0 avatar-name" style={{marginBottom:"0px", color:"#0b163f"}}>Reading Time</h6>
+                    <p style={{marginBottom:"0px"}}>{blog.readingTime}</p>
+
+
+
+
+                    </div>
+                 </div>
                 </div>
               </div>
             </div>
