@@ -90,6 +90,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 </Link>
               </li>
 
+             
+
               <li>
                 <Link href="/services">
                   <a
@@ -104,6 +106,43 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   </a>
                 </Link>
               </li>
+
+              <li className="nav-item dropdown">
+                <a
+                  className="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+                <div className="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
+                  <div className="dropdown-grid rounded-custom width-full">
+                    <div className="dropdown-grid-item">
+                      {/* <h6 className="drop-heading">Different Home</h6> */}
+                      {navHomeOne.map((navH, i) => (
+                        <span key={i + 1}>
+                          <Link href={navH.href}>
+                            <a className="dropdown-link">
+                              <span className="demo-list bg-primary rounded text-white fw-bold">
+                                {i + 1}
+                              </span>
+                              <span className="dropdown-info mb-0">
+                                <span className="drop-title">{navH.title}</span>
+                                {/* <span>{navH.info}</span> */}
+                              </span>
+                            </a>
+                          </Link>
+                        </span>
+                      ))}
+                    </div>
+                    
+                  </div>
+                </div>
+              </li>
+
+
               <li>
                 <Link href="/blogs">
                   <a

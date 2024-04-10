@@ -13,7 +13,7 @@ const FeatureImg = () => {
                 <div className="icon-box rounded-custom bg-dark shadow-sm d-inline-block">
                   <i className="fal fa-fingerprint fa-2x text-white"></i>
                 </div>
-                <h2>Match Everything to Brand and Style</h2>
+                <h2>Match Everything to Brand and Style jii</h2>
                 <p>
                   Intrinsicly pontificate reliable metrics with enabled.
                   Holisticly maintain clicks-and-mortar manufactured products
