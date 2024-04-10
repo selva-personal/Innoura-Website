@@ -8,7 +8,7 @@ import QuickSupport from "@components/support/QuickSupport";
 import FeatureFour from "@components/features/FeatureFour";
 import FeatureWithBg from "@components/features/FeatureWithBg";
 import HeroSectionSeven from "@components/hero-section/HeroSectionSeven";
-import FeatureImgContentFive from "@components/feature-img-content/FeatureImgContentFive";
+import FeatureImgContentFive from "@components/services/FeatureImgContentFive";
 import FeatureImgContentFour from "@components/feature-img-content/FeatureImgContentFour";
 
 //this is for data analysis demo

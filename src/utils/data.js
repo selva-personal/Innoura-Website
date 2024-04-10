@@ -219,8 +219,8 @@ const footerPages = [
     href: "/contact-us",
   },
   {
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
-    
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
+
     href: "/blogs",
   },
   {
@@ -228,7 +228,8 @@ const footerPages = [
     href: "/blog-single",
   },
   {
-    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+    title:
+      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
   {
@@ -897,6 +898,178 @@ const ourTeam = [
   },
 ];
 
+// Services
+
+export const service_list = [
+  {
+    title: "Performance Engineering",
+    description:
+      "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
+    types: [
+      {
+        name: "Capacity Planning",
+        description: "Evaluating infrastructure needs based on projected traffic patterns.",
+      },
+      {
+        name: "Load Testing",
+        description: "Simulating real-world loads to test systems under high traffic.",
+      },
+      {
+        name: "Performance Monitoring",
+        description: "Ongoing analysis of system performance to ensure optimal operation.",
+      },
+      {
+        name: "Performance optimization",
+        description: "Tweaking systems to improve speed and efficiency.",
+      },
+      {
+        name: "Scalability Solutions",
+        description: "Designing systems to scale seamlessly with increased demand.",
+      },
+    ],
+  },
+  {
+    title: "Performance testing",
+    description:
+      "Performance testing evaluates the responsiveness, scalability, and reliability of a system under specific conditions, such as heavy user loads or varying network conditions. It aims to identify potential bottlenecks and ensure optimal system performance.",
+      types: [
+        {
+          name: "Capacity Planning",
+          description: "Evaluating infrastructure needs based on projected traffic patterns.",
+        },
+        {
+          name: "Load Testing",
+          description: "Simulating real-world loads to test systems under high traffic.",
+        },
+        {
+          name: "Performance Monitoring",
+          description: "Ongoing analysis of system performance to ensure optimal operation.",
+        },
+        
+      ],
+  },
+  {
+    title: "Chaos Engineering",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adip Lorem Lorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip Lorem",
+  },
+  {
+    title: "Cyber Security",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adip Lorem Lorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip Lorem",
+  },
+];
+
+export const service_faq = [
+  {
+    key: "title1",
+    questions: [
+      {
+        question: "What is Performance Testing and Why is it Important?",
+        answer:
+          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+      },
+      {
+        question: "What are the Key Benefits of Performance Testing?",
+        answer:
+          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
+      },
+      {
+        question:
+          "What Services Does Innoura Technologies Offer in Performance Testing?",
+        answer:
+          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+      },
+      {
+        question:
+          " What is Continuous Profiling and How Does it Benefit Software Development?",
+        answer:
+          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+      },
+    ],
+  },
+  {
+    key: "title2",
+    questions: [
+      {
+        question: "What is Performance Testing and Why is it Important?",
+        answer:
+          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+      },
+      {
+        question: "What are the Key Benefits of Performance Testing?",
+        answer:
+          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
+      },
+      {
+        question:
+          "What Services Does Innoura Technologies Offer in Performance Testing?",
+        answer:
+          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+      },
+      {
+        question:
+          " What is Continuous Profiling and How Does it Benefit Software Development?",
+        answer:
+          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+      },
+    ],
+  },
+  {
+    key: "title3",
+    questions: [
+      {
+        question: "What is Performance Testing and Why is it Important?",
+        answer:
+          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+      },
+      {
+        question: "What are the Key Benefits of Performance Testing?",
+        answer:
+          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
+      },
+      {
+        question:
+          "What Services Does Innoura Technologies Offer in Performance Testing?",
+        answer:
+          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+      },
+      {
+        question:
+          " What is Continuous Profiling and How Does it Benefit Software Development?",
+        answer:
+          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+      },
+    ],
+  },
+  {
+    key: "title4",
+    questions: [
+      {
+        question: "What is Performance Testing and Why is it Important?",
+        answer:
+          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+      },
+      {
+        question: "What are the Key Benefits of Performance Testing?",
+        answer:
+          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
+      },
+      {
+        question:
+          "What Services Does Innoura Technologies Offer in Performance Testing?",
+        answer:
+          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+      },
+      {
+        question:
+          " What is Continuous Profiling and How Does it Benefit Software Development?",
+        answer:
+          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+      },
+    ],
+  },
+];
 // FAQ
 
 export const faqQuestions = [
@@ -936,7 +1109,7 @@ export const faqQuestions = [
   },
 ];
 //blog data
- const blogFeatureData = [
+const blogFeatureData = [
   {
     image:
       "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
@@ -946,7 +1119,8 @@ export const faqQuestions = [
       "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
+    header:
+      "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -956,9 +1130,8 @@ export const faqQuestions = [
 
     path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
 
-    path:"unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
-    readingTime:"2mins"
-
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    readingTime: "2mins",
   },
   {
     image:
@@ -968,7 +1141,8 @@ export const faqQuestions = [
     header:
       "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    header: "GC is crucial for memory management. Log analysis boosts performance.",
+    header:
+      "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
 
     profilePic: "/testimonial/1.jpg",
@@ -978,9 +1152,8 @@ export const faqQuestions = [
 
     path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
 
-    readingTime:"3mins",
-    path:"comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools"
-
+    readingTime: "3mins",
+    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
   },
   {
     image:
@@ -991,7 +1164,8 @@ export const faqQuestions = [
       "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "Maximizing Software Performance with Datadog's Continuous Profiling",
+    header:
+      "Maximizing Software Performance with Datadog's Continuous Profiling",
     info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
 
     profilePic: "/testimonial/3.jpg",
@@ -1001,9 +1175,8 @@ export const faqQuestions = [
 
     path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
-    readingTime:"3mins",
-    path:"software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"
-
+    readingTime: "3mins",
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
   },
   {
     image:
@@ -1024,9 +1197,8 @@ export const faqQuestions = [
 
     path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
-    readingTime:"4mins",
-    path:"evaluating-software-health-the-role-of-performance-testing-techniques"
-
+    readingTime: "4mins",
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
   },
   {
     image:
@@ -1037,7 +1209,8 @@ export const faqQuestions = [
       "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software development, app health impacts user experience and operations.",
+    header:
+      "In software development, app health impacts user experience and operations.",
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
     profilePic: "/testimonial/5.jpg",
@@ -1047,9 +1220,8 @@ export const faqQuestions = [
 
     path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
-    readingTime:"2mins",
-    path:"maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics"
-
+    readingTime: "2mins",
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
   },
 ];
 

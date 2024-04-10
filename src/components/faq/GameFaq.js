@@ -2,7 +2,7 @@ import React from "react";
 
 export default function GameFaq() {
   return (
-    <section className="game-faq ptb-100">
+    <section className="game-faq ptb-100" style={{backgroundColor:"#0f0f0f"}}>
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-6">
