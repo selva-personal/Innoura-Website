@@ -135,7 +135,7 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Performance testing</h3>
+                  <h3 className="h5">Performance Testing</h3>
                   <p className="mb-0">
                   Cloud scaling boosts app scalability. Testing optimizes performance, removes bottlenecks.
                   </p>
@@ -162,7 +162,7 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Continuous profiling</h3>
+                  <h3 className="h5">Continuous Profiling</h3>
                   <p className="mb-0">
                   Early issue spotting hastens market entry. Real-time monitoring, low-overhead sampling aid profiling.
                    
@@ -190,7 +190,7 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Gc log analyzer</h3>
+                  <h3 className="h5">GC Log Analyzer</h3>
                   <p className="mb-0">
                   Innoura GC Log Analyzer visualizes trends, memory, pauses, offers optimization advice.
                   </p>
@@ -217,7 +217,7 @@ const ServiceOne = ({ bgDark }) => {
                   </span>
                 </div>
                 <div className="feature-content">
-                  <h3 className="h5">Deep profiling solution</h3>
+                  <h3 className="h5">Deep Profiling Solution</h3>
                   <p className="mb-0">
                   Memory profiling finds leaks, excessive usage. Thread profiling detects deadlocks, race conditions.
                   </p>

@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const OurOffice = () => {
   return (
@@ -11,18 +11,21 @@ const OurOffice = () => {
               <h2>Located Around the World</h2>
               <p>
                 Dynamically technically sound technologies with parallel task
-                convergence quality vectors through excellent relationships.{' '}
+                convergence quality vectors through excellent relationships.{" "}
               </p>
             </div>
           </div>
         </div>
-        <div className="row">
+        <div
+          className="row"
+          style={{ display: "flex", justifyContent: "center" }}
+        >
           <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
             <div
               className="rounded-custom border d-block office-address overflow-hidden z-2"
               style={{
                 background:
-                  "url('/office-img-1.jpg')no-repeat center center / cover",
+                  "url('location-image/office-img-1.jpg')no-repeat center center / cover",
               }}
             >
               <div className="office-content text-center p-4">
@@ -30,14 +33,14 @@ const OurOffice = () => {
                 <div className="office-info">
                   <h5>Singapore</h5>
                   <address>
-                    4636 Bombardier Way <br /> Sr,Worthington, <br />
-                    California(CA), 94102
+                  1007 N Orange <br /> St. 4th Floor Ste. 1382 Wilmington, <br />
+                  New Castle, DE- 19801
                   </address>
                 </div>
               </div>
             </div>
           </div>
-          <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
+          {/* <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
             <div
               className="rounded-custom border d-block office-address overflow-hidden z-2"
               style={{
@@ -56,28 +59,29 @@ const OurOffice = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
             <div
               className="rounded-custom border d-block office-address overflow-hidden z-2"
               style={{
                 background:
-                  "url('/office-img-3.jpg')no-repeat center center / cover",
+                  "url('location-image/office-img-2.webp')no-repeat center center / cover",
               }}
             >
               <div className="office-content text-center p-4">
                 <span className="office-overlay"></span>
                 <div className="office-info">
-                  <h5>New York</h5>
+                  <h5>India</h5>
                   <address>
-                    4219 Snowbird Lane <br /> St Carthage, <br />
-                    New York(NY), 13619
+                    No 11, Ground Floor,
+                    <br /> Tek Tower, OMR <br />
+                    Thoraipakkam, Chennai, TN- 600097
                   </address>
                 </div>
               </div>
             </div>
           </div>
-          <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
+          {/* <div className="col-lg-3 col-md-6 mt-4 mt-lg-0 mt-xl-0">
             <div
               className="rounded-custom border d-block office-address overflow-hidden z-2"
               style={{
@@ -96,7 +100,7 @@ const OurOffice = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

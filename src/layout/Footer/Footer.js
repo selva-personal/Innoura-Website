@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import dynamic from 'next/dynamic';
-import { FaFacebook, FaGithub, FaDribbble, FaTwitter } from 'react-icons/fa';
+import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 import {
   footerPrimaryPages,
@@ -24,21 +24,22 @@ const Footer = ({ footerLight, style, footerGradient }) => {
           <div className="container">
             <div className="row justify-content-between">
               <div className="col-md-8 col-lg-4 mb-md-4 mb-lg-0">
-                <div className="footer-single-col">
+                <div className="footer-single-col" >
                   <div className="footer-single-col mb-4">
                     {footerLight ? (
                       <Image
                         width={113}
                         height={36}
-                        src="/logo-color.png"
+                        src="/logo/innoura-logo.png"
                         alt="logo"
                         className="img-fluid logo-white"
+                       
                       />
                     ) : (
                       <Image
                         width={113}
                         height={36}
-                        src="/logo-white.png"
+                        src="/logo/innoura-logo.png"
                         alt="logo"
                         className="img-fluid logo-color"
                       />
@@ -99,7 +100,16 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                             <Link href={page.href}>
                               <a className="text-decoration-none">
                                 {' '}
+                                <div style={{display:"flex", gap:"5px"}}>
+                                <div className='' >
+                                {page.icon}
+                                </div>
+                                <div className='' >
                                 {page.title}
+                                </div>
+                                </div>
+                               
+
                               </a>
                             </Link>
                           </li>
@@ -109,7 +119,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                   <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                     <div className="footer-single-col">
-                      {/* <h3>India</h3> */}
+                      <h3 style={{marginLeft:"20px"}}>Our Locations</h3>
                       <ul className="list-unstyled footer-nav-list mb-lg-0">
                         {footerTemplate.map((template, i) => (
                           <li key={i + 1}>
@@ -117,6 +127,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                               <a className="text-decoration-none">
                                 {' '}
                                 {template.title}
+                                {template.image}
                               </a>
                             </Link>
                           </li>
@@ -154,33 +165,33 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                 <div className="col-md-4 col-lg-4">
                   <div className="footer-single-col text-start text-lg-end text-md-end">
                     <ul className="list-unstyled list-inline footer-social-list mb-0">
-                      <li className="list-inline-item">
-                        <Link href="#">
+                      <li className="list-inline-item fad fa-2x ">
+                        <Link href="https://www.facebook.com/profile.php?id=61555696344471">
                           <a>
                             <FaFacebook />
                           </a>
                         </Link>
                       </li>
-                      <li className="list-inline-item">
-                        <Link href="#">
+                      <li className="list-inline-item fad fa-2x ">
+                        <Link href="https://www.instagram.com/">
                           <a>
-                            <FaTwitter />
+                            <FaInstagram />
+                          </a>
+                        </Link>
+                      </li>
+                      <li className="list-inline-item fad fa-2x ">
+                        <Link href="https://www.linkedin.com/company/innoura-technologies/">
+                          <a>
+                            <FaLinkedin />
                           </a>
                         </Link>
                       </li>
                       <li className="list-inline-item">
-                        <Link href="#">
-                          <a>
-                            <FaDribbble />
-                          </a>
-                        </Link>
-                      </li>
-                      <li className="list-inline-item">
-                        <Link href="#">
+                        {/* <Link href="#">
                           <a>
                             <FaGithub />
                           </a>
-                        </Link>
+                        </Link> */}
                       </li>
                     </ul>
                   </div>

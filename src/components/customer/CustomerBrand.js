@@ -26,7 +26,7 @@ export default function CustomerBrand() {
   };
   return (
     <section className="digtal-marketing-logo pb-120">
-      <div className="container">
+      {/* <div className="container">
         <div className="bg-soft-blue py-5 px-4 rounded-3">
           <div className="row justify-content-center">
             <div className="col-auto">
@@ -107,7 +107,7 @@ export default function CustomerBrand() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

@@ -49,7 +49,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <Image
                   width={113}
                   height={36}
-                  src="/logo-color.png"
+                  src="/logo/innoura-logo.png"
                   alt="logo"
                   className="img-fluid logo-color"
                 />

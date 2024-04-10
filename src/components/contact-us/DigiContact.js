@@ -15,22 +15,21 @@ export default function DigiContact() {
                 Get in touch <span className="text-orange">Today!</span>
               </h2>
               <p>
-                Seamlessly enable best-of-breed portals and out-of-the-box core
-                competencies cross-platform channels and granular infomediaries.
+              Get in touch to explore how we can enhance software performance through AI, elevate user experience, and drive business success.
               </p>
               <ul className="d-flex list-unstyled d-flex flex-wrap list-two-col mb-0 mt-5">
                 <li className="pe-4">
                   <div className="bg-white contact-box mb-4 mb-md-0">
                     <img src="/icons/c-i-1.svg" alt="icon" />
                     <h4 className="h5">Email Address</h4>
-                    <p className="fw-bold">contact@innoura.com</p>
+                    <p className="fw-bold">contactus@innoura.com</p>
                   </div>
                 </li>
                 <li>
                   <div className="bg-white contact-box">
                     <img src="/icons/c-i-2.svg" alt="icon" />
                     <h4 className="h5">Phone</h4>
-                    <p className="fw-bold">+1 (302) 956-4566</p>
+                    <p className="fw-bold">+914447835097</p>
                   </div>
                 </li>
               </ul>

@@ -10,8 +10,10 @@ import {
   BiError,
 } from "react-icons/bi";
 import { HiOutlineAcademicCap } from "react-icons/hi";
-import { BsHeadset } from "react-icons/bs";
+import { BsFillEnvelopeFill, BsHeadset } from "react-icons/bs";
 import { FaLaptopCode, FaRegClock, FaRegTrashAlt } from "react-icons/fa";
+import { FaLocationDot } from "react-icons/fa6";
+import { MdPhoneCallback } from "react-icons/md";
 
 const IconBoxData = [
   {
@@ -192,16 +194,20 @@ const footerPrimaryPages = [
     href: "/",
   },
   {
-    title: "About ",
-    href: "/about-us",
+    title: "Services ",
+    href: "/services",
   },
   {
-    title: "Services",
+    title: "Product",
     href: "/services",
   },
   {
     title: "Blogs",
-    href: "/career",
+    href: "/blogs",
+  },
+  {
+    title: "About",
+    href: "/about-us",
   },
   // {
   //   title: "Integrations",
@@ -215,25 +221,23 @@ const footerPrimaryPages = [
 
 const footerPages = [
   {
-    title: " contact@innoura.com",
+    icon:  <span className="fad fa-1x text-white"><BsFillEnvelopeFill /></span>,
+    title:<div>contactus@innoura.com</div>,
+    href: "",
+  },
+  {
+    icon:<span className="fad fa-1x text-white"><FaLocationDot /></span>,
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
     href: "/contact-us",
   },
   {
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
-    
-    href: "/blogs",
-  },
-  {
-    title: "",
-    href: "/blog-single",
-  },
-  {
+    icon: <span className="fad fa-1x text-white"><FaLocationDot /></span>,
     title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
-  {
-    title: "+1 (302) 956-4566",
-    href: "/career-single",
+  {icon: <span className="fad fa-1x text-white"><MdPhoneCallback /></span> ,
+    title: "+914447835097",
+    href: "/contact-us",
   },
   // {
   //   title: "Services Single",
@@ -241,10 +245,20 @@ const footerPages = [
   // },
 ];
 const footerTemplate = [
-  // {
-  //   title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097",
-  //   href: "/contact-us",
-  // },
+  {
+    // title: "Help",
+   
+    image:
+    <div>
+    <img src ="http://74.235.161.82/wp-content/uploads/2020/01/innouramap.svg" alt="innouramap"></img>
+    {/* <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="top" title="Singapore">.
+     </button>
+     <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="top" title="India">.
+     </button> */}
+    </div>,
+    
+    href: "",
+  },
   // {
   //   title: "Support",
   //   href: "/help-center",
@@ -856,45 +870,45 @@ const integrationOneLeft = [
 //ourTeam data
 const ourTeam = [
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-1.jpg",
+    name: "Prem Kumar",
+    title: "Chairman/Co-Founder",
+    image: "/coreteam/team-1.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
+    name: "S R Venkatramanan",
+    title: "Senior Advisor",
     image: "/team/team-2.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
+    name: "Riaz Ebrahim Mohamed",
+    title: "Cyber Security Expert",
     image: "/team/team-3.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-4.jpg",
+    name: "Thiru Kumaran",
+    title: "Advisor",
+    image: "/coreteam/team-4.jpg",
   },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-5.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-6.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-7.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-8.jpg",
-  },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-5.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-6.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-7.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-8.jpg",
+  // },
 ];
 
 // FAQ
