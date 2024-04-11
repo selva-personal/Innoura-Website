@@ -13,7 +13,7 @@ import PageHeader from "@components/common/PageHeader";
 const SassCompanyTwoHome = () => {
   return (
     <Layout>
-      <Navbar />
+     
       <PageHeader
         title="Our Latest News and Blogs"
         desc="Completely integrate equity invested partnerships without revolutionary systems. Monotonectally network pandemic e-services via bricks-and-clicks information."
@@ -23,7 +23,7 @@ const SassCompanyTwoHome = () => {
      <SlptBenifits/>
      <SlptFeature/>
    
-      <Footer  />
+   
     </Layout>
   );
 };
