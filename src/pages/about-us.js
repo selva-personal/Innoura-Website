@@ -13,7 +13,7 @@ import FeatureImgContentTwo from "@components/feature-img-content/FeatureImgCont
 const AboutUs = () => {
   return (
     <Layout title="About Us" desc="this is about us page">
-      <Navbar classOption="navbar-light" />
+     
       <HeroSectionTwo />
       <OurStory />
       <FeatureImgContentTwo />
@@ -21,7 +21,7 @@ const AboutUs = () => {
       <TestimonialTwo swiperBgClass="bg-white" />
       <OurOffice />
       <SupportOne className="true" />
-      <Footer footerLight />
+    
     </Layout>
   );
 };

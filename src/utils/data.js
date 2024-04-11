@@ -247,17 +247,8 @@ const footerPages = [
         <FaLocationDot />
       </span>
     ),
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
+    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
 
-    href: "/blogs",
-  },
-  {
-    title: "",
-    href: "/blog-single",
-  },
-  {
-    title:
-      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
   {
@@ -269,55 +260,17 @@ const footerPages = [
     title: "+914447835097",
     href: "/contact-us",
   },
-  // {
-  //   title: "Services Single",
-  //   href: "/single-service",
-  // },
+  {
+    title:" ",
+    href: "/contact-us",
+  },
+ 
+  
 ];
 const footerTemplate = [
   {
     image: (
-      // <div className="">
-      //   <img
-      //     src="map/innouramap.png"
-      //     width="350"
-      //     height="350"
-      //     alt="innouramap"
-      //     style={{position:"relative",bottom:"80px"}}
-      //   ></img>
-      //   <div
-      //     style={{
-
-      //       marginLeft: "207px",
-      //       position: "absolute",
-      //       top: "134px",
-      //       fontSize: "18px",
-      //     }}
-      //   >
-      //     <Tooltip title="INDIA">
-      //       <span style={{ color: "yellow" }}>
-      //         {" "}
-      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
-      //       </span>
-      //     </Tooltip>
-      //   </div>
-
-      //   <div
-      //     style={{
-      //       marginLeft: "227px",
-      //       position: "absolute",
-      //       top: "146px",
-      //       fontSize: "18px",
-      //     }}
-      //   >
-      //     <Tooltip title="SINGAPORE">
-      //       <span style={{ color: "yellow" }}>
-      //         {" "}
-      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
-      //       </span>
-      //     </Tooltip>
-      //   </div>
-      // </div>
+    
       <div style={{position:"absolute"}}>
         <img
           src="map/innouramap.png"

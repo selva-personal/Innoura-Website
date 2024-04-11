@@ -36,9 +36,9 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     />
                   ) : (
                     <Image
-                      width={113}
-                      height={36}
-                      src="/logo/innoura-logo.png"
+                      width={130}
+                      height={100}
+                      src="/logo/white-logo-innoura.png"
                       alt="logo"
                       className="img-fluid logo-color"
                     />
