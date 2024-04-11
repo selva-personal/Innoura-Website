@@ -927,145 +927,264 @@ export const service_list = [
         description: "Designing systems to scale seamlessly with increased demand.",
       },
     ],
+    features:[
+     
+      {
+        name: "High Processing Speed",
+        description: "Rate at which the system processes tasks or transactions is higher.",
+      },
+      {
+        name: "Zero Failure Frequency",
+        description: "Rate of occurrence for system errors or failures are low.",
+      },
+      {
+        name: "Efficient Resource Use",
+        description: "Optimal utilization of system resources like CPU and memory.",
+      },
+      {
+        name: "Elevated Workload Handling",
+        description: "System's capability to manage varying workloads effectively.",
+      },
+    ]
   },
   {
-    title: "Performance testing",
-    description:
-      "Performance testing evaluates the responsiveness, scalability, and reliability of a system under specific conditions, such as heavy user loads or varying network conditions. It aims to identify potential bottlenecks and ensure optimal system performance.",
+    title: "Performance Testing",
       types: [
         {
-          name: "Capacity Planning",
-          description: "Evaluating infrastructure needs based on projected traffic patterns.",
+          name: "Stress testing",
+          description: "Stress testing involves testing the system's performance beyond its capacity to determine its breaking point and identify any potential failures.",
         },
         {
-          name: "Load Testing",
-          description: "Simulating real-world loads to test systems under high traffic.",
+          name: "Volume Testing",
+          description: "Volume testing involves testing the system's performance with a large volume of data to determine its capacity and identify any performance issues related to data handling.",
         },
         {
-          name: "Performance Monitoring",
-          description: "Ongoing analysis of system performance to ensure optimal operation.",
+          name: "Spike Testing",
+          description: "Spike testing involves testing the system's performance under a sudden and extreme workload to determine its ability to handle unexpected spikes in user traffic.",
+        },
+        
+        {
+          name: "Endurance testing",
+          description: "Endurance testing involves testing the system's performance over an extended period to determine its stability and identify any performance degradation over time.",
+        },
+        
+        {
+          name: "Component-level performance testing",
+          description: "Component-level performance testing involves testing the performance of individual components of the system, such as databases or APIs, to identify any performance issues at the component level.",
         },
         
       ],
+      features:[
+     
+        {
+          name: "High Performance Validation",
+          description: "Performance Validation ensures high performance standards.",
+        },
+        {
+          name: "Precise Weakness Identification",
+          description: "Stability Verification identifies weaknesses with high precision.",
+        },
+        {
+          name: "Sudden Surge Testing Precision",
+          description: "Response Evaluation effectively tests sudden surges with precision.",
+        },
+        {
+          name: "Concurrent Handling Assurance",
+          description: "High Parallel Operation Analysis ensures effective concurrent handling.",
+        },
+      ]
   },
   {
     title: "Chaos Engineering",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adip Lorem Lorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip Lorem",
+      types: [
+        {
+          name: "Fault Injection Testing",
+          description: "Introduction of faults, errors, or failures into a system to evaluate its resilience and identify potential weaknesses.",
+        },
+        {
+          name: "Resource Exhaustion Testing",
+          description: "Evaluating system resilience by intentionally depleting critical resources, such as CPU, memory, or disk space, to identify potential failure points.",
+        },
+        {
+          name: "Resilience Consulting",
+          description: "Evaluating how well a system can handle disruptions in the underlying infrastructure, including cloud services, servers, and data storage.",
+        },
+        
+      
+      ],
+      features:[
+     
+        {
+          name: "High Fault Injection",
+          description: "Elevate system resilience testing with failure injection.",
+        },
+        {
+          name: "Maximize Automated Testing",
+          description: "Optimize chaos experiments with automated testing tools.",
+        },
+        {
+          name: "Elevated Controlled Environment",
+          description: "Minimize risks by testing in an advanced controlled environment.",
+        },
+        {
+          name: "Advanced Failure Response Analysis",
+          description: "Analyze responses to failures for peak resilience improvement.",
+        },
+      ]
   },
   {
     title: "Cyber Security",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adip Lorem Lorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip LoremLorem ipsum dolor sit amet, consectetur adip Lorem",
+      types: [
+        {
+          name: "Vulnerability Assessment",
+          description: "Identifying security weaknesses in your system",
+        },
+        {
+          name: "Penetration Testing",
+          description: "Simulating cyber-attacks to test defences.",
+        },
+        {
+          name: "Incident Response Planning",
+          description: "Preparing strategies for responding to cyber threats.",
+        },
+        {
+          name: "Compliance Audits",
+          description: "Ensuring adherence to relevant cybersecurity standards and regulations.",
+        },
+        
+        {
+          name: "Security Awareness",
+          description: "Educating staff on cyber security best practices.",
+        },
+      ],
+      features:[
+     
+        {
+          name: "High Vulnerability Assessment",
+          description: "Elevated identification of security weaknesses in your system.",
+        },
+        {
+          name: "Maximize Penetration Testing",
+          description: "Optimize cyber-attack simulations to test defenses.",
+        },
+        {
+          name: "Superior Incident Response Planning",
+          description: "Enhance strategies for responding to cyber threats.",
+        },
+        {
+          name: "Advanced Compliance Audits",
+          description: "Amplify adherence to cybersecurity standards and regulations.",
+        },
+      ]
   },
 ];
 
 export const service_faq = [
   {
-    key: "title1",
+    key: "Performance Engineering",
     questions: [
       {
-        question: "What is Performance Testing and Why is it Important?",
+        question: "Why is performance engineering important for software development?",
         answer:
-          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+          "Performance engineering is crucial because it helps identify and address performance issues early in the development cycle, ensuring that applications meet user expectations for speed, reliability, and scalability.",
       },
       {
-        question: "What are the Key Benefits of Performance Testing?",
+        question: "What are the key components of performance engineering?",
         answer:
-          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
-      },
-      {
-        question:
-          "What Services Does Innoura Technologies Offer in Performance Testing?",
-        answer:
-          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+          "The key components of performance engineering include performance testing, profiling, monitoring, and optimization. These activities aim to assess, analyze, and enhance the performance of software applications.",
       },
       {
         question:
-          " What is Continuous Profiling and How Does it Benefit Software Development?",
+          "How does performance engineering differ from traditional testing methods?",
         answer:
-          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+          "Performance engineering goes beyond traditional testing methods by focusing on the overall performance of an application under various load conditions. It involves proactive measures to optimize performance rather than just detecting and fixing bugs.",
+      },
+      {
+        question:
+          "What significance does performance engineering hold for a website?",
+        answer:
+          "Performance engineering is crucial for websites as it directly influences user experience and business outcomes. Optimal performance ensures fast loading times, responsive interactions, and efficient handling of traffic, leading to higher engagement and conversions.",
       },
     ],
   },
   {
-    key: "title2",
+    key: "Performance Testing",
     questions: [
       {
-        question: "What is Performance Testing and Why is it Important?",
+        question: "Why is performance testing important?",
         answer:
-          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+          "Performance testing is essential for identifying and resolving performance issues before they impact end-users, ensuring optimal system performance, reliability, and user satisfaction.",
       },
       {
-        question: "What are the Key Benefits of Performance Testing?",
+        question: "What are the different types of performance testing?",
         answer:
-          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
-      },
-      {
-        question:
-          "What Services Does Innoura Technologies Offer in Performance Testing?",
-        answer:
-          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+          "The main types of performance testing include load testing, stress testing, scalability testing, endurance testing, and spike testing, each focusing on different aspects of system performance under various conditions.",
       },
       {
         question:
-          " What is Continuous Profiling and How Does it Benefit Software Development?",
+          "When should performance testing be conducted?",
         answer:
-          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+          "Performance testing should be conducted throughout the software development lifecycle, from early stages to production, to proactively identify and address performance bottlenecks and ensure optimal system performance.",
+      },
+      {
+        question:
+          "What tools are used for performance testing?",
+        answer:
+          "There are various performance testing tools available, such as JMeter, LoadRunner, Gatling, and Apache Benchmark, each offering features for simulating different types of workloads, analyzing performance metrics, and identifying performance issues.",
       },
     ],
   },
   {
-    key: "title3",
+    key: "Chaos Engineering",
     questions: [
       {
-        question: "What is Performance Testing and Why is it Important?",
+        question: "Why is chaos engineering important?",
         answer:
-          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+          "Chaos engineering helps organizations identify vulnerabilities in their systems, improve overall resilience, and enhance readiness to withstand unexpected disruptions.",
       },
       {
-        question: "What are the Key Benefits of Performance Testing?",
+        question: "How does chaos engineering work?",
         answer:
-          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
-      },
-      {
-        question:
-          "What Services Does Innoura Technologies Offer in Performance Testing?",
-        answer:
-          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+          "Chaos engineering involves deliberately injecting faults or disturbances into systems in a controlled manner to observe how they respond and identify weaknesses that could lead to failures.",
       },
       {
         question:
-          " What is Continuous Profiling and How Does it Benefit Software Development?",
+          "What are the benefits of chaos engineering?",
         answer:
-          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+          "Chaos engineering helps organizations build more robust and reliable systems, improve incident response capabilities, and enhance customer satisfaction by reducing downtime and mitigating the impact of failures.",
+      },
+      {
+        question:
+          "When should chaos engineering be implemented?",
+        answer:
+          "Chaos engineering should be implemented continuously throughout the software development lifecycle to proactively identify and address weaknesses in systems and ensure they can withstand unexpected challenges.",
       },
     ],
   },
   {
-    key: "title4",
+    key: "Cyber Security",
     questions: [
       {
-        question: "What is Performance Testing and Why is it Important?",
+        question: "Why is cybersecurity important?",
         answer:
-          "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+          "Cybersecurity is important because it helps safeguard sensitive information, ensures the confidentiality, integrity, and availability of data, and mitigates risks posed by cyber threats.",
       },
       {
-        question: "What are the Key Benefits of Performance Testing?",
+        question: "What are common cyber threats?",
         answer:
-          "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
-      },
-      {
-        question:
-          "What Services Does Innoura Technologies Offer in Performance Testing?",
-        answer:
-          "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+          "Common cyber threats include malware, phishing attacks, ransomware, DDoS attacks, insider threats, and social engineering, among others.",
       },
       {
         question:
-          " What is Continuous Profiling and How Does it Benefit Software Development?",
+          "How can individuals and organizations improve cybersecurity?",
         answer:
-          "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+          "Individuals and organizations can improve cybersecurity by implementing strong passwords, using multi-factor authentication, keeping software updated, educating users about cyber risks, and implementing security measures such as firewalls and antivirus software.",
+      },
+      {
+        question:
+          "What are the consequences of a cyber breach?",
+        answer:
+          "The consequences of a cyber breach can include financial losses, damage to reputation, legal and regulatory penalties, disruption of operations, loss of customer trust, and potential data breaches leading to identity theft or fraud.",
       },
     ],
   },

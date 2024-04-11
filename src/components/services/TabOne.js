@@ -58,10 +58,10 @@ const TabOne = ({ setService }) => {
                     role="tab"
                     aria-selected="false"
                     onClick={() => {
-                      setService("Performance testing");
+                      setService("Performance Testing");
                     }}
                   >
-                    Performance testing
+                    Performance Testing
                   </a>
                 </Link>
               </li>
@@ -111,7 +111,7 @@ const TabOne = ({ setService }) => {
                     <div className="feature-tab-info">
                       <h3>Performance Engineering</h3>
                       <p>
-                        Performance engineering involves methodically designing,
+                        Performance Engineering involves methodically designing,
                         developing, and fine-tuning systems to meet specific
                         performance benchmarks.
                       </p>
@@ -127,35 +127,35 @@ const TabOne = ({ setService }) => {
                         <ul className="list-unstyled d-flex flex-wrap list-two-col">
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Thought leadership
+                            Enhances scalability
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Personal branding
+                            Improves reliability
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Modernized prospecting
+                            Optimizes efficiency
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Better win rates
+                            Identifies bottlenecks
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Showcasing success
+                            Enhances user experience
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Sales compliance
+                            Reduces downtime
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Manage smartly
+                            Increases productivity
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Communicate fast
+                            Mitigates risks
                           </li>
                         </ul>
                       </div>
@@ -181,9 +181,9 @@ const TabOne = ({ setService }) => {
                   </div>
                   <div className="col-lg-5">
                     <div className="feature-tab-info">
-                      <h3>Performance testing</h3>
+                      <h3>Performance Testing</h3>
                       <p>
-                        Performance testing is a comprehensive evaluation
+                        Performance Testing is a comprehensive evaluation
                         process that scrutinizes the responsiveness,
                         scalability, and reliability of a system across diverse
                         scenarios, including heavy user loads and fluctuating
@@ -200,35 +200,35 @@ const TabOne = ({ setService }) => {
                         <ul className="list-unstyled d-flex flex-wrap list-two-col">
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Thought leadership
+                            Identifies bottlenecks
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Personal branding
+                            Improves efficiency
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Modernized prospecting
+                            Enhances scalability
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Better win rates
+                            Validates capacity
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Showcasing success
+                            Detects issues early
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Sales compliance
+                            Enhances user experience
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Manage smartly
+                            Reduces downtime
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Communicate fast
+                            Increases reliability
                           </li>
                         </ul>
                       </div>
@@ -242,16 +242,10 @@ const TabOne = ({ setService }) => {
                     <div className="feature-tab-info">
                       <h3>Chaos Engineering</h3>
                       <p>
-                        Intrinsicly incentivize corporate synergy with accurate
-                        meta-services. Rapidiously parallel task
-                        bricks-and-clicks. Leadership skills with revolutionary
-                        convergence conveniently develop.
+                       Chaos Engineering is a practice of intentionally causing system failures to uncover weaknesses and improve resilience. 
                       </p>
                       <p>
-                        Continually expedite business systems without premier
-                        testing procedures architect principle-centered
-                        e-tailers for progressive maintain open-source
-                        solutions.
+                      By simulating real-world scenarios, it helps businesses build more robust systems that can withstand unexpected challenges, ensuring reliable performance and enhancing customer satisfaction.
                       </p>
                     </div>
                     <div className="col-lg-12 col-md-12 order-0 order-lg-1">
@@ -259,35 +253,35 @@ const TabOne = ({ setService }) => {
                         <ul className="list-unstyled d-flex flex-wrap list-two-col">
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Thought leadership
+                            Reveals weaknesses
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Personal branding
+                            Improves resilience
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Modernized prospecting
+                            Enhances reliability
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Better win rates
+                            Identifies vulnerabilities
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Showcasing success
+                            Builds confidence
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Sales compliance
+                            Enhances preparedness
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Manage smartly
+                            Proactively tests systems
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Communicate fast
+                            Optimizes performance
                           </li>
                         </ul>
                       </div>
@@ -316,16 +310,10 @@ const TabOne = ({ setService }) => {
                     <div className="feature-tab-info">
                       <h3>Cyber Security</h3>
                       <p>
-                        Performance testing is a comprehensive evaluation
-                        process that scrutinizes the responsiveness,
-                        scalability, and reliability of a system across diverse
-                        scenarios, including heavy user loads and fluctuating
-                        network conditions.
+                      Cyber Security is to protect digital systems, networks, and data from unauthorized access, cyber attacks, and other malicious activities. 
                       </p>
                       <p>
-                        Its primary goal is to uncover potential bottlenecks and
-                        guarantee the system's optimal performance and
-                        reliability under various circumstances.
+                      It aims to safeguard sensitive information, ensure the confidentiality, integrity, and availability of data, and mitigate risks posed by cyber threats in the digital environment.
                       </p>
                     </div>
                     <div className="col-lg-12 col-md-12 order-0 order-lg-1">
@@ -333,35 +321,35 @@ const TabOne = ({ setService }) => {
                         <ul className="list-unstyled d-flex flex-wrap list-two-col">
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Thought leadership
+                            Protects data
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Personal branding
+                            Prevents breaches
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Modernized prospecting
+                            Ensures compliance
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Better win rates
+                            Safeguards privacy
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Showcasing success
+                            Mitigates risks
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Sales compliance
+                            Maintains trust
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Manage smartly
+                            Enhances resilience
                           </li>
                           <li className="py-1">
                             <FaCheckCircle className="far me-2 text-primary" />
-                            Communicate fast
+                            Prevents disruptions
                           </li>
                         </ul>
                       </div>

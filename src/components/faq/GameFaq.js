@@ -1,8 +1,14 @@
+import { service_faq, service_list } from "@utils/data";
 import React from "react";
 
-export default function GameFaq() {
+export default function GameFaq({ service }) {
+  const content = service_faq?.find((x) => x.key === service);
+console.log("conetntion", content)
   return (
-    <section className="game-faq ptb-100" style={{backgroundColor:"#0f0f0f"}}>
+    <section
+      className="game-faq ptb-100"
+      style={{ backgroundColor: "#0f0f0f" }}
+    >
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-6">
@@ -31,129 +37,35 @@ export default function GameFaq() {
                 className="accordion accordion-flush"
                 id="accordionFlushExample"
               >
-                {/* One */}
-                <div className="accordion-item">
-                  <h2 className="accordion-header" id="flush-headingOne">
-                    <button
-                      className="accordion-button collapsed shadow-none"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target="#flush-collapseOne"
-                      aria-expanded="false"
-                      aria-controls="flush-collapseOne"
-                    >
-                      Are There Any Benefits Other Than Money?
-                    </button>
-                  </h2>
-                  <div
-                    id="flush-collapseOne"
-                    className="accordion-collapse collapse"
-                    aria-labelledby="flush-headingOne"
-                    data-bs-parent="#accordionFlushExample"
-                  >
-                    <div className="accordion-body">
-                      <p className="text-off-white m-0">
-                        Multiple layers of security firewalls ensure the safety
-                        of our entire web hosting environment. Thanks to the
-                        innovations in the AI field, our security services will
-                        adapt to every type of malicious attack! From Opensource
-                        applications to
-                      </p>
+                {content?.questions?.map((x,i) => {
+                  return (
+                    <div className="accordion-item">
+                      <h2 className="accordion-header" id={`flush-heading${i}`}>
+                        <button
+                          className="accordion-button collapsed shadow-none"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target={`#flush-collapse${i}`}
+                          aria-expanded="false"
+                          aria-controls={`flush-collapse${i}`}
+                        >
+                          {x.question}
+                        </button>
+                      </h2>
+                      <div
+                        id={`flush-collapse${i}`}
+                        className="accordion-collapse collapse"
+                        aria-labelledby={`flush-heading${i}`}
+                        data-bs-parent="#accordionFlushExample"
+                      >
+                        <div className="accordion-body">
+                          <p className="text-off-white m-0">{x.answer}</p>
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                </div>
-                {/* Two */}
-                <div className="accordion-item">
-                  <h2 className="accordion-header" id="flush-headingTwo">
-                    <button
-                      className="accordion-button collapsed shadow-none"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target="#flush-collapseTwo"
-                      aria-expanded="false"
-                      aria-controls="flush-collapseTwo"
-                    >
-                      Test Our Amazing Control Panel?
-                    </button>
-                  </h2>
-                  <div
-                    id="flush-collapseTwo"
-                    className="accordion-collapse collapse"
-                    aria-labelledby="flush-headingTwo"
-                    data-bs-parent="#accordionFlushExample"
-                  >
-                    <div className="accordion-body">
-                      <p className="text-off-white m-0">
-                        Multiple layers of security firewalls ensure the safety
-                        of our entire web hosting environment. Thanks to the
-                        innovations in the AI field, our security services will
-                        adapt to every type of malicious attack! From Opensource
-                        applications to
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                {/* Three */}
-                <div className="accordion-item">
-                  <h2 className="accordion-header" id="flush-headingThree">
-                    <button
-                      className="accordion-button shadow-none"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target="#flush-collapseThree"
-                      aria-expanded="false"
-                      aria-controls="flush-collapseThree"
-                    >
-                      What is a Challenge & How Do I Join One?
-                    </button>
-                  </h2>
-                  <div
-                    id="flush-collapseThree"
-                    className="accordion-collapse collapse show"
-                    aria-labelledby="flush-headingThree"
-                    data-bs-parent="#accordionFlushExample"
-                  >
-                    <div className="accordion-body">
-                      <p className="text-off-white m-0">
-                        Multiple layers of security firewalls ensure the safety
-                        of our entire web hosting environment. Thanks to the
-                        innovations in the AI field, our security services will
-                        adapt to every type of malicious attack! From Opensource
-                        applications to
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div className="accordion-item">
-                  <h2 className="accordion-header" id="flush-headingFour">
-                    <button
-                      className="accordion-button collapsed shadow-none"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target="#flush-collapseFour"
-                      aria-expanded="false"
-                      aria-controls="flush-collapseFour"
-                    >
-                      Who Do I Commpelet Against in Challeges?
-                    </button>
-                  </h2>
-                  <div
-                    id="flush-collapseFour"
-                    className="accordion-collapse collapse"
-                    aria-labelledby="flush-headingFour"
-                    data-bs-parent="#accordionFlushExample"
-                  >
-                    <div className="accordion-body">
-                      <p className="text-off-white m-0">
-                        Multiple layers of security firewalls ensure the safety
-                        of our entire web hosting environment. Thanks to the
-                        innovations in the AI field, our security services will
-                        adapt to every type of malicious attack! From Opensource
-                        applications to
-                      </p>
-                    </div>
-                  </div>
-                </div>
+                  );
+                })}
+               
               </div>
             </div>
           </div>
