@@ -270,51 +270,27 @@ const footerTemplate = [
 //navbar data
 const navHomeOne = [
   {
-    title: "Sass Company 1",
+    title: "Shift Left Perf Testing (SLPT)",
     info: "It's for SaaS Software Company",
-    href: "/",
+    href: "slpt-product",
   },
   {
-    title: "Sass Company 2",
+    title: "Java Profiler (JP) : CPU/Memory/Thread",
     info: " Modern Sass agency",
-    href: "sass-company-two",
+    href: "java-profiler",
   },
   {
-    title: "Desktop App",
+    title: "Java Memory Optimizer (JMO)",
     info: "Web Software Company",
-    href: "desktop-app",
+    href: "java-memory-optimizer",
   },
 
   {
-    title: "App Landing",
+    title: "Continuous Profiling",
     info: " App and Software Landing",
-    href: "app-landing",
+    href: "continuous-profiling",
   },
-  {
-    title: "Software Application",
-    info: "IT solutions and SaaS Application",
-    href: "software-application",
-  },
-  {
-    title: "Startup Agency",
-    info: "Different type of Agency",
-    href: "startup-agency",
-  },
-  {
-    title: "Data Analysis",
-    info: " Software & Data Analysis",
-    href: "data-analysis",
-  },
-  {
-    title: "App Landing Two",
-    info: "Software & Data Analysis",
-    href: "app-landing-two",
-  },
-  {
-    title: "IT Solution",
-    info: "IT Solution and Sass Application",
-    href: "it-solution",
-  },
+ 
 ];
 
 const navHomeTwo = [

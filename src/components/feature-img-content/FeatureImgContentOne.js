@@ -86,7 +86,7 @@ const FeatureImgContentOne = () => {
                     <FaFingerprint />
                   </span>
                 </div>
-                <h2>Match Everything to Brand and Style</h2>
+                <h2>Match Everything to Brand and Style </h2>
                 <p>
                   Intrinsicly pontificate reliable metrics with enabled.
                   Holisticly maintain clicks-and-mortar manufactured products
