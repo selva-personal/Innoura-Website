@@ -46,13 +46,15 @@ const Navbar = ({ navDark, insurance, classOption }) => {
           <Link href="/">
             <a className="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
               {scroll > headerTop || !navDark ? (
+                <div>
                 <Image
-                  width={113}
+                  width={115}
                   height={36}
                   src="/logo/innoura-logo.png"
                   alt="logo"
                   className="img-fluid logo-color"
                 />
+                </div>
               ) : (
                 <Image
                   width={113}
@@ -136,6 +138,11 @@ const Navbar = ({ navDark, insurance, classOption }) => {
           </div>
 
           <div className="action-btns text-end me-5 me-lg-0 d-none d-md-block d-lg-block">
+            <Link href="/login">
+              <a className ="btn btn-link text-decoration-none me-2">
+               Sign In 
+              </a>
+            </Link>
             <Link href="contact-us">
               <a
                 className={

@@ -113,7 +113,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                 <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
                   <div
                     className="footer-single-col"
-                    style={{ position: "absolute", width: "100%" }}
+                    style={{  width: "100%" }}
                   >
                     <h3>Our Locations</h3>
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
@@ -148,7 +148,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
             <div className="col-md-7 col-lg-7">
               <div className="copyright-text">
                 <p className="mb-lg-0 mb-md-0">
-                  © 2024 Innoura Technologies. All rights reserved.
+                  © 2024 Innoura Technologies Pvt Ltd. All rights reserved.
                   <a
                     href="https://themetags.com/"
                     className="text-decoration-none"

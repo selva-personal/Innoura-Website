@@ -151,14 +151,14 @@ const TestimonialOneData = [
 ];
 
 const registerTestimonial = [
-  {
-    active: "active show",
-    target: "testimonial-tab-1",
-    header: "The Best Template You Got to Have it!",
-    info: "Globally network long-term high-impact schemas vis-a-vis distinctive e-commerce cross-media infrastructures rather than ethical sticky alignments rather than global.",
-    name: "Joe Richard",
-    title: "Visual Designer",
-  },
+  // {
+  //   active: "active show",
+  //   target: "testimonial-tab-1",
+  //   header: "The Best Template You Got to Have it!",
+  //   info: "Globally network long-term high-impact schemas vis-a-vis distinctive e-commerce cross-media infrastructures rather than ethical sticky alignments rather than global.",
+  //   name: "Joe Richard",
+  //   title: "Visual Designer",
+  // },
   {
     target: "testimonial-tab-2",
     header: "Amazing Quiety template!",
@@ -238,7 +238,7 @@ const footerPages = [
         <FaLocationDot />
       </span>
     ),
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
+    title: "3 Shenton Way, #09-07 Shenton House, Singapore 068805 ",
     href: "/contact-us",
   },
   {
@@ -268,40 +268,83 @@ const footerPages = [
 const footerTemplate = [
   {
     image: (
-      <div className="">
+      // <div className="">
+      //   <img
+      //     src="map/innouramap.png"
+      //     width="350"
+      //     height="350"
+      //     alt="innouramap"
+      //     style={{position:"relative",bottom:"80px"}}
+      //   ></img>
+      //   <div
+      //     style={{
+
+      //       marginLeft: "207px",
+      //       position: "absolute",
+      //       top: "134px",
+      //       fontSize: "18px",
+      //     }}
+      //   >
+      //     <Tooltip title="INDIA">
+      //       <span style={{ color: "yellow" }}>
+      //         {" "}
+      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+      //       </span>
+      //     </Tooltip>
+      //   </div>
+
+      //   <div
+      //     style={{
+      //       marginLeft: "227px",
+      //       position: "absolute",
+      //       top: "146px",
+      //       fontSize: "18px",
+      //     }}
+      //   >
+      //     <Tooltip title="SINGAPORE">
+      //       <span style={{ color: "yellow" }}>
+      //         {" "}
+      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+      //       </span>
+      //     </Tooltip>
+      //   </div>
+      // </div>
+      <div style={{position:"absolute"}}>
         <img
-          src="http://74.235.161.82/wp-content/uploads/2020/01/innouramap.svg"
+          src="map/innouramap.png"
+          width="100%"
+          height="auto"
           alt="innouramap"
-        ></img>
+          style={{ position: "relative", bottom: "80px", maxWidth: "350px" }}
+        />
         <div
           style={{
-          
-            marginLeft: "207px",
+            marginLeft: "237px",
             position: "absolute",
-            top: "134px",
+            top: "85px",
             fontSize: "18px",
           }}
         >
           <Tooltip title="INDIA">
-            <span style={{ color: "yellow" }}>
+            <span style={{ color: "red" }}>
               {" "}
-              <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
             </span>
           </Tooltip>
         </div>
 
         <div
           style={{
-            marginLeft: "227px",
+            marginLeft: "257px",
             position: "absolute",
-            top: "146px",
+            top: "91px",
             fontSize: "18px",
           }}
         >
           <Tooltip title="SINGAPORE">
-            <span style={{ color: "yellow" }}>
+            <span style={{ color: "red" }}>
               {" "}
-              <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
             </span>
           </Tooltip>
         </div>

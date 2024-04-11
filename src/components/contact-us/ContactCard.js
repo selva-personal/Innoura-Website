@@ -59,8 +59,8 @@ const ContactCard = () => {
               <div className="contact-promo-info mb-4">
                 <h5>Singapore</h5>
                 <p>
-                  Innoura Technologies Pvt Ltd, <br />Temsasek Boulevard, Suntec Tower
-                  2, #09-01 Singapore 038989.
+                  Innoura Technologies Pvt Ltd, <br />3 Shenton Way, #09-07
+Shenton House, Singapore 068805
                 </p>
               </div>
               {/* <a

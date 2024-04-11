@@ -16,17 +16,21 @@ const Login = () => {
         <div className="container">
           <div className="row align-items-center justify-content-center">
             <div className="col-lg-5 col-md-8 col-12">
+              <div>
               <Link href="/">
                 <a className="mb-5 d-xl-block d-lg-block text-center">
+           
                   <Image
                     width={113}
                     height={36}
-                    src="/logo-white.png"
+                    src="/logo/white-logo-innoura.png"
                     alt="logo"
                     className="img-fluid"
                   />
+             
                 </a>
               </Link>
+              </div>
               <div className="register-wrap p-5 bg-light shadow rounded-custom">
                 <h1 className="h3">Nice to Seeing You Again</h1>
                 <p className="text-muted">

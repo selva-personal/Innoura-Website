@@ -14,7 +14,7 @@ import React from "react";
 
 const DigitalMarketing = () => {
   return (
-    <Layout title="Digital Marketing">
+    <Layout title="Home">
       <Navbar />
       <HeroFourteen />
       <CustomerBrand />

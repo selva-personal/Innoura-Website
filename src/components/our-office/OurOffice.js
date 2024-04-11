@@ -33,8 +33,8 @@ const OurOffice = () => {
                 <div className="office-info">
                   <h5>Singapore</h5>
                   <address>
-                  1007 N Orange <br /> St. 4th Floor Ste. 1382 Wilmington, <br />
-                  New Castle, DE- 19801
+                  3 Shenton Way, #09-07 <br /> Shenton House, <br />
+                  Singapore 068805
                   </address>
                 </div>
               </div>
