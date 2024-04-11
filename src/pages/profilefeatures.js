@@ -2,7 +2,7 @@ import { ItServiceData } from "@utils/data";
 import Image from "next/image";
 import React from "react";
 
-const ServiceIt = () => {
+const ProfileFeatures = () => {
   return (
     <section className="services-icon ptb-120">
       <div className="container">
@@ -45,4 +45,4 @@ const ServiceIt = () => {
   );
 };
 
-export default ServiceIt;
+export default ProfileFeatures;

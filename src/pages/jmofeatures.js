@@ -1,9 +1,9 @@
 import React from "react";
 import Link from "next/link";
 
-export default function GameServices() {
+export default function JmoFeatures() {
   return (
-    <section className="game-services ptb-100">
+    <section className="game-services " style={{padding:"176px 0"}}>
       <div className="game-service-bg pt-60 pb-60">
         <div className="container">
           <div className="row  align-items-center">

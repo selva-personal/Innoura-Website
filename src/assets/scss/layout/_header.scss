@@ -31,9 +31,11 @@
 }
 
 .dropdown-grid.width-full {
-  grid-template-columns: 1fr 1fr;
-  width: 650px;
+  grid-template-columns: 1fr ;
+  width: 412px;
 }
+
+
 .width-full-3 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr 1fr 1fr;
