@@ -14,6 +14,9 @@ import { BsFillEnvelopeFill, BsHeadset } from "react-icons/bs";
 import { FaLaptopCode, FaRegClock, FaRegTrashAlt } from "react-icons/fa";
 import { FaLocationDot } from "react-icons/fa6";
 import { MdPhoneCallback } from "react-icons/md";
+import Circle from "@components/common/Circle";
+import colour from "sharp/lib/colour";
+import { Tooltip } from "antd";
 
 const IconBoxData = [
   {
@@ -221,21 +224,39 @@ const footerPrimaryPages = [
 
 const footerPages = [
   {
-    icon:  <span className="fad fa-1x text-white"><BsFillEnvelopeFill /></span>,
-    title:<div>contactus@innoura.com</div>,
+    icon: (
+      <span className="fad fa-1x text-white">
+        <BsFillEnvelopeFill />
+      </span>
+    ),
+    title: <div>contactus@innoura.com</div>,
     href: "",
   },
   {
-    icon:<span className="fad fa-1x text-white"><FaLocationDot /></span>,
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
+    icon: (
+      <span className="fad fa-1x text-white">
+        <FaLocationDot />
+      </span>
+    ),
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
     href: "/contact-us",
   },
   {
-    icon: <span className="fad fa-1x text-white"><FaLocationDot /></span>,
-    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+    icon: (
+      <span className="fad fa-1x text-white">
+        <FaLocationDot />
+      </span>
+    ),
+    title:
+      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
-  {icon: <span className="fad fa-1x text-white"><MdPhoneCallback /></span> ,
+  {
+    icon: (
+      <span className="fad fa-1x text-white">
+        <MdPhoneCallback />
+      </span>
+    ),
     title: "+914447835097",
     href: "/contact-us",
   },
@@ -246,17 +267,47 @@ const footerPages = [
 ];
 const footerTemplate = [
   {
-    // title: "Help",
-   
-    image:
-    <div>
-    <img src ="http://74.235.161.82/wp-content/uploads/2020/01/innouramap.svg" alt="innouramap"></img>
-    {/* <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="top" title="Singapore">.
-     </button>
-     <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="top" title="India">.
-     </button> */}
-    </div>,
-    
+    image: (
+      <div className="">
+        <img
+          src="http://74.235.161.82/wp-content/uploads/2020/01/innouramap.svg"
+          alt="innouramap"
+        ></img>
+        <div
+          style={{
+          
+            marginLeft: "207px",
+            position: "absolute",
+            top: "134px",
+            fontSize: "18px",
+          }}
+        >
+          <Tooltip title="INDIA">
+            <span style={{ color: "yellow" }}>
+              {" "}
+              <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+            </span>
+          </Tooltip>
+        </div>
+
+        <div
+          style={{
+            marginLeft: "227px",
+            position: "absolute",
+            top: "146px",
+            fontSize: "18px",
+          }}
+        >
+          <Tooltip title="SINGAPORE">
+            <span style={{ color: "yellow" }}>
+              {" "}
+              <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+            </span>
+          </Tooltip>
+        </div>
+      </div>
+    ),
+
     href: "",
   },
   // {
@@ -950,7 +1001,7 @@ export const faqQuestions = [
   },
 ];
 //blog data
- const blogFeatureData = [
+const blogFeatureData = [
   {
     image:
       "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
@@ -960,7 +1011,8 @@ export const faqQuestions = [
       "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
+    header:
+      "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -970,9 +1022,8 @@ export const faqQuestions = [
 
     path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
 
-    path:"unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
-    readingTime:"2mins"
-
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    readingTime: "2mins",
   },
   {
     image:
@@ -982,7 +1033,8 @@ export const faqQuestions = [
     header:
       "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    header: "GC is crucial for memory management. Log analysis boosts performance.",
+    header:
+      "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
 
     profilePic: "/testimonial/1.jpg",
@@ -992,9 +1044,8 @@ export const faqQuestions = [
 
     path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
 
-    readingTime:"3mins",
-    path:"comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools"
-
+    readingTime: "3mins",
+    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
   },
   {
     image:
@@ -1005,7 +1056,8 @@ export const faqQuestions = [
       "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "Maximizing Software Performance with Datadog's Continuous Profiling",
+    header:
+      "Maximizing Software Performance with Datadog's Continuous Profiling",
     info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
 
     profilePic: "/testimonial/3.jpg",
@@ -1015,9 +1067,8 @@ export const faqQuestions = [
 
     path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
-    readingTime:"3mins",
-    path:"software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"
-
+    readingTime: "3mins",
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
   },
   {
     image:
@@ -1038,9 +1089,8 @@ export const faqQuestions = [
 
     path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
-    readingTime:"4mins",
-    path:"evaluating-software-health-the-role-of-performance-testing-techniques"
-
+    readingTime: "4mins",
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
   },
   {
     image:
@@ -1051,7 +1101,8 @@ export const faqQuestions = [
       "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software development, app health impacts user experience and operations.",
+    header:
+      "In software development, app health impacts user experience and operations.",
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
     profilePic: "/testimonial/5.jpg",
@@ -1061,9 +1112,8 @@ export const faqQuestions = [
 
     path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
-    readingTime:"2mins",
-    path:"maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics"
-
+    readingTime: "2mins",
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
   },
 ];
 
