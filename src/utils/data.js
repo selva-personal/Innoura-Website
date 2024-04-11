@@ -10,8 +10,13 @@ import {
   BiError,
 } from "react-icons/bi";
 import { HiOutlineAcademicCap } from "react-icons/hi";
-import { BsHeadset } from "react-icons/bs";
+import { BsFillEnvelopeFill, BsHeadset } from "react-icons/bs";
 import { FaLaptopCode, FaRegClock, FaRegTrashAlt } from "react-icons/fa";
+import { FaLocationDot } from "react-icons/fa6";
+import { MdPhoneCallback } from "react-icons/md";
+import Circle from "@components/common/Circle";
+import colour from "sharp/lib/colour";
+import { Tooltip } from "antd";
 
 const IconBoxData = [
   {
@@ -146,14 +151,14 @@ const TestimonialOneData = [
 ];
 
 const registerTestimonial = [
-  {
-    active: "active show",
-    target: "testimonial-tab-1",
-    header: "The Best Template You Got to Have it!",
-    info: "Globally network long-term high-impact schemas vis-a-vis distinctive e-commerce cross-media infrastructures rather than ethical sticky alignments rather than global.",
-    name: "Joe Richard",
-    title: "Visual Designer",
-  },
+  // {
+  //   active: "active show",
+  //   target: "testimonial-tab-1",
+  //   header: "The Best Template You Got to Have it!",
+  //   info: "Globally network long-term high-impact schemas vis-a-vis distinctive e-commerce cross-media infrastructures rather than ethical sticky alignments rather than global.",
+  //   name: "Joe Richard",
+  //   title: "Visual Designer",
+  // },
   {
     target: "testimonial-tab-2",
     header: "Amazing Quiety template!",
@@ -192,16 +197,20 @@ const footerPrimaryPages = [
     href: "/",
   },
   {
-    title: "About ",
-    href: "/about-us",
+    title: "Services ",
+    href: "/services",
   },
   {
-    title: "Services",
+    title: "Product",
     href: "/services",
   },
   {
     title: "Blogs",
-    href: "/career",
+    href: "/blogs",
+  },
+  {
+    title: "About",
+    href: "/about-us",
   },
   // {
   //   title: "Integrations",
@@ -215,10 +224,29 @@ const footerPrimaryPages = [
 
 const footerPages = [
   {
-    title: " contact@innoura.com",
+    icon: (
+      <span className="fad fa-1x text-white">
+        <BsFillEnvelopeFill />
+      </span>
+    ),
+    title: <div>contactus@innoura.com</div>,
+    href: "",
+  },
+  {
+    icon: (
+      <span className="fad fa-1x text-white">
+        <FaLocationDot />
+      </span>
+    ),
+    title: "3 Shenton Way, #09-07 Shenton House, Singapore 068805 ",
     href: "/contact-us",
   },
   {
+    icon: (
+      <span className="fad fa-1x text-white">
+        <FaLocationDot />
+      </span>
+    ),
     title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
 
     href: "/blogs",
@@ -233,8 +261,13 @@ const footerPages = [
     href: "/contact-us",
   },
   {
-    title: "+1 (302) 956-4566",
-    href: "/career-single",
+    icon: (
+      <span className="fad fa-1x text-white">
+        <MdPhoneCallback />
+      </span>
+    ),
+    title: "+914447835097",
+    href: "/contact-us",
   },
   // {
   //   title: "Services Single",
@@ -242,10 +275,93 @@ const footerPages = [
   // },
 ];
 const footerTemplate = [
-  // {
-  //   title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097",
-  //   href: "/contact-us",
-  // },
+  {
+    image: (
+      // <div className="">
+      //   <img
+      //     src="map/innouramap.png"
+      //     width="350"
+      //     height="350"
+      //     alt="innouramap"
+      //     style={{position:"relative",bottom:"80px"}}
+      //   ></img>
+      //   <div
+      //     style={{
+
+      //       marginLeft: "207px",
+      //       position: "absolute",
+      //       top: "134px",
+      //       fontSize: "18px",
+      //     }}
+      //   >
+      //     <Tooltip title="INDIA">
+      //       <span style={{ color: "yellow" }}>
+      //         {" "}
+      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+      //       </span>
+      //     </Tooltip>
+      //   </div>
+
+      //   <div
+      //     style={{
+      //       marginLeft: "227px",
+      //       position: "absolute",
+      //       top: "146px",
+      //       fontSize: "18px",
+      //     }}
+      //   >
+      //     <Tooltip title="SINGAPORE">
+      //       <span style={{ color: "yellow" }}>
+      //         {" "}
+      //         <Circle textColor={"text"} class="btn btn-secondary"></Circle>
+      //       </span>
+      //     </Tooltip>
+      //   </div>
+      // </div>
+      <div style={{position:"absolute"}}>
+        <img
+          src="map/innouramap.png"
+          width="100%"
+          height="auto"
+          alt="innouramap"
+          style={{ position: "relative", bottom: "80px", maxWidth: "350px" }}
+        />
+        <div
+          style={{
+            marginLeft: "237px",
+            position: "absolute",
+            top: "85px",
+            fontSize: "18px",
+          }}
+        >
+          <Tooltip title="INDIA">
+            <span style={{ color: "red" }}>
+              {" "}
+              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
+            </span>
+          </Tooltip>
+        </div>
+
+        <div
+          style={{
+            marginLeft: "257px",
+            position: "absolute",
+            top: "91px",
+            fontSize: "18px",
+          }}
+        >
+          <Tooltip title="SINGAPORE">
+            <span style={{ color: "red" }}>
+              {" "}
+              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
+            </span>
+          </Tooltip>
+        </div>
+      </div>
+    ),
+
+    href: "",
+  },
   // {
   //   title: "Support",
   //   href: "/help-center",
@@ -833,45 +949,45 @@ const integrationOneLeft = [
 //ourTeam data
 const ourTeam = [
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-1.jpg",
+    name: "Prem Kumar",
+    title: "Chairman/Co-Founder",
+    image: "/coreteam/team-1.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
+    name: "S R Venkatramanan",
+    title: "Senior Advisor",
     image: "/team/team-2.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
+    name: "Riaz Ebrahim Mohamed",
+    title: "Cyber Security Expert",
     image: "/team/team-3.jpg",
   },
   {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-4.jpg",
+    name: "Thiru Kumaran",
+    title: "Advisor",
+    image: "/coreteam/team-4.jpg",
   },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-5.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-6.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-7.jpg",
-  },
-  {
-    name: "John Sullivan",
-    title: "Front End Developer",
-    image: "/team/team-8.jpg",
-  },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-5.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-6.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-7.jpg",
+  // },
+  // {
+  //   name: "John Sullivan",
+  //   title: "Front End Developer",
+  //   image: "/team/team-8.jpg",
+  // },
 ];
 
 // Services

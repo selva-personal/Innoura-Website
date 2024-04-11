@@ -7,22 +7,29 @@ export default function DigiWhyChoose() {
         <div className="row align-content-center justify-content-between">
           <div className="col-lg-6 col-md-12">
             <div className="digi-why-left">
-              <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" />
+           
+                   <img
+                    src="home-choose/choose.png"
+                    className="shadow img-fluid"
+                    alt="shape"
+                  />
+              {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
               <ul className="list-unstyled d-none d-md-block">
+              
                 <li>
-                  <img
-                    src="/dg-shape-1.png"
-                    className="shadow img-fluid"
+                <img
+                    src="/home-choose/image.png" 
+                    className="img-fluid"
                     alt="shape"
                   />
                 </li>
                 <li>
-                  <img
-                    src="/dg-shape-2.png"
-                    className="shadow img-fluid"
+                <img
+                    src="/home-choose/image2.png" 
+                    className="img-fluid"
                     alt="shape"
                   />
-                </li>
+                  </li>
               </ul>
             </div>
           </div>

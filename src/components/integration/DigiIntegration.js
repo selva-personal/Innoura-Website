@@ -30,7 +30,7 @@ export default function DigiIntegration() {
             <div className="col-lg-6">
               <div className="text-center mb-5">
                 <div>
-                  <span className="span-arrow text-pink">Custome Feedback</span>
+                  <span className="span-arrow text-pink">Customer Feedback</span>
                   <img
                     src="/arro-right.svg"
                     className="img-fluid"
@@ -56,7 +56,7 @@ export default function DigiIntegration() {
                     <div className="d-md-flex align-items-center digi-testimonial-single border bg-white shadow-lg">
                       <div className="text-center text-md-start">
                         <img
-                          src="/digi-t-1.png"
+                          src="customer-feedback/digi-t-1.png"
                           className="me-md-4 mb-4 mb-md-0"
                           alt="Person"
                         />
@@ -82,7 +82,7 @@ export default function DigiIntegration() {
                     <div className="d-md-flex align-items-center digi-testimonial-single border bg-white shadow-lg">
                       <div className="text-center text-md-start">
                         <img
-                          src="/digi-t-1.png"
+                          src="customer-feedback/digi-t-1.png"
                           className="me-md-4 mb-4 mb-md-0"
                           alt="Person"
                         />
@@ -108,7 +108,7 @@ export default function DigiIntegration() {
                     <div className="d-md-flex align-items-center digi-testimonial-single border bg-white shadow-lg">
                       <div className="text-center text-md-start">
                         <img
-                          src="/digi-t-1.png"
+                          src="customer-feedback/digi-t-1.png"
                           className="me-md-4 mb-4 mb-md-0"
                           alt="Person"
                         />

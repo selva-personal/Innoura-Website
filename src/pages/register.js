@@ -19,8 +19,8 @@ const Register = () => {
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-lg-10 col-12">
-              <div className="pricing-content-wrap bg-custom-light rounded-custom shadow-lg">
-                <div className="price-feature-col pricing-feature-info text-white left-radius p-5 order-1 order-lg-0">
+              <div className="pricing-content-wrap rounded-custom shadow-lg" style={{alignItems:"center",justifyContent:"center"}}>
+                {/* <div className="price-feature-col pricing-feature-info text-white left-radius p-5 order-1 order-lg-0">
                   <Link href="/">
                     <a className="mb-5 d-none d-xl-block d-lg-block">
                       <Image
@@ -144,7 +144,7 @@ const Register = () => {
                       </ul>
                     </div>
                   </div>
-                </div>
+                </div> */}
                 <div className="price-feature-col pricing-action-info p-5 right-radius bg-light order-0 order-lg-1">
                   <a
                     href="index.html"

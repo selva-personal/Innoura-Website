@@ -12,7 +12,7 @@ const OurTeam = () => {
           <div className="col-lg-6 col-md-12">
             <div className="section-heading text-center">
               <h5 className="h6 text-primary">Our Team</h5>
-              <h2>The People Behind Quiety</h2>
+              <h2>The People Behind Innoura</h2>
               <p>
                 Intrinsicly strategize cutting-edge before interoperable
                 applications incubate extensive expertise through integrated
@@ -26,8 +26,8 @@ const OurTeam = () => {
             <div key={i + 1} className="col-lg-3 col-md-6">
               <div className="team-single-wrap mb-5">
                 <div className="team-img rounded-custom">
-                  <Image width={306} height={306} src={team.image} alt="team" />
-                  <ul className="list-unstyled team-social-list d-flex flex-column mb-0">
+                  <Image width={300} height={320} src={team.image} alt="team" />
+                  {/* <ul className="list-unstyled team-social-list d-flex flex-column mb-0">
                     <li className="list-inline-item">
                       <Link href="#!">
                         <a>
@@ -64,7 +64,7 @@ const OurTeam = () => {
                         </a>
                       </Link>
                     </li>
-                  </ul>
+                  </ul> */}
                 </div>
                 <div className="team-info mt-4 text-center">
                   <h5 className="h6 mb-1">{team.name} </h5>

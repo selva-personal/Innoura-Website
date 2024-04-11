@@ -15,9 +15,10 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
           {title
             ? `Innoura | ${title}`
             : "Innoura Website"}
+          
         </title>
         {desc && <meta name="description" content={desc} />}
-        <link rel="icon" href="/favicon.png" />
+        <link rel="icon" href="/logo/favicon.png" />
       </Head>
 <Navbar  classOption="navbar-light"/>
       {children}
