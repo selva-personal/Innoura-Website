@@ -15,7 +15,6 @@ import React from "react";
 const DigitalMarketing = () => {
   return (
     <Layout title="Home">
-      <Navbar />
       <HeroFourteen />
       <CustomerBrand />
       <DigiSerives />
@@ -25,7 +24,6 @@ const DigitalMarketing = () => {
       <DigiIntegration />
       <DigiBlog />
       <DigiContact />
-      <Footer footerGradient />
     </Layout>
   );
 };

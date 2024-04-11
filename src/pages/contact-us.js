@@ -10,7 +10,7 @@ import ContactFAQ from '@components/contact-us/ContactFaq';
 const ContactUs = () => {
   return (
     <Layout title="Contact Us" desc="This is contact us page">
-      <Navbar classOption="navbar-light" />
+    
       <PageHeader
         title="Contact Us"
         desc="Seamlessly actualize client-based users after out-of-the-box value data through frictionless expertise. Proactively coordinate quality quality vectors vis-a-vis supply chains. Quickly engage client-centric web services."
@@ -18,7 +18,7 @@ const ContactUs = () => {
       <ContactCard />
       <ContactForm />
       <ContactFAQ/>
-      <Footer />
+  
     </Layout>
   );
 };

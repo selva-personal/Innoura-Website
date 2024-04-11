@@ -26,6 +26,7 @@ const Login = () => {
                     src="/logo/white-logo-innoura.png"
                     alt="logo"
                     className="img-fluid"
+                   
                   />
              
                 </a>
