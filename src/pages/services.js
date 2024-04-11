@@ -1,26 +1,28 @@
-import React from "react";
-
+import React, { useState } from "react";
 import Layout from "@layout/Layout";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
 import PageHeader from "@components/common/PageHeader";
-import ServiceOne from "@components/services/ServiceOne";
-import SupportOne from "@components/support/SupportOne";
-import TestimonialTwo from "@components/testimonial/TestimonialTwo";
+import TabOne from "@components/services/TabOne";
+import ContactForm from "@components/contact-us/ContactForm";
+import { service_list } from "@utils/data";
+import ServiceFAQ from "@components/services/ServiceFaq";
+import ServiceTypes from "@components/services/ServiceTypes";
+import Features from "@components/services/Features";
 
 const services = () => {
+const [service, setService] = useState("Performance Engineering")
   return (
     <Layout title="Services" desc="this is services page  ">
-      <Navbar classOption="navbar-light" />
       <PageHeader
-        title="We are Development Experts"
-        desc="Seamlessly actualize client-based users after out-of-the-box value. Globally embrace strategic data through frictionless expertise."
+        title="Quality Software Services"
+        desc="Elevating businesses with seamless, reliable software solutions. Your partner for quality software services excellence."
       />
+      <TabOne items={service_list} setService={setService}/>
+      <ServiceTypes service={service}/>
 
-      <ServiceOne />
-      <TestimonialTwo sectionBgClass="bg-white" swiperBgClass="bg-white" />
-      <SupportOne className="true" />
-      <Footer footerLight />
+      <Features service={service}/>
+
+      <ServiceFAQ service={service} />
+      <ContactForm/>
     </Layout>
   );
 };

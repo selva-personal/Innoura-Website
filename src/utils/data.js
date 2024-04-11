@@ -219,8 +219,8 @@ const footerPages = [
     href: "/contact-us",
   },
   {
-    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 " ,
-    
+    title: "9 Temsasek Boulevard, Suntec Tower 2,#09-01 Singapore-038989 ",
+
     href: "/blogs",
   },
   {
@@ -228,7 +228,8 @@ const footerPages = [
     href: "/blog-single",
   },
   {
-    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+    title:
+      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
     href: "/contact-us",
   },
   {
@@ -873,6 +874,297 @@ const ourTeam = [
   },
 ];
 
+// Services
+
+export const service_list = [
+  {
+    title: "Performance Engineering",
+    description:
+      "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
+    types: [
+      {
+        name: "Capacity Planning",
+        description: "Evaluating infrastructure needs based on projected traffic patterns.",
+      },
+      {
+        name: "Load Testing",
+        description: "Simulating real-world loads to test systems under high traffic.",
+      },
+      {
+        name: "Performance Monitoring",
+        description: "Ongoing analysis of system performance to ensure optimal operation.",
+      },
+      {
+        name: "Performance optimization",
+        description: "Tweaking systems to improve speed and efficiency.",
+      },
+      {
+        name: "Scalability Solutions",
+        description: "Designing systems to scale seamlessly with increased demand.",
+      },
+    ],
+    features:[
+     
+      {
+        name: "High Processing Speed",
+        description: "Rate at which the system processes tasks or transactions is higher.",
+      },
+      {
+        name: "Zero Failure Frequency",
+        description: "Rate of occurrence for system errors or failures are low.",
+      },
+      {
+        name: "Efficient Resource Use",
+        description: "Optimal utilization of system resources like CPU and memory.",
+      },
+      {
+        name: "Elevated Workload Handling",
+        description: "System's capability to manage varying workloads effectively.",
+      },
+    ]
+  },
+  {
+    title: "Performance Testing",
+      types: [
+        {
+          name: "Stress testing",
+          description: "Stress testing involves testing the system's performance beyond its capacity to determine its breaking point and identify any potential failures.",
+        },
+        {
+          name: "Volume Testing",
+          description: "Volume testing involves testing the system's performance with a large volume of data to determine its capacity and identify any performance issues related to data handling.",
+        },
+        {
+          name: "Spike Testing",
+          description: "Spike testing involves testing the system's performance under a sudden and extreme workload to determine its ability to handle unexpected spikes in user traffic.",
+        },
+        
+        {
+          name: "Endurance testing",
+          description: "Endurance testing involves testing the system's performance over an extended period to determine its stability and identify any performance degradation over time.",
+        },
+        
+        {
+          name: "Component-level performance testing",
+          description: "Component-level performance testing involves testing the performance of individual components of the system, such as databases or APIs, to identify any performance issues at the component level.",
+        },
+        
+      ],
+      features:[
+     
+        {
+          name: "High Performance Validation",
+          description: "Performance Validation ensures high performance standards.",
+        },
+        {
+          name: "Precise Weakness Identification",
+          description: "Stability Verification identifies weaknesses with high precision.",
+        },
+        {
+          name: "Sudden Surge Testing Precision",
+          description: "Response Evaluation effectively tests sudden surges with precision.",
+        },
+        {
+          name: "Concurrent Handling Assurance",
+          description: "High Parallel Operation Analysis ensures effective concurrent handling.",
+        },
+      ]
+  },
+  {
+    title: "Chaos Engineering",
+      types: [
+        {
+          name: "Fault Injection Testing",
+          description: "Introduction of faults, errors, or failures into a system to evaluate its resilience and identify potential weaknesses.",
+        },
+        {
+          name: "Resource Exhaustion Testing",
+          description: "Evaluating system resilience by intentionally depleting critical resources, such as CPU, memory, or disk space, to identify potential failure points.",
+        },
+        {
+          name: "Resilience Consulting",
+          description: "Evaluating how well a system can handle disruptions in the underlying infrastructure, including cloud services, servers, and data storage.",
+        },
+        
+      
+      ],
+      features:[
+     
+        {
+          name: "High Fault Injection",
+          description: "Elevate system resilience testing with failure injection.",
+        },
+        {
+          name: "Maximize Automated Testing",
+          description: "Optimize chaos experiments with automated testing tools.",
+        },
+        {
+          name: "Elevated Controlled Environment",
+          description: "Minimize risks by testing in an advanced controlled environment.",
+        },
+        {
+          name: "Advanced Failure Response Analysis",
+          description: "Analyze responses to failures for peak resilience improvement.",
+        },
+      ]
+  },
+  {
+    title: "Cyber Security",
+      types: [
+        {
+          name: "Vulnerability Assessment",
+          description: "Identifying security weaknesses in your system",
+        },
+        {
+          name: "Penetration Testing",
+          description: "Simulating cyber-attacks to test defences.",
+        },
+        {
+          name: "Incident Response Planning",
+          description: "Preparing strategies for responding to cyber threats.",
+        },
+        {
+          name: "Compliance Audits",
+          description: "Ensuring adherence to relevant cybersecurity standards and regulations.",
+        },
+        
+        {
+          name: "Security Awareness",
+          description: "Educating staff on cyber security best practices.",
+        },
+      ],
+      features:[
+     
+        {
+          name: "High Vulnerability Assessment",
+          description: "Elevated identification of security weaknesses in your system.",
+        },
+        {
+          name: "Maximize Penetration Testing",
+          description: "Optimize cyber-attack simulations to test defenses.",
+        },
+        {
+          name: "Superior Incident Response Planning",
+          description: "Enhance strategies for responding to cyber threats.",
+        },
+        {
+          name: "Advanced Compliance Audits",
+          description: "Amplify adherence to cybersecurity standards and regulations.",
+        },
+      ]
+  },
+];
+
+export const service_faq = [
+  {
+    key: "Performance Engineering",
+    questions: [
+      {
+        question: "Why is performance engineering important for software development?",
+        answer:
+          "Performance engineering is crucial because it helps identify and address performance issues early in the development cycle, ensuring that applications meet user expectations for speed, reliability, and scalability.",
+      },
+      {
+        question: "What are the key components of performance engineering?",
+        answer:
+          "The key components of performance engineering include performance testing, profiling, monitoring, and optimization. These activities aim to assess, analyze, and enhance the performance of software applications.",
+      },
+      {
+        question:
+          "How does performance engineering differ from traditional testing methods?",
+        answer:
+          "Performance engineering goes beyond traditional testing methods by focusing on the overall performance of an application under various load conditions. It involves proactive measures to optimize performance rather than just detecting and fixing bugs.",
+      },
+      {
+        question:
+          "What significance does performance engineering hold for a website?",
+        answer:
+          "Performance engineering is crucial for websites as it directly influences user experience and business outcomes. Optimal performance ensures fast loading times, responsive interactions, and efficient handling of traffic, leading to higher engagement and conversions.",
+      },
+    ],
+  },
+  {
+    key: "Performance Testing",
+    questions: [
+      {
+        question: "Why is performance testing important?",
+        answer:
+          "Performance testing is essential for identifying and resolving performance issues before they impact end-users, ensuring optimal system performance, reliability, and user satisfaction.",
+      },
+      {
+        question: "What are the different types of performance testing?",
+        answer:
+          "The main types of performance testing include load testing, stress testing, scalability testing, endurance testing, and spike testing, each focusing on different aspects of system performance under various conditions.",
+      },
+      {
+        question:
+          "When should performance testing be conducted?",
+        answer:
+          "Performance testing should be conducted throughout the software development lifecycle, from early stages to production, to proactively identify and address performance bottlenecks and ensure optimal system performance.",
+      },
+      {
+        question:
+          "What tools are used for performance testing?",
+        answer:
+          "There are various performance testing tools available, such as JMeter, LoadRunner, Gatling, and Apache Benchmark, each offering features for simulating different types of workloads, analyzing performance metrics, and identifying performance issues.",
+      },
+    ],
+  },
+  {
+    key: "Chaos Engineering",
+    questions: [
+      {
+        question: "Why is chaos engineering important?",
+        answer:
+          "Chaos engineering helps organizations identify vulnerabilities in their systems, improve overall resilience, and enhance readiness to withstand unexpected disruptions.",
+      },
+      {
+        question: "How does chaos engineering work?",
+        answer:
+          "Chaos engineering involves deliberately injecting faults or disturbances into systems in a controlled manner to observe how they respond and identify weaknesses that could lead to failures.",
+      },
+      {
+        question:
+          "What are the benefits of chaos engineering?",
+        answer:
+          "Chaos engineering helps organizations build more robust and reliable systems, improve incident response capabilities, and enhance customer satisfaction by reducing downtime and mitigating the impact of failures.",
+      },
+      {
+        question:
+          "When should chaos engineering be implemented?",
+        answer:
+          "Chaos engineering should be implemented continuously throughout the software development lifecycle to proactively identify and address weaknesses in systems and ensure they can withstand unexpected challenges.",
+      },
+    ],
+  },
+  {
+    key: "Cyber Security",
+    questions: [
+      {
+        question: "Why is cybersecurity important?",
+        answer:
+          "Cybersecurity is important because it helps safeguard sensitive information, ensures the confidentiality, integrity, and availability of data, and mitigates risks posed by cyber threats.",
+      },
+      {
+        question: "What are common cyber threats?",
+        answer:
+          "Common cyber threats include malware, phishing attacks, ransomware, DDoS attacks, insider threats, and social engineering, among others.",
+      },
+      {
+        question:
+          "How can individuals and organizations improve cybersecurity?",
+        answer:
+          "Individuals and organizations can improve cybersecurity by implementing strong passwords, using multi-factor authentication, keeping software updated, educating users about cyber risks, and implementing security measures such as firewalls and antivirus software.",
+      },
+      {
+        question:
+          "What are the consequences of a cyber breach?",
+        answer:
+          "The consequences of a cyber breach can include financial losses, damage to reputation, legal and regulatory penalties, disruption of operations, loss of customer trust, and potential data breaches leading to identity theft or fraud.",
+      },
+    ],
+  },
+];
 // FAQ
 
 export const faqQuestions = [
@@ -912,7 +1204,7 @@ export const faqQuestions = [
   },
 ];
 //blog data
- const blogFeatureData = [
+const blogFeatureData = [
   {
     image:
       "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
@@ -922,7 +1214,8 @@ export const faqQuestions = [
       "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
+    header:
+      "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -932,9 +1225,8 @@ export const faqQuestions = [
 
     path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
 
-    path:"unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
-    readingTime:"2mins"
-
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    readingTime: "2mins",
   },
   {
     image:
@@ -944,7 +1236,8 @@ export const faqQuestions = [
     header:
       "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    header: "GC is crucial for memory management. Log analysis boosts performance.",
+    header:
+      "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
 
     profilePic: "/testimonial/1.jpg",
@@ -954,9 +1247,8 @@ export const faqQuestions = [
 
     path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
 
-    readingTime:"3mins",
-    path:"comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools"
-
+    readingTime: "3mins",
+    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
   },
   {
     image:
@@ -967,7 +1259,8 @@ export const faqQuestions = [
       "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "Maximizing Software Performance with Datadog's Continuous Profiling",
+    header:
+      "Maximizing Software Performance with Datadog's Continuous Profiling",
     info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
 
     profilePic: "/testimonial/3.jpg",
@@ -977,9 +1270,8 @@ export const faqQuestions = [
 
     path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
-    readingTime:"3mins",
-    path:"software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"
-
+    readingTime: "3mins",
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
   },
   {
     image:
@@ -1000,9 +1292,8 @@ export const faqQuestions = [
 
     path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
-    readingTime:"4mins",
-    path:"evaluating-software-health-the-role-of-performance-testing-techniques"
-
+    readingTime: "4mins",
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
   },
   {
     image:
@@ -1013,7 +1304,8 @@ export const faqQuestions = [
       "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
     info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
 
-    header: "In software development, app health impacts user experience and operations.",
+    header:
+      "In software development, app health impacts user experience and operations.",
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
     profilePic: "/testimonial/5.jpg",
@@ -1023,9 +1315,8 @@ export const faqQuestions = [
 
     path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
-    readingTime:"2mins",
-    path:"maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics"
-
+    readingTime: "2mins",
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
   },
 ];
 

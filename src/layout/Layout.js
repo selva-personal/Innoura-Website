@@ -1,5 +1,7 @@
 import React from "react";
 import Head from "next/head";
+import Navbar from "./Header/Navbar";
+import Footer from "./Footer/Footer";
 
 const Layout = ({ children, title, desc, hasClass, classOpt }) => {
   return (
@@ -17,8 +19,9 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
         {desc && <meta name="description" content={desc} />}
         <link rel="icon" href="/favicon.png" />
       </Head>
-
+<Navbar  classOption="navbar-light"/>
       {children}
+      <Footer/>
     </div>
   );
 };

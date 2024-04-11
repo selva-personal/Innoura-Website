@@ -2,7 +2,7 @@ import React from "react";
 import Layout from "@layout/Layout";
 import Footer from "@layout/Footer/Footer";
 import Navbar from "@layout/Header/Navbar";
-import TabOne from "@components/tabs/TabOne";
+import TabOne from "@components/services/TabOne";
 import CtaSubscribe from "@components/cta/CtaSubscribe";
 import PromoTwo from "@components/promo/PromoTwo";
 import LatestBlog from "@components/blogs/LatestBlog";
