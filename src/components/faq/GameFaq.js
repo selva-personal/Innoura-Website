@@ -3,7 +3,6 @@ import React from "react";
 
 export default function GameFaq({ service }) {
   const content = service_faq?.find((x) => x.key === service);
-console.log("conetntion", content)
   return (
     <section
       className="game-faq ptb-100"

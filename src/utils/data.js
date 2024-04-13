@@ -18,6 +18,10 @@ import Circle from "@components/common/Circle";
 import colour from "sharp/lib/colour";
 import { Tooltip } from "antd";
 
+import { FcSalesPerformance } from "react-icons/fc";
+import { FcBullish } from "react-icons/fc";
+import { FcComboChart } from "react-icons/fc";
+import { FcPositiveDynamic } from "react-icons/fc";
 const IconBoxData = [
   {
     classOption: "bg-primary",
@@ -950,7 +954,9 @@ export const service_list = [
     title: "Performance Engineering",
     description:
       "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
-    types: [
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Maximizing System Performance and Resilience, Seamlessly Adapting to Growing Demands from Planning to Execution",
+      types: [
       {
         name: "Capacity Planning",
         description: "Evaluating infrastructure needs based on projected traffic patterns.",
@@ -977,16 +983,20 @@ export const service_list = [
       {
         name: "High Processing Speed",
         description: "Rate at which the system processes tasks or transactions is higher.",
+        icon:<FcPositiveDynamic size={"30"}/>,
       },
       {
         name: "Zero Failure Frequency",
-        description: "Rate of occurrence for system errors or failures are low.",
+        icon:<FcBullish size={"30"}/>,
+         description: "Rate of occurrence for system errors or failures are low.",
       },
       {
         name: "Efficient Resource Use",
+        icon:<FcComboChart size={"30"}/>,
         description: "Optimal utilization of system resources like CPU and memory.",
       },
       {
+        icon:<FcSalesPerformance size={"30"} color={"#fff"}/>,
         name: "Elevated Workload Handling",
         description: "System's capability to manage varying workloads effectively.",
       },
@@ -994,6 +1004,8 @@ export const service_list = [
   },
   {
     title: "Performance Testing",
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Discovering System Performance through Stress, Volume, Spike, Endurance, and Component-Level Testing to Reveal Strengths and Weaknesses.",
       types: [
         {
           name: "Stress testing",
@@ -1023,17 +1035,21 @@ export const service_list = [
      
         {
           name: "High Performance Validation",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Performance Validation ensures high performance standards.",
         },
         {
           name: "Precise Weakness Identification",
+          icon:<FcBullish size="30"/>,
           description: "Stability Verification identifies weaknesses with high precision.",
         },
         {
           name: "Sudden Surge Testing Precision",
-          description: "Response Evaluation effectively tests sudden surges with precision.",
+        icon:<FcComboChart size="30"/>,
+        description: "Response Evaluation effectively tests sudden surges with precision.",
         },
         {
+          icon:<FcSalesPerformance size="30"/>,
           name: "Concurrent Handling Assurance",
           description: "High Parallel Operation Analysis ensures effective concurrent handling.",
         },
@@ -1041,6 +1057,8 @@ export const service_list = [
   },
   {
     title: "Chaos Engineering",
+    feature_title:"",
+    feature_content:"",
       types: [
         {
           name: "Fault Injection Testing",
@@ -1061,24 +1079,31 @@ export const service_list = [
      
         {
           name: "High Fault Injection",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Elevate system resilience testing with failure injection.",
         },
         {
           name: "Maximize Automated Testing",
+          icon:<FcBullish size="30"/>,
           description: "Optimize chaos experiments with automated testing tools.",
         },
         {
           name: "Elevated Controlled Environment",
-          description: "Minimize risks by testing in an advanced controlled environment.",
+        icon:<FcComboChart size="30"/>,
+        description: "Minimize risks by testing in an advanced controlled environment.",
         },
         {
-          name: "Advanced Failure Response Analysis",
+        icon:<FcSalesPerformance size="30"/>,
+        name: "Advanced Failure Response Analysis",
           description: "Analyze responses to failures for peak resilience improvement.",
         },
       ]
   },
   {
     title: "Cyber Security",
+    
+    feature_title:"",
+    feature_content:"",
       types: [
         {
           name: "Vulnerability Assessment",
@@ -1106,18 +1131,22 @@ export const service_list = [
      
         {
           name: "High Vulnerability Assessment",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Elevated identification of security weaknesses in your system.",
         },
         {
           name: "Maximize Penetration Testing",
+          icon:<FcBullish size="30"/>,
           description: "Optimize cyber-attack simulations to test defenses.",
         },
         {
           name: "Superior Incident Response Planning",
+          icon:<FcComboChart size="30"/>,
           description: "Enhance strategies for responding to cyber threats.",
         },
         {
           name: "Advanced Compliance Audits",
+          icon:<FcSalesPerformance size="30"/>,
           description: "Amplify adherence to cybersecurity standards and regulations.",
         },
       ]

@@ -163,7 +163,7 @@ const TabOne = ({ setService }) => {
                   </div>
                   <div className="col-lg-5">
                     <img
-                      src="/screen/widget-12.png"
+                     src="/screen/widget-11.png"
                       alt="feature tab"
                       className="img-fluid mt-4 mt-lg-0 mt-xl-0"
                     />
@@ -174,7 +174,7 @@ const TabOne = ({ setService }) => {
                 <div className="row justify-content-center align-items-center justify-content-around">
                   <div className="col-lg-5">
                     <img
-                      src="/screen/widget-8.png"
+                      src="/screen/widget-11.png"
                       alt="feature tab"
                       className="img-fluid mb-4 mb-lg-0 mb-xl-0"
                     />
@@ -301,7 +301,7 @@ const TabOne = ({ setService }) => {
                 <div className="row justify-content-center align-items-center justify-content-around">
                   <div className="col-lg-5">
                     <img
-                      src="/screen/widget-8.png"
+                    src="/screen/widget-11.png"
                       alt="feature tab"
                       className="img-fluid mb-4 mb-lg-0 mb-xl-0"
                     />

@@ -1,9 +1,10 @@
 import { service_list } from '@utils/data';
 import React from 'react'
-
+import { FcSalesPerformance } from "react-icons/fc";
+import { FcBullish } from "react-icons/fc";
+import { FcComboChart } from "react-icons/fc";
 export default function Features({service}) {
   const content = service_list?.find((x) => x.title === service);
-
     return (
         <section
             className="ptb-60"
@@ -13,11 +14,9 @@ export default function Features({service}) {
                 <div className="row justify-content-center">
                     <div className="col-lg-6">
                         <div className="text-center mb-5">
-                            <h2 className="text-white mb-3">Just Few Steps to Start</h2>
+                            <h2 className="text-white mb-3">{content?.feature_title}</h2>
                             <p className="text-off-white">
-                                Access your account via your mobile phone. View balance, transfer
-                                funds, view transactions wherever you are Login with fingerprint
-                                or Face ID..
+                               {content?.feature_content}
                             </p>
                         </div>
                     </div>
@@ -28,7 +27,8 @@ export default function Features({service}) {
                             return(
                                 <div className="col-lg-3 col-md-6 col-sm-12">
                                 <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                                    <img src="/pi-1.png" alt="icon" />
+                                    {/* <img src="/pi-1.png" alt="icon" /> */}
+                                   {x.icon}
                                     <h6 className="mt-3">{x.name}</h6>
                                     <p className="mb-0">{x.description}</p>
                                 </div>
