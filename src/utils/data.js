@@ -982,7 +982,7 @@ export const service_list = [
      
       {
         name: "High Processing Speed",
-        description: "Rate at which the system processes tasks or transactions is higher.",
+        description: "System processes tasks or transactions at a faster rate.",
         icon:<FcPositiveDynamic size={"30"}/>,
       },
       {
@@ -1057,8 +1057,8 @@ export const service_list = [
   },
   {
     title: "Chaos Engineering",
-    feature_title:"",
-    feature_content:"",
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Elevate system resilience testing, maximize automated testing, optimize chaos experiments, minimize risks.",
       types: [
         {
           name: "Fault Injection Testing",
@@ -1102,8 +1102,8 @@ export const service_list = [
   {
     title: "Cyber Security",
     
-    feature_title:"",
-    feature_content:"",
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Elevate security, maximize penetration testing, optimize cyber-attack simulations, enhance incident response, advance compliance audits.",
       types: [
         {
           name: "Vulnerability Assessment",

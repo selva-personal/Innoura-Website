@@ -13,8 +13,8 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
       <Head>
         <title>
           {title
-            ? `Innoura | ${title}`
-            : "Innoura Website"}
+            ? `Innoura Technologies| ${title}`
+            : "Innoura Technologies"}
           
         </title>
         {desc && <meta name="description" content={desc} />}
