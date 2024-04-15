@@ -17,7 +17,7 @@ const HeroSectionTwo = () => {
             <div className="section-heading-wrap d-flex justify-content-between z-5 position-relative">
                 <div className="about-info mb-5">
                   <h1 className="fw-bold display-5">
-                    Grow your Business & Customer Satisfaction with Quiety
+                    Grow your Business & Customer Satisfaction with Innoura
                   </h1>
                   <p className="lead">
                     Dynamically disintermediate technically sound technologies

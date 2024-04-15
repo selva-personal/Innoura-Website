@@ -25,9 +25,9 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-1.svg" alt="icon" />
-              <h3 className="h5">Performance Testing</h3>
+              <h3 className="h5">Performance Engineering</h3>
               <p>
-              Cloud scaling boosts app scalability. Testing optimizes performance, removes bottlenecks.
+              Performance Engineering involves methodically designing, developing, and fine-tuning systems to meet specific performance benchmarks.
               </p>
               <Link href="/services">
                 <a className="read-more-link text-decoration-none">
@@ -43,9 +43,9 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-2.svg" alt="icon" />
-              <h3 className="h5">Continuous Profiling</h3>
+              <h3 className="h5">Performance Testing</h3>
               <p>
-              Early issue spotting hastens market entry. Real-time monitoring, low-overhead sampling aid profiling.
+              Performance Testing evaluates system responsiveness, scalability, reliability under varied conditions, including heavy loads, network changes.
               </p>
               <Link href="/services">
                 <a className="read-more-link text-decoration-none">
@@ -61,9 +61,9 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-3.svg" alt="icon" />
-              <h3 className="h5">GC Log Analyzer</h3>
+              <h3 className="h5">Chaos Engineering</h3>
               <p>
-              Innoura GC Log Analyzer visualizes trends, memory, pauses, offers optimization advice.
+              Chaos Engineering deliberately induces system failures to reveal weaknesses and enhance resilience through intentional testing.
               </p>
               <Link href="/services">
                 <a className="read-more-link text-decoration-none">
@@ -79,9 +79,9 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-4.svg" alt="icon" />
-              <h3 className="h5">Deep Profiling Solution</h3>
+              <h3 className="h5">Cyber Security</h3>
               <p>
-              Memory profiling finds leaks, excessive usage. Thread profiling detects deadlocks, race conditions.
+              Cyber Security is to protect digital systems, networks, and data from unauthorized access, cyber attacks, and other malicious activities.
               </p>
               <Link href="/services">
                 <a className="read-more-link text-decoration-none">
