@@ -18,6 +18,10 @@ import Circle from "@components/common/Circle";
 import colour from "sharp/lib/colour";
 import { Tooltip } from "antd";
 
+import { FcSalesPerformance } from "react-icons/fc";
+import { FcBullish } from "react-icons/fc";
+import { FcComboChart } from "react-icons/fc";
+import { FcPositiveDynamic } from "react-icons/fc";
 const IconBoxData = [
   {
     classOption: "bg-primary",
@@ -914,7 +918,7 @@ const ourTeam = [
   {
     name: "Riaz Ebrahim Mohamed",
     title: "Cyber Security Expert",
-    image: "/team/team-3.jpg",
+    image: "/coreteam/coreteam.jpg",
   },
   {
     name: "Thiru Kumaran",
@@ -950,7 +954,9 @@ export const service_list = [
     title: "Performance Engineering",
     description:
       "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
-    types: [
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Maximizing System Performance and Resilience, Seamlessly Adapting to Growing Demands from Planning to Execution",
+      types: [
       {
         name: "Capacity Planning",
         description: "Evaluating infrastructure needs based on projected traffic patterns.",
@@ -977,16 +983,20 @@ export const service_list = [
       {
         name: "High Processing Speed",
         description: "Rate at which the system processes tasks or transactions is higher.",
+        icon:<FcPositiveDynamic size={"30"}/>,
       },
       {
         name: "Zero Failure Frequency",
-        description: "Rate of occurrence for system errors or failures are low.",
+        icon:<FcBullish size={"30"}/>,
+         description: "Rate of occurrence for system errors or failures are low.",
       },
       {
         name: "Efficient Resource Use",
+        icon:<FcComboChart size={"30"}/>,
         description: "Optimal utilization of system resources like CPU and memory.",
       },
       {
+        icon:<FcSalesPerformance size={"30"} color={"#fff"}/>,
         name: "Elevated Workload Handling",
         description: "System's capability to manage varying workloads effectively.",
       },
@@ -994,6 +1004,8 @@ export const service_list = [
   },
   {
     title: "Performance Testing",
+    feature_title:"Key System Performance Attributes",
+    feature_content:"Discovering System Performance through Stress, Volume, Spike, Endurance, and Component-Level Testing to Reveal Strengths and Weaknesses.",
       types: [
         {
           name: "Stress testing",
@@ -1023,17 +1035,21 @@ export const service_list = [
      
         {
           name: "High Performance Validation",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Performance Validation ensures high performance standards.",
         },
         {
           name: "Precise Weakness Identification",
+          icon:<FcBullish size="30"/>,
           description: "Stability Verification identifies weaknesses with high precision.",
         },
         {
           name: "Sudden Surge Testing Precision",
-          description: "Response Evaluation effectively tests sudden surges with precision.",
+        icon:<FcComboChart size="30"/>,
+        description: "Response Evaluation effectively tests sudden surges with precision.",
         },
         {
+          icon:<FcSalesPerformance size="30"/>,
           name: "Concurrent Handling Assurance",
           description: "High Parallel Operation Analysis ensures effective concurrent handling.",
         },
@@ -1041,6 +1057,8 @@ export const service_list = [
   },
   {
     title: "Chaos Engineering",
+    feature_title:"",
+    feature_content:"",
       types: [
         {
           name: "Fault Injection Testing",
@@ -1061,24 +1079,31 @@ export const service_list = [
      
         {
           name: "High Fault Injection",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Elevate system resilience testing with failure injection.",
         },
         {
           name: "Maximize Automated Testing",
+          icon:<FcBullish size="30"/>,
           description: "Optimize chaos experiments with automated testing tools.",
         },
         {
           name: "Elevated Controlled Environment",
-          description: "Minimize risks by testing in an advanced controlled environment.",
+        icon:<FcComboChart size="30"/>,
+        description: "Minimize risks by testing in an advanced controlled environment.",
         },
         {
-          name: "Advanced Failure Response Analysis",
+        icon:<FcSalesPerformance size="30"/>,
+        name: "Advanced Failure Response Analysis",
           description: "Analyze responses to failures for peak resilience improvement.",
         },
       ]
   },
   {
     title: "Cyber Security",
+    
+    feature_title:"",
+    feature_content:"",
       types: [
         {
           name: "Vulnerability Assessment",
@@ -1106,18 +1131,22 @@ export const service_list = [
      
         {
           name: "High Vulnerability Assessment",
+          icon:<FcPositiveDynamic size="30"/>,
           description: "Elevated identification of security weaknesses in your system.",
         },
         {
           name: "Maximize Penetration Testing",
+          icon:<FcBullish size="30"/>,
           description: "Optimize cyber-attack simulations to test defenses.",
         },
         {
           name: "Superior Incident Response Planning",
+          icon:<FcComboChart size="30"/>,
           description: "Enhance strategies for responding to cyber threats.",
         },
         {
           name: "Advanced Compliance Audits",
+          icon:<FcSalesPerformance size="30"/>,
           description: "Amplify adherence to cybersecurity standards and regulations.",
         },
       ]
@@ -1238,38 +1267,38 @@ export const service_faq = [
 
 export const faqQuestions = [
   {
-    question: "What is Performance Testing and Why is it Important?",
+    question: "What services do you offer for improving software performance and user experience?",
     answer:
-      "Performance testing evaluates the speed, scalability, stability, and responsiveness of an application under specific workloads. It ensures that the system performs well and meets performance criteria under various conditions.",
+      "We offer services such as predictive performance modeling, architecture evaluation, production performance assessment, and enterprise performance process assessment.",
   },
   {
-    question: "What are the Key Benefits of Performance Testing?",
+    question: "How do I know if my business could benefit from your performance engineering services?",
     answer:
-      "Performance testing helps identify bottlenecks, optimize system performance, validate scalability, enhance user experience, and reduce the risk of downtime and revenue loss.",
-  },
-  {
-    question:
-      "What Services Does Innoura Technologies Offer in Performance Testing?",
-    answer:
-      "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing.",
+      " If your business is experiencing challenges with identifying performance bottlenecks or ensuring scalability, our performance engineering services could be beneficial for you.",
   },
   {
     question:
-      " What is Continuous Profiling and How Does it Benefit Software Development?",
+      "What types of security services do you provide to protect my software and data?",
     answer:
-      "Continuous profiling involves identifying performance issues early in the development cycle, providing real-time performance monitoring, and offering low overhead insights into application performance. It reduces time to market and enables developers to address issues as they occur.",
+      "Innoura Technologies offers a range of performance testing services tailored to meet specific system needs and performance criteria. These services include load testing, stress testing, volume testing, scalability testing, component-level performance testing, spike testing, and endurance testing We offer services such as vulnerability assessment, penetration testing, incident response planning, compliance audits, and security awareness training.",
   },
   {
     question:
-      "How Does Innoura GC Log Analyzer Assist in Identifying Performance Issues?",
+      " Can you explain how your Chaos Engineering services work and how they benefit businesses?",
     answer:
-      "Innoura GC Log Analyzer helps visualize GC events, analyze memory usage, identify potential memory leaks, analyze pauses, and provide recommendations for optimization. It aids in identifying patterns and trends indicative of performance issues.",
+      " Chaos Engineering involves intentionally introducing faults or failures into a system to evaluate its resilience. It helps businesses identify weaknesses and ensure their systems can handle disruptions.",
   },
   {
     question:
-      "What Solutions Does Innoura Technologies Provide for Deep Profiling?",
+      "What are the benefits of using your Shift Left Performance Testing platform?",
     answer:
-      "Innoura Technologies offers memory profiling, thread profiling, network profiling, and database profiling solutions to address memory leaks, thread-related issues, slow network communication, and inefficient database queries.",
+      "Our Shift Left Performance Testing platform helps businesses detect performance issues early in the development process, leading to faster time-to-market and improved product quality.",
+  },
+  {
+    question:
+      "How can I request a consultation or demonstration of your performance engineering and testing solutions?",
+    answer:
+      " You can request a consultation or demonstration by filling out the contact form on our website or emailing us directly.",
   },
 ];
 //blog data

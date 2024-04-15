@@ -20,7 +20,7 @@ const SupportOne = ({ className }) => {
         videoId="hAP2QF--2Dg"
         onClose={() => setOpen(false)}
       />
-      <div className="container">
+      {/* <div className="container">
         <div
           className={`${
             className
@@ -88,7 +88,7 @@ const SupportOne = ({ className }) => {
           <div className="bg-circle rounded-circle circle-shape-3 position-absolute bg-dark-light left-5"></div>
           <div className="bg-circle rounded-circle circle-shape-1 position-absolute bg-warning right-5"></div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 };
