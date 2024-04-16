@@ -1,7 +1,6 @@
 import React from "react";
 import Layout from "@layout/Layout";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
+
 import PageHeader from "@components/common/PageHeader";
 import Circle from "@components/common/Circle";
 
@@ -11,7 +10,7 @@ const SoftwarePerformanceExcellence = () => {
       title="Software Performance Excellence"
       desc="This is blog single page"
     >
-      <Navbar classOption="navbar-light" />
+     
       <PageHeader title="Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datalog" />
       <section className="blog-details ptb-120">
         <div className="container">
@@ -282,7 +281,6 @@ const SoftwarePerformanceExcellence = () => {
         </div>
       </section>
 
-      <Footer  />
     </Layout>
   );
 };

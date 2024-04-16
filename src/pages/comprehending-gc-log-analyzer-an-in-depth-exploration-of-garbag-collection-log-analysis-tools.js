@@ -1,14 +1,13 @@
 import React from "react";
 import Layout from "@layout/Layout";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
+
 import PageHeader from "@components/common/PageHeader";
 import Circle from "@components/common/Circle";
 
 const ComprehendingGCLogAnalyzer = () => {
   return (
     <Layout title="Comprehending GC Log Analyzer" desc="This is blog single page">
-      <Navbar classOption="navbar-light" />
+     
       <PageHeader title="Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools" />
       <section className="blog-details ptb-120">
         <div className="container">
@@ -74,7 +73,7 @@ const ComprehendingGCLogAnalyzer = () => {
         </div>
       </section>
     
-      <Footer  />
+   
     </Layout>
   );
 };
