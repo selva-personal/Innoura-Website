@@ -1308,9 +1308,7 @@ const blogFeatureData = [
       "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
     type: "Design",
 
-    header:
-      "Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+  
 
     header:
       "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
@@ -1323,7 +1321,6 @@ const blogFeatureData = [
 
     path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
 
-    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
     readingTime: "2mins",
   },
   {
@@ -1331,9 +1328,7 @@ const blogFeatureData = [
       "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
     type: "Customer",
 
-    header:
-      "Comprehending GC Log Analyzer: An In-depth Exploration of Garbage Collection Log Analysis Tools",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+    
     header:
       "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
@@ -1346,16 +1341,15 @@ const blogFeatureData = [
     path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
 
     readingTime: "3mins",
-    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
+   
   },
   {
     image:
       "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
     type: "Development",
 
-    header:
-      "Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datadog",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+
+    
 
     header:
       "Maximizing Software Performance with Datadog's Continuous Profiling",
@@ -1369,7 +1363,7 @@ const blogFeatureData = [
     path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
     readingTime: "3mins",
-    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+
   },
   {
     image:
@@ -1378,9 +1372,9 @@ const blogFeatureData = [
 
     header:
       "Evaluating Software Health: The Role of Performance Testing Techniques",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+    
 
-    header: "Maximizing Software Performance with Deep Profile Solutions",
+   
     info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
 
     profilePic: "/testimonial/4.jpg",
@@ -1391,7 +1385,7 @@ const blogFeatureData = [
     path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
     readingTime: "4mins",
-    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+  
   },
   {
     image:
@@ -1400,10 +1394,9 @@ const blogFeatureData = [
 
     header:
       "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
+   
 
-    header:
-      "In software development, app health impacts user experience and operations.",
+    
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
     profilePic: "/testimonial/5.jpg",
@@ -1414,7 +1407,7 @@ const blogFeatureData = [
     path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
     readingTime: "2mins",
-    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+  
   },
 ];
 

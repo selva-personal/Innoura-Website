@@ -1,18 +1,14 @@
 import React from "react";
 import Layout from "@layout/Layout";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
-import NewsLetter from "@components/cta/NewsLetter";
-import LatestBlog from "@components/blogs/LatestBlog";
-import PageHeader from "@components/common/PageHeader";
-import SupportOne from "@components/support/SupportOne";
-import BlogSingleFeature from "@components/blogs/BlogSingleFeature";
-import { FaCheckCircle } from "react-icons/fa";
 
-const Blog4 = (bgDark) => {
+
+import PageHeader from "@components/common/PageHeader";
+
+
+const Blog4 = () => {
   return (
     <Layout title="Blog Single" desc="This is blog single page">
-      <Navbar classOption="navbar-light" />
+   
       <PageHeader title="Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics
 " />
       <section className="blog-details ptb-120">
@@ -165,7 +161,7 @@ const Blog4 = (bgDark) => {
         </div>
       </section>
 
-      <Footer  />
+      
     </Layout>
   );
 };

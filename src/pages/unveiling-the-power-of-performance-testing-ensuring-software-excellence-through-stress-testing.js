@@ -1,14 +1,13 @@
 import React from "react";
 import Layout from "@layout/Layout";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
+
 import PageHeader from "@components/common/PageHeader";
-import Image from "../../public/blog/business-chart-visual-graphics-report-concept.jpg"
+
 
 const UnveilingThePowerOfPerformanceTesting = () => {
   return (
     <Layout title="Unveiling the Power of Performance Testing" desc="This is blog single page">
-      <Navbar classOption="navbar-light" />
+     
       <PageHeader title="Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing" />
       <section className="blog-details ptb-120">
         <div className="container">
@@ -154,7 +153,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
       </section>
 
 
-      <Footer  />
+    
 
     </Layout>
   );
