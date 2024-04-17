@@ -51,7 +51,7 @@ const ServiceTypes = ({ service }) => {
             <div className="mk-title text-center">
               <span className="mk-subtitle fw-bold">Core Features</span>
               <h2 className="mk-heading mb-0 mt-3">
-                Integrated with 20+ Quiety Used Software
+               {content?.type_header}
               </h2>
             </div>
           </div>

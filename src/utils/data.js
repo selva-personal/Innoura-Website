@@ -956,6 +956,7 @@ export const service_list = [
       "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
     feature_title:"Key System Performance Attributes",
     feature_content:"Maximizing System Performance and Resilience, Seamlessly Adapting to Growing Demands from Planning to Execution",
+    type_header:"Testing strategies for high-traffic system loads",
       types: [
       {
         name: "Capacity Planning",
@@ -1004,6 +1005,7 @@ export const service_list = [
   },
   {
     title: "Performance Testing",
+    type_header:"Testing key service types for system performance",
     feature_title:"Key System Performance Attributes",
     feature_content:"Discovering System Performance through Stress, Volume, Spike, Endurance, and Component-Level Testing to Reveal Strengths and Weaknesses.",
       types: [
@@ -1026,22 +1028,22 @@ export const service_list = [
         },
         
         {
-          name: "Component-level performance testing",
-          description: "Component-level performance testing involves testing the performance of individual components of the system, such as databases or APIs, to identify any performance issues at the component level.",
+          name: "Component testing",
+          description: "Testing individual system components, like databases or APIs, ensures optimal performance by identifying and addressing any issues at the component level.",
         },
         
       ],
       features:[
      
         {
-          name: "High Performance Validation",
+          name: "Optimal Performance Assurance",
           icon:<FcPositiveDynamic size="30"/>,
-          description: "Performance Validation ensures high performance standards.",
+          description: "Performance Validation maintains high performance standards through rigorous testing.",
         },
         {
           name: "Precise Weakness Identification",
           icon:<FcBullish size="30"/>,
-          description: "Stability Verification identifies weaknesses with high precision.",
+          description: "Stability Verification pinpoints weaknesses with remarkable precision and accuracy.",
         },
         {
           name: "Sudden Surge Testing Precision",
@@ -1058,11 +1060,12 @@ export const service_list = [
   {
     title: "Chaos Engineering",
     feature_title:"Key System Performance Attributes",
+    type_header:"Top Strategies for Evaluating System Resilience",
     feature_content:"Elevate system resilience testing, maximize automated testing, optimize chaos experiments, minimize risks.",
       types: [
         {
           name: "Fault Injection Testing",
-          description: "Introduction of faults, errors, or failures into a system to evaluate its resilience and identify potential weaknesses.",
+          description: "Injecting faults, errors, or failures into a system assesses its resilience, uncovering weaknesses and informing potential areas for improvement and strengthening.",
         },
         {
           name: "Resource Exhaustion Testing",
@@ -1078,12 +1081,12 @@ export const service_list = [
       features:[
      
         {
-          name: "High Fault Injection",
+          name: "Boosted Resilience Assessment",
           icon:<FcPositiveDynamic size="30"/>,
-          description: "Elevate system resilience testing with failure injection.",
+          description: "Strengthen system with injection tests for enhanced performance.",
         },
         {
-          name: "Maximize Automated Testing",
+          name: "Optimize Automated Testing Efficiency",
           icon:<FcBullish size="30"/>,
           description: "Optimize chaos experiments with automated testing tools.",
         },
@@ -1103,6 +1106,7 @@ export const service_list = [
     title: "Cyber Security",
     
     feature_title:"Key System Performance Attributes",
+    type_header:"Top Services for Strengthening Cyber Defenses",
     feature_content:"Elevate security, maximize penetration testing, optimize cyber-attack simulations, enhance incident response, advance compliance audits.",
       types: [
         {
@@ -1115,7 +1119,7 @@ export const service_list = [
         },
         {
           name: "Incident Response Planning",
-          description: "Preparing strategies for responding to cyber threats.",
+          description: "Developing plans to counter cyber threats.",
         },
         {
           name: "Compliance Audits",
@@ -1135,7 +1139,7 @@ export const service_list = [
           description: "Elevated identification of security weaknesses in your system.",
         },
         {
-          name: "Maximize Penetration Testing",
+          name: "Optimize Penetration Testing Efficiency",
           icon:<FcBullish size="30"/>,
           description: "Optimize cyber-attack simulations to test defenses.",
         },
@@ -1147,7 +1151,7 @@ export const service_list = [
         {
           name: "Advanced Compliance Audits",
           icon:<FcSalesPerformance size="30"/>,
-          description: "Amplify adherence to cybersecurity standards and regulations.",
+          description: "Boost cybersecurity standards and regulations compliance.",
         },
       ]
   },
