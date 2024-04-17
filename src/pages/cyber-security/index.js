@@ -4,7 +4,7 @@ import Navbar from "@layout/Header/Navbar";
 import HeroSectionTen from "@components/hero-section/HeroSectionTen";
 import CustomerLogoSlider from "@components/customer/CustomerLogoSlider";
 import CyberAbout from "@components/our-story/CyberAbout";
-import { CyberService } from "@components/services/CyberService";
+// import { CyberService } from "@components/services/CyberService";
 import CyberCta from "@components/cta/CyberCta";
 import VideoPromo from "@components/promo/VideoPromo";
 import PriceThree from "@components/pricing/PriceThree";
@@ -23,7 +23,7 @@ const CyberSecurity = () => {
       <HeroSectionTen />
       <CustomerLogoSlider />
       <CyberAbout />
-      <CyberService />
+      {/* <CyberService /> */}
       <CyberCta />
       <VideoPromo />
       <PriceThree />

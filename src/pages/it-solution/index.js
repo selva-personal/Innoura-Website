@@ -7,7 +7,7 @@ import Footer from "@layout/Footer/Footer";
 import LatestBlog from "@components/blogs/LatestBlog";
 import SupportOne from "@components/support/SupportOne";
 import CustomerTwo from "@components/customer/CustomerTwo";
-import ServiceIt from "@components/services/ServiceIT";
+// import ServiceIt from "@components/services/ServiceIT";
 import TestimonialFive from "@components/testimonial/TestimonialFive";
 import PriceFour from "@components/pricing/PriceFour";
 import TechTab from "@components/tabs/TechTab";
@@ -20,7 +20,7 @@ const ItSolution = () => {
       <HeroSectionNine />
       <WhyChoosUs />
       <TechTab />
-      <ServiceIt />
+      {/* <ServiceIt /> */}
       <PortfolioTab />
       <CustomerTwo />
       <TestimonialFive />

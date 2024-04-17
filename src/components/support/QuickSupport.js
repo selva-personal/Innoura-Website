@@ -3,7 +3,7 @@ import Link from "next/link";
 import { FaPhoneAlt } from "react-icons/fa";
 import { BiCommentDetail } from "react-icons/bi";
 import SectionTitle from "../common/SectionTitle";
-import ServiceForm from "../services/ServiceForm";
+// import ServiceForm from "../services/ServiceForm";
 
 const QuickSupport = () => {
   return (
@@ -64,7 +64,7 @@ const QuickSupport = () => {
               </div>
             </div>
           </div>
-          <ServiceForm />
+          {/* <ServiceForm /> */}
         </div>
       </div>
       <div
