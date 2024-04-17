@@ -6,7 +6,7 @@ import HeroTwelve from "@components/hero-section/HeroTwelve";
 import GamePrice from "@components/pricing/GamePrice";
 import GameReview from "@components/review/GameReview";
 import GameServer from "@components/server/GameServer";
-import GameServices from "@components/services/GameServices";
+// import GameServices from "@components/services/GameServices";
 import GameFooter from "@layout/Footer/GameFooter";
 import Navbar from "@layout/Header/Navbar";
 import Layout from "@layout/Layout";
@@ -17,7 +17,7 @@ const GameSolution = () => {
       <Navbar navDark />
       <HeroTwelve />
       <GameServer />
-      <GameServices />
+      {/* <GameServices /> */}
       <GameFeatures />
       <GameCounter />
       <GamePrice />

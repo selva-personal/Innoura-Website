@@ -3,7 +3,7 @@ import InsuranceContact from "@components/contact-us/InsuranceContact";
 import InsuranceReview from "@components/review/InsuranceReview";
 import InsuranceGallery from "@components/gallery/InsuranceGallery";
 import HeroSixteen from "@components/hero-section/HeroSixteen";
-import InsuranceService from "@components/services/InsuranceService";
+// import InsuranceService from "@components/services/InsuranceService";
 import InsuranceTeam from "@components/our-team/InsuranceTeam";
 import Footer from "@layout/Footer/Footer";
 import Navbar from "@layout/Header/Navbar";
@@ -17,7 +17,7 @@ const QuietyInsurance = () => {
     <Layout classOpt="bg-soft-blue">
       <Navbar insurance />
       <HeroSixteen />
-      <InsuranceService />
+      {/* <InsuranceService /> */}
       <InsuranceGallery />
       <InsuranceAchievement />
       <InsuranceContact />
