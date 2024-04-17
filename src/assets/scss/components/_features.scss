@@ -362,10 +362,12 @@
 }
 @media (min-width: 320px) and (max-width: 767px) {
   .feature-tab-list-2 {
-    justify-content: start !important;
+    // justify-content: start !important;
   }
   .feature-tab-list-2 li {
     margin: 5px 0;
+    text-align: center;
+    min-width: 235px;
   }
 }
 /*career*/

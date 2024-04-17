@@ -204,7 +204,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   <Image
                     width={121}
                     height={36}
-                    src="/logo-color.png"
+                    src="/logo/innoura-logo.png"
                     alt="logo"
                     className="img-fluid ps-2"
                   />
