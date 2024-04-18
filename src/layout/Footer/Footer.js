@@ -10,7 +10,6 @@ import {
   footerTemplate,
 } from "../../utils/data";
 import Rating from "../../components/common/Rating";
-import Circle from "@components/common/Circle";
 
 const Footer = ({ footerLight, style, footerGradient }) => {
   return (
@@ -21,8 +20,8 @@ const Footer = ({ footerLight, style, footerGradient }) => {
         } ${footerGradient ? "bg-gradient" : ""}  text-white`}
         style={style}
       >
-        <div className="container">
-          <div className="row justify-content-between">
+        <div className="container-xl p-lg-4">
+          <div className="row justify-content-xl-between">
             <div className="col-md-8 col-lg-4 mb-md-4 mb-lg-0">
               <div className="footer-single-col">
                 <div className="footer-single-col mb-4">
@@ -30,7 +29,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <Image
                       width={113}
                       height={36}
-                      src="/logo/innoura-logo.png"
+                      src="/innoura-logo.png"
                       alt="logo"
                       className="img-fluid logo-white"
                     />
@@ -38,7 +37,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <Image
                       width={130}
                       height={100}
-                      src="/logo/white-logo-innoura.png"
+                      src="/white-logo-innoura.png"
                       alt="logo"
                       className="img-fluid logo-color"
                     />
@@ -121,7 +120,6 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                         <li key={i + 1}>
                           <Link href={template.href}>
                             <a className="text-decoration-none">
-                              {" "}
                               {template.title}
                               {template.image}
                            

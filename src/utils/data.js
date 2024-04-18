@@ -275,7 +275,6 @@ const footerTemplate = [
   {
     image: (
     <div className="container">
-      <div className="" style={{position:"absolute"}}>
         <img
           src="map/innouramap.png"
           width="222px"
@@ -283,12 +282,17 @@ const footerTemplate = [
           alt="innouramap"
           style={{ position: "relative", bottom: "80px", maxWidth: "350px" }}
         />
+        <div 
+        // style={{position:"fixed", marginBottom:"30px"}} 
+        >
+
         <div
           style={{
             marginLeft: "147px",
             position: "absolute",
-            top: "28px",
+            // top: "28px",
             fontSize: "12px",
+            marginTop:"-200px"
           }}
         >
           <Tooltip title="INDIA">
@@ -303,8 +307,10 @@ const footerTemplate = [
           style={{
             marginLeft: "161px",
             position: "absolute",
-            top: "33px",
+            // top: "33px",
             fontSize: "12px",
+            marginTop:"-190px"
+
           }}
         >
           <Tooltip title="SINGAPORE">
@@ -314,7 +320,8 @@ const footerTemplate = [
             </span>
           </Tooltip>
         </div>
-      </div>
+        </div>
+   
   </div>
     ),
 
