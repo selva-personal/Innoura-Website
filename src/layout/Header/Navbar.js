@@ -50,7 +50,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <Image
                   width={115}
                   height={36}
-                  src="/logo/innoura-logo.png"
+                  src="/innoura-logo.png"
                   alt="logo"
                   className="img-fluid logo-color"
                 />
@@ -198,13 +198,13 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             tabIndex="-1"
             id="offcanvasWithBackdrop"
           >
-            <div className="offcanvas-header d-flex align-items-center mt-4">
+            <div className="offcanvas-header d-flex align-items-center mt-4" style={{display:"flex", justifyContent:"space-between"}}>
               <Link href="/">
                 <a className="d-flex align-items-center mb-md-0 text-decoration-none">
                   <Image
                     width={121}
                     height={36}
-                    src="/logo/innoura-logo.png"
+                    src="/innoura-logo.png"
                     alt="logo"
                     className="img-fluid ps-2"
                   />

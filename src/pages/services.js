@@ -18,9 +18,7 @@ const [service, setService] = useState("Performance Engineering")
       />
       <TabOne items={service_list} setService={setService}/>
       <ServiceTypes service={service}/>
-
       <Features service={service}/>
-
       <ServiceFAQ service={service} />
       <ContactForm/>
     </Layout>

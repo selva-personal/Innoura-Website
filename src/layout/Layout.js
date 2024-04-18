@@ -18,7 +18,7 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
           
         </title>
         {desc && <meta name="description" content={desc} />}
-        <link rel="icon" href="/logo/favicon.png" />
+        <link rel="icon" href="/favicon.ico" />
       </Head>
 <Navbar  classOption="navbar-light"/>
       {children}

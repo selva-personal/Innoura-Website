@@ -59,9 +59,9 @@ const ServiceTypes = ({ service }) => {
         <div className="mt-5">
           <div className="row d-flex align-items-center justify-content-center">
             {
-              content?.types?.map((x) =>{
+              content?.types?.map((x,i) =>{
                 return(
-                  <div className="col-md-6 col-lg-4 mt-5">
+                  <div className="col-md-6 col-lg-4 mt-5" key={i}>
                   <div className="mk-app-single d-flex align-items-center p-3">
                     <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded instagram">
                       {/* <img
