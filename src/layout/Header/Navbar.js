@@ -50,7 +50,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <Image
                   width={115}
                   height={36}
-                  src="/innoura-logo.png"
+                  src="/logo/innoura-logo.png"
                   alt="logo"
                   className="img-fluid logo-color"
                 />
@@ -59,7 +59,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <Image
                   width={113}
                   height={36}
-                  src="/logo-white.png"
+                  src="/logo/logo-white.png"
                   alt="logo"
                   className="img-fluid logo-white"
                 />
@@ -204,7 +204,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   <Image
                     width={121}
                     height={36}
-                    src="/innoura-logo.png"
+                    src="/logo/innoura-logo.png"
                     alt="logo"
                     className="img-fluid ps-2"
                   />
