@@ -13,7 +13,7 @@ const FooterTwo = () => {
               <div className="">
                 <div className="footer-single-col mb-4">
                   <Image
-                    src="/logo-white.png"
+                    src="/logo/logo-white.png"
                     alt="logo"
                     width={113}
                     height={36}

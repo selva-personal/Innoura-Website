@@ -20,10 +20,10 @@ const Login = () => {
               <Link href="/">
                 <a className="mb-5 d-xl-block d-lg-block text-center">
            
-                  <Image
+                  <img
                     width={113}
-                    height={36}
-                    src="/white-logo-innoura.png"
+                    // height={36}
+                    src="/logo/white-logo-innoura.png"
                     alt="logo"
                     className="img-fluid"
                    

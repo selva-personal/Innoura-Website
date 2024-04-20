@@ -20,7 +20,7 @@ const PasswordReset = () => {
                   <Image
                     width={113}
                     height={36}
-                    src="/logo-white.png"
+                    src="/logo/logo-white.png"
                     alt="logo"
                     className="img-fluid"
                   />

@@ -13,7 +13,7 @@ const CryptoFooter = () => {
               <div className="">
                 <Link href="/" >
                   <a className="crypto-logo"><Image
-                    src="/logo-white.png"
+                    src="/logo/logo-white.png"
                     className="mb-30"
                     alt="logo"
                     width={113}
