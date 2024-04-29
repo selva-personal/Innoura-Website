@@ -6,9 +6,7 @@ import { HiMenu, HiOutlineX } from "react-icons/hi";
 import OffCanvasMenu from "./OffCanvasMenu";
 import {
   navHomeOne,
-  navHomeTwo,
-  navCompanyLinks,
-  navCompanyPage,
+ 
 } from "../../utils/data";
 import dynamic from "next/dynamic";
 
@@ -46,23 +44,23 @@ const Navbar = ({ navDark, insurance, classOption }) => {
           <Link href="/">
             <a className="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
               {scroll > headerTop || !navDark ? (
-                <div>
-                <Image
-                  width={115}
-                  height={36}
+                <div style={{width:"60%"}}>
+                <img
+                
                   src="/logo/innoura-logo.png"
                   alt="logo"
                   className="img-fluid logo-color"
                 />
                 </div>
               ) : (
-                <Image
-                  width={113}
-                  height={36}
+                <div style={{width:"60%"}}> 
+                <img
+               
                   src="/logo/logo-white.png"
                   alt="logo"
                   className="img-fluid logo-white"
                 />
+                </div>
               )}
             </a>
           </Link>

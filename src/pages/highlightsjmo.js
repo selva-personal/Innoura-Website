@@ -3,7 +3,7 @@ import React from 'react';
 
 const HighlightsJmo = () => {
   return (
-    <section className="mk-about-section bg-white pt-60 pb-120">
+    <section className="mk-about-section bg-white pt-60 pb-20">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-xl-6 col-lg-7 col-md-8">
