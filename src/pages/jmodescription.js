@@ -1,75 +1,94 @@
-import React from 'react';
+import Link from 'next/link';
+import React, { useState } from 'react';
+import { FaPlay } from 'react-icons/fa';
+import ModalVideo from 'react-modal-video';
 
 const JmoDescription = () => {
+
+ 
+    const [isOpen, setOpen] = useState(false);
   return (
-    <section className="mk-feature-section pt-5 pt-lg-0 pb-40 bg-white" style={{padding:"60px"}}>
-      <div className="container" style={{marginTop:"60px"}}>
-        <div className="row justify-content-center">
-          <div className="col-xl-5">
-            <div className="mk-title text-center">
-              <span className="mk-subtitle fw-bold">Core Features</span>
-              <h2 className="mt-3 mb-0 mk-heading">
-                The Features to Boost your Productivity
-              </h2>
-            </div>
+    <section
+    className="mk-hero-section bg-white position-relative overflow-hidden"
+    style={{
+      backgroundImage: "url('/shape/mk-hero-curve.svg')",
+    }}
+  >
+    <span className="mk-hero-rectangle-shape position-absolute"></span>
+    <img
+      src="/shape/mk-hero-circle-line.png"
+      alt="circle line"
+      className="position-absolute start-0 w-100 mk-hero-circle-line"
+    />
+    <div className="container">
+      <div className="row align-items-center">
+        <div className="col-xl-7">
+          <div className="mk-title">
+            <h1 className="display-4 fw-bold mk-title text-white">
+              Make Digital{' '}
+              <mark className="bg-transparent p-0">Business</mark> Very Easy
+              way!
+            </h1>
           </div>
         </div>
-        <div className="mt-5">
-          <div className="row align-items-center justify-content-between">
-            <div className="col-xl-4 col-lg-7">
-              <div className="mk-feature-content">
-                <h3 className="mk-heading mb-3 lh-lg">
-                  Save Time by
-                  <br className="d-none d-xl-block" /> Havening Everythings in{' '}
-                  <br className="d-none d-xl-block" /> one Platform
-                </h3>
-                <p className="mb-30">
-                  Use marketing automation to identify hot leads and email your
-                  sales team telling them to follow up. Nurture and contact
-                  leads at the opportune time to maximize.
-                </p>
-                <a href="services.html" className="mk-explore-btn fw-bold">
-                  Explore More
-                  <span className="ms-1">
-                    <svg
-                      width="53"
-                      height="8"
-                      viewBox="0 0 53 8"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M0 4.00049L48.7939 4.00049"
-                        stroke="#FF724B"
-                        strokeWidth="0.995794"
-                      />
-                      <path
-                        d="M52.7742 3.99978L46.7994 7.44931L46.7994 0.550246L52.7742 3.99978Z"
-                        fill="#FF724B"
-                      />
-                    </svg>
-                  </span>
-                </a>
-              </div>
-            </div>
-            <div className="col-xl-7">
-              <div className="mk-feature-dashboard position-relative mt-5 mt-xl-0">
-                <img
-                  src="/shape/mk-doted.png"
-                  alt="doted"
-                  className="position-absolute mk-feature-dot"
-                />
-                <img
-                  src="/marketing/feature-dashboard.svg"
-                  alt="dashboard"
-                  className="img-fluid"
-                />
-              </div>
+        <div className="col-xl-5">
+          <div className="mk-hero-content">
+            <p className="mb-4 text-white">
+              Make your work easier with an integrated ecosystem that lets all
+              departments work properly together.
+            </p>
+            <div className="d-flex align-items-center mk-btn-group flex-wrap">
+              <Link href="#">
+                <a className="ins-btn mk-white-btn">Get Started</a>
+              </Link>
+              <ModalVideo
+                channel="youtube"
+                isOpen={isOpen}
+                videoId="hAP2QF--2Dg"
+                onClose={() => setOpen(false)}
+              />
+              <a
+                href="!#"
+                onClick={() => setOpen(true)}
+                className="mk-hero-play fw-bold"
+              >
+                <span className="d-inline-flex align-items-center justify-content-center rounded-circle text-white me-2">
+                  {/* <i className="fas fa-play"></i> */}
+
+                  {/* <i className="fas fa-play"></i> */}
+                  <FaPlay />
+                </span>{' '}
+                How it Work
+              </a>
             </div>
           </div>
         </div>
       </div>
-    </section>
+      <div className="row">
+        <div className="col-12">
+          <div className="mk-hero-dashboard text-md-center position-relative mt-60 position-relative">
+            <span className="mk-gradient-hero-shape position-absolute rounded-circle"></span>
+            <span className="mk-secondary-gradient-shape position-absolute rounded-circle"></span>
+            <img
+              src="/shape/mk-doted.png"
+              alt="doted"
+              className="mk-hero-doted position-absolute"
+            />
+            <img
+              src="/jmo/dashboard.png"
+              alt="not found"
+              className="img-fluid"
+            />
+            <img
+              src="/marketing/dashboard-sm.png"
+              alt="dashboard"
+              className="dashboard-sm d-none d-sm-block"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   );
 };
 

@@ -5,8 +5,10 @@ import Layout from "@layout/Layout";
 
 import JmoDescription from "@pages/jmodescription";
 import JmoBenifits from "@pages/jmobenifits";
-import JmoFeatures from "@pages/jmofeatures";
+
 import PageHeader from "@components/common/PageHeader";
+import JmoThree from "@pages/jmofeatures";
+import HighlightsJmo from "@pages/highlightsjmo";
 
 const JmoProduct = () => {
   return (
@@ -19,7 +21,8 @@ const JmoProduct = () => {
       />
       <JmoDescription/>
   <JmoBenifits/>
-     <JmoFeatures/>
+    <JmoThree/>
+    <HighlightsJmo/>
    
    
     </Layout>
