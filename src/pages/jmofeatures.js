@@ -1,99 +1,131 @@
 import React from "react";
-import Link from "next/link";
+import Image from "next/image";
+import { FiArrowRight } from "react-icons/fi";
+import { BsShieldCheck } from "react-icons/bs";
+import { FaCheckCircle, FaFingerprint } from "react-icons/fa";
 
-export default function JmoFeatures() {
+const JmoThree = () => {
   return (
-    <section className="game-services " style={{padding:"176px 0"}}>
-      <div className="game-service-bg pt-60 pb-60">
+    <>
+      <section className="why-choose-us ptb-120">
         <div className="container">
-          <div className="row  align-items-center">
-            <div className="col-lg-5 col-md-8">
-              <div className="section-title mb-5 mb-lg-0">
-                <h2 className="text-white mb-4">
-                  Why Choose Quiety Popular Game Servers.
-                </h2>
-                <p className="m-0 text-off-white">
-                  Give your Website the speed, security, and uptime it eserves &
-                  become part of the fastest Web Hosting.
+          <div className="row justify-content-lg-between align-items-center">
+            <div className="col-lg-5 col-12">
+              <div className="why-choose-content">
+                <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
+                  <span className="fas text-white">
+                    <BsShieldCheck />
+                  </span>
+                </div>
+                <h2>Advanced Analytics, Understand Business</h2>
+                <p>
+                  Distinctively promote parallel vortals with ubiquitous
+                  e-markets. Proactively benchmark turnkey optimize
+                  next-generation strategic leadership without resource sucking
+                  ideas.
                 </p>
-                <Link href="/">
-                  <a className="game-btn-mdm mt-4 text-white">Explore More</a>
-                </Link>
+                <ul className="list-unstyled d-flex flex-wrap list-two-col mt-4 mb-4">
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Thought leadership
+                  </li>
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Personal branding
+                  </li>
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Modernized prospecting
+                  </li>
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Better win rates
+                  </li>
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Showcasing success
+                  </li>
+                  <li className="py-1">
+                    <FaCheckCircle className="fas me-2 text-primary mb-1" />
+                    Sales compliance
+                  </li>
+                </ul>
+                <a
+                  href="about-us.html"
+                  className="read-more-link text-decoration-none"
+                >
+                  Know More About Us{" "}
+                  <span className="far ms-2 mb-1">
+                    <FiArrowRight />
+                  </span>
+                </a>
               </div>
             </div>
-            <div className="col-lg-7 col-md-12">
-              <div className="game-service-right">
-                <div className="row">
-                  <div className="col-lg-6">
-                    <div className="row mb--200">
-                      <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
-                            <img src="/gs1.png" alt="icon" />
-                          </div>
-                          <h4 className="h5 text-white fw-medium m-0 py-3">
-                            24/7 Fast Support
-                          </h4>
-                          <p className="m-0 text-off-white">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
-                          </p>
-                        </div>
-                      </div>
-                      <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
-                            <img src="/gs2.png" alt="icon" />
-                          </div>
-                          <h4 className="h5 text-white fw-medium m-0 py-3">
-                            DDOS Protection
-                          </h4>
-                          <p className="m-0 text-off-white">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="col-lg-6">
-                    <div className="row mt--200">
-                      <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
-                            <img src="/gs2.png" alt="icon" />
-                          </div>
-                          <h4 className="h5 text-white fw-medium m-0 py-3">
-                            1 Click Install
-                          </h4>
-                          <p className="m-0 text-off-white">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
-                          </p>
-                        </div>
-                      </div>
-                      <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
-                            <img src="/gs4.png" alt="icon" />
-                          </div>
-                          <h4 className="h5 text-white fw-medium m-0 py-3">
-                            Fast Game Servers
-                          </h4>
-                          <p className="m-0 text-off-white">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+            <div className="col-lg-6 col-12">
+              <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
+                <Image
+                  width={636}
+                  height={464}
+                  layout="responsive"
+                  src="/screen/widget-11.png"
+                  className="img-fluid"
+                  alt="feature-image"
+                />
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+      <section className="image-feature pt-60 pb-120">
+        <div className="container">
+          <div className="row justify-content-between align-items-center">
+            <div className="col-lg-5 col-12 order-lg-1">
+              <div className="feature-img-content">
+                <div className="icon-box rounded-custom bg-dark shadow-sm d-inline-block">
+                  <span className="fal text-white">
+                    <FaFingerprint />
+                  </span>
+                </div>
+                <h2>Match Everything to Brand and Style </h2>
+                <p>
+                  Intrinsicly pontificate reliable metrics with enabled.
+                  Holisticly maintain clicks-and-mortar manufactured products
+                  empower viral customer service through resource deliverables.
+                </p>
+                <p>
+                  Customer service through resource pontificate reliable metrics
+                  with enabled expedite resource maximizing information maintain
+                  manufactured products.
+                </p>
+
+                <a
+                  href="about-us.html"
+                  className="read-more-link text-decoration-none d-block mt-4"
+                >
+                  Know More About Us{" "}
+                  <span className="far ms-2 mb-1">
+                    <FiArrowRight />
+                  </span>
+                </a>
+              </div>
+            </div>
+            <div className="col-lg-6 col-12 order-lg-0">
+              <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
+                <Image
+                  width={636}
+                  height={492}
+                  layout="responsive"
+                  src="/jmo/widget-12.png"
+                  className="img-fluid"
+                  alt="feature-image"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
-}
+};
+
+export default JmoThree;

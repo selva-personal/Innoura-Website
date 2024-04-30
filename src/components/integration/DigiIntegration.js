@@ -22,6 +22,7 @@ export default function DigiIntegration() {
       className="digi-integration bg-dark position-relative"
       style={{
         background: "url('/page-header-bg.svg')no-repeat center bottom",
+       
       }}
     >
       <div className="digi-testimonial">

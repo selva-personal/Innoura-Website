@@ -1,6 +1,6 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import SwiperCore, { Navigation } from "swiper/core";
+// import SwiperCore, { Navigation } from "swiper/core";
 import Image from "next/image";
 import Link from "next/link";
 import Rating from "@components/common/Rating";

@@ -1,152 +1,95 @@
+import Link from 'next/link';
 import React from 'react';
-import { FaFacebookF } from 'react-icons/fa';
+import { BsArrowRight } from 'react-icons/bs';
+
 
 const JmoBenifits = () => {
   return (
-    <section className="mk-integration bg-white ptb-120">
-      <div className="container">
-        <div className="row justify-content-center">
-          <div className="col-xl-6">
-            <div className="mk-title text-center">
-              <span className="mk-subtitle fw-bold">Core Features</span>
-              <h2 className="mk-heading mb-0 mt-3">
-                Integrated with 20+ Quiety Used Software
-              </h2>
-            </div>
-          </div>
-        </div>
-        <div className="mt-5">
-          <div className="row justify-content-center g-4">
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded instagram">
-                  <img
-                    src="/icons/instagram.svg"
-                    alt="instagram"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Instagram</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded slack">
-                  <img
-                    src="/icons/slack.svg"
-                    alt="slack"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Slack</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded twitter">
-                  <img
-                    src="/icons/twitter.png"
-                    alt="figma"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Twitter</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded figma">
-                  <img
-                    src="/icons/figma.svg"
-                    alt="figma"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Figma</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded facebook">
-                  {/* <i className="fab fa-facebook-f"></i> */}
-                  <img
-                    src="/icons/facebook.png"
-                    alt="figma"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Facebook</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded zapier">
-                  <img
-                    src="/icons/zapier.svg"
-                    alt="zapier"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Zapier</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-xxl-3 col-xl-4 col-md-6">
-              <div className="mk-app-single d-flex align-items-center p-3">
-                <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded drive">
-                  <img
-                    src="/icons/drive.svg"
-                    alt="drive"
-                    className="img-fluid"
-                  />
-                </span>
-                <div className="ms-3">
-                  <h6 className="mk-heading mb-1">Google Drive</h6>
-                  <p className="mb-0 fs-sm">
-                    Exponent keeps all your data safe and secured.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p className="text-center mb-0 mt-40">
-            Do You Want to explore more{' '}
-            <a href="#" className="text-mk-secondary fw-bold">
-              Integration
-            </a>
-          </p>
+    <section className="customer-review pb-120 bg-dark">
+    <div className="container">
+      <div className="row" style={{paddingTop:"30px"}}>
+        <div className="section-heading text-center">
+          <h2 className="fw-medium h4">
+            Rated 5 out of 5 stars by our customers
+          </h2>
         </div>
       </div>
-    </section>
+      <div className="row">
+        <div className="col-lg-4 col-md-4">
+          <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <img
+              src="/fb-logo-w.svg"
+              width="130"
+              alt="facebook"
+              className="img-fluid m-auto"
+            />
+            <div className="review-info-content mt-2">
+              <p className="mb-4">
+                4.9 out of 5 stars maintainable disseminate parallel team
+                effective standards communities.
+              </p>
+            </div>
+            <Link href="/about-us">
+              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+                Read Reviews{" "}
+                <i>
+                  <BsArrowRight className="far ms-2 mb-1" />
+                </i>
+              </a>
+            </Link>
+          </div>
+        </div>
+        <div className="col-lg-4 col-md-4">
+          <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <img
+              src="/g-logo-w.svg"
+              width="130"
+              alt="google"
+              className="img-fluid m-auto"
+            />
+            <div className="review-info-content mt-2">
+              <p className="mb-4">
+                2k+ five star reviews excellent convergence without
+                professional methods of empowerment.
+              </p>
+            </div>
+            <Link    href="/about-us">
+              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+                Read Reviews{" "}
+                <i>
+                  <BsArrowRight className="far ms-2 mb-1" />
+                </i>
+              </a>
+            </Link>
+          </div>
+        </div>
+        <div className="col-lg-4 col-md-4">
+          <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <img
+              src="/li-logo-w.svg"
+              width="130"
+              alt="linkedIn"
+              className="img-fluid m-auto"
+            />
+            <div className="review-info-content mt-2">
+              <p className="mb-4">
+                4.9 out of 5 stars maintainable disseminate parallel team
+                effective standards communities.
+              </p>
+            </div>
+            <Link href="/about-us">
+              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+                Read Reviews{" "}
+                <i>
+                  <BsArrowRight className="far ms-2 mb-1" />
+                </i>
+              </a>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   );
 };
 
