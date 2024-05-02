@@ -24,7 +24,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
           <div className="row justify-content-xl-between">
             <div className="col-md-8 col-lg-4 mb-md-4 mb-lg-0">
               <div className="footer-single-col">
-                <div className="footer-single-col mb-4">
+                {/* <div className="footer-single-col mb-4"> */}
                   {footerLight ? (
                     <Image
                       width={113}
@@ -34,15 +34,16 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                       className="img-fluid logo-white"
                     />
                   ) : (
-                    <Image
-                      width={130}
-                      height={100}
-                      src="/logo/white-logo-innoura.png"
+                    <img
+                      width={141}
+                      height={64}
+                      src="/logo/Innoura-logo-white.svg"
                       alt="logo"
-                      className="img-fluid logo-color"
+                      style={{marginBottom:"20px"}}
+                      // className="img-fluid logo-color"
                     />
                   )}
-                </div>
+                {/* </div> */}
                 <p>
                   Our latest news, articles, and resources, we will sent to your
                   inbox weekly.
