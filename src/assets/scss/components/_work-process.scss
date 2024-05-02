@@ -3,11 +3,21 @@
   position: relative;
   display: block;
   transition: $transition-base;
+  // color: white !important;
 }
 .process-card-two {
   transition: $transition-base;
 }
+.hovercolor p{
+  color: white !important;
 
+
+}
+.hovercolor:hover  p{
+  color: gray !important;
+
+
+}
 .custom-shadow {
   box-shadow: 0 5px 20px 0 rgba(210, 210, 245, 0.5);
 }
@@ -31,13 +41,14 @@
 }
 .process-card:hover {
   background: $white;
+  // color: gray !important;
 }
 .process-card:hover .process-icon {
   background: $primary !important;
 }
 .process-card:hover .process-icon span,
 .process-card:hover .process-icon span i {
-  color: $white !important;
+  // color: $white !important;
 }
 .dots-line {
   position: relative;
