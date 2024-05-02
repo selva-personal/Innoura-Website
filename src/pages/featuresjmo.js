@@ -1,69 +1,114 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import { FaBezierCurve, FaFingerprint } from "react-icons/fa";
 
-// import SectionTitle from "../common/SectionTitle";
 import SectionTitle from "../components/common/SectionTitle";
 
-const JmoFeatures = () => {
+const   JmoFeatures = () => {
   return (
-    <section className="feature-section two-bg-dark-light ptb-120 featuresbottom"  style={{marginBottom:"370px"}}>
-      <div className="container">
-        <div className="row align-items-center justify-content-between">
-          <div className="col-lg-6 col-md-6">
-            <div className="image-wrap mb-5 mb-md-0 mb-lg-0 mb-xl-0">
-              <img
-                src="/dashboard-img.png"
-                alt="feature img"
-                className="img-fluid shadow rounded-custom"
+    <section className="feature-section" style={{marginBottom:"370px"}}>
+    <div className="container-fluid">
+    <SectionTitle
+                classNam="text-center"
+                title="With all the Features You Need"
+                description="Credibly grow premier ideas rather than bricks-and-clicks strategic theme areas distributed for stand-alone web-readiness."
               />
+      <div className="feature-container mx-xl-5 position-relative  rounded-custom">
+        {/* <img
+          src="/jmo/jmo-bacground.jpg"
+          alt="feature-bg"
+          className="feature-bg-mockup position-absolute w-100 h-100 left-0 right-0 top-0 bottom-0 rounded-custom"
+        /> */}
+        <div className="container">
+
+          <div className="row">
+          
+            <div className="col-lg-6 ">
+              <div className="feature-bg-img-content position-relative z-5">
+              
+                <ul className="list-unstyled d-flex flex-wrap list-two-col mt-5 mb-0">
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      55%
+                    </h3>
+                    <p>
+                      Compellingly engage corporate scenarios for monetize.{' '}
+                    </p>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      5K+
+                    </h3>
+                    <p>
+                      Conveniently target enterprise vortals for
+                      process-centric.{' '}
+                    </p>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      15M+
+                    </h3>
+                    <p>
+                      Completely strategize long-term high-impact paradigms.{' '}
+                    </p>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      95%
+                    </h3>
+                    <p>
+                      Uniquely negotiate compelling platforms via
+                      standardized.{' '}
+                    </p>
+                  </li>
+                </ul>
+              </div>
             </div>
-          </div>
-          <div className="col-lg-5 col-md-6">
-            <div className="feature-content-wrap">
-              <SectionTitle
-                subtitle="Advanced Features"
-                title="Actionable Sale Reports to Grow your Business"
-                description="Intrinsicly network transparent services whereas B2C ROI.
-                  Globally create installed base quality vectors after
-                  innovative."
-                leftAlign
-              />
-              <ul className="list-unstyled mt-5">
-                <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-primary rounded me-4">
-                    <span className="fas text-white">
-                      <FaBezierCurve className="fa-lg" />
-                    </span>
-                  </div>
-                  <div className="icon-content">
-                    <h3 className="h5">Pixel Perfect Design</h3>
+            <div className="col-lg-6 ">
+              <div className="feature-bg-img-content position-relative z-5">
+                
+                <ul className="list-unstyled d-flex flex-wrap list-two-col mt-5 mb-0">
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      55%
+                    </h3>
                     <p>
-                      Progressively foster enterprise-wide systems whereas
-                      equity invested web-readiness harness installed.
+                      Compellingly engage corporate scenarios for monetize.{' '}
                     </p>
-                  </div>
-                </li>
-                <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-danger rounded me-4">
-                    <span className="fas text-white">
-                      <FaFingerprint className="fa-lg" />
-                    </span>
-                  </div>
-                  <div className="icon-content">
-                    <h3 className="h5">Unique &amp; Minimal Design</h3>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      5K+
+                    </h3>
                     <p>
-                      Dramatically administrate progressive metrics without
-                      error-free globally simplify standardized.
+                      Conveniently target enterprise vortals for
+                      process-centric.{' '}
                     </p>
-                  </div>
-                </li>
-              </ul>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      15M+
+                    </h3>
+                    <p>
+                      Completely strategize long-term high-impact paradigms.{' '}
+                    </p>
+                  </li>
+                  <li className="py-3">
+                    <h3 className="feature-number text-primary mb-2">
+                      95%
+                    </h3>
+                    <p>
+                      Uniquely negotiate compelling platforms via
+                      standardized.{' '}
+                    </p>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
   );
 };
 

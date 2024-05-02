@@ -2,6 +2,7 @@
 .mk-hero-section {
     padding: 130px 0 130px;
     z-index: 1;
+    background-image: url('/shape/mk-hero-curve.svg');
     background-size: 100%;
     background-position: center top;
     background-repeat: no-repeat;
@@ -57,6 +58,22 @@
     //     }
     // }
 }
+@media (min-width: 320px) and (max-width: 767px) {
+    .mk-hero-section .mk-hero-rectangle-shape {
+
+        background: none; 
+        
+    }
+    .mk-hero-section {
+        background-image: none;
+    }
+    .mk-hero-section{
+        padding-top: 20px !important;
+        padding-bottom: 20px !important ;
+    }
+
+}
+
 
 .mk-hero-content {
     .mk-btn-group {
@@ -475,6 +492,8 @@ span.mk-subtitle {
         }
     }
 }
+
+
 
 
 /************** faq section start *********/

@@ -5,7 +5,7 @@ import SectionTitle from '../common/SectionTitle';
 
 const FeatureWithBg = () => {
   return (
-    <>
+  
       <section className="feature-section">
         <div className="container-fluid">
           <div className="feature-container mx-xl-5 position-relative bg-gradient ptb-120 rounded-custom">
@@ -68,7 +68,7 @@ const FeatureWithBg = () => {
           </div>
         </div>
       </section>
-    </>
+   
   );
 };
 

@@ -1,9 +1,12 @@
+
 import React from 'react';
 
 
 const HighlightsJmo = () => {
   return (
+    
     <section className="mk-about-section bg-white pt-60 pb-20">
+      
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-xl-6 col-lg-7 col-md-8">
@@ -64,17 +67,30 @@ const HighlightsJmo = () => {
           />
         </div>
       </div>
-      <section className="work-process ptb-120">
-    <div className="container">
+
+
+      <section className="feature-section" style={{marginBottom:"100px", marginTop:"100px"}}>
+    <div className="container-fluid">
+    {/* <SectionTitle
+                classNam="text-center"
+                title="With all the Features You Need"
+                description="Credibly grow premier ideas rather than bricks-and-clicks strategic theme areas distributed for stand-alone web-readiness."
+              /> */}
+      <div className="feature-container mx-xl-5 position-relative   rounded-custom" style={{backgroundColor:"#dbdeff", paddingTop:"20px", paddingBottom:"20px"}}>
+        <img
+          src="/jmo/jmo-bacground.jpg"
+          alt="feature-bg"
+          className="feature-bg-mockup position-absolute w-100 h-100 left-0 right-0 top-0 bottom-0 rounded-custom"
+        />
+       <div className="container">
       <div className="row justify-content-center">
         <div className="col-md-10 col-lg-6">
           <div className="section-heading text-center">
             <h4 className="h5 text-primary">Process</h4>
-            <h2>We Follow Our Work Process</h2>
+            <h2>Implement Java GC Logs</h2>
             <p>
-              Conveniently mesh cooperative services via magnetic outsourcing.
-              Dynamically grow functionalized value whereas accurate
-              e-commerce.{' '}
+            Initiate GC logging effortlessly to analyze JVM memory behavior and optimize garbage collection for improved application performance 
+{' '}
             </p>
           </div>
         </div>
@@ -83,53 +99,50 @@ const HighlightsJmo = () => {
         <div className="col-md-6 col-lg-3">
           <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0">
             <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
-              <span className="h2 mb-0 text-primary fw-bold">1</span>
+              <span className="h2 mb-0  fw-bold text-light">1</span>
             </div>
-            <h3 className="h5">Research</h3>
-            <p className="mb-0">
-              Uniquely pursue compelling initiatives expanded.
+            <h3 className="h5">Activate GC Logging</h3>
+            <p className="mb-0" >
+            Activate GC logging by specifying the appropriate Java memory arguments:
+For Java versions up to 8: -XX:+PrintGCDetails -Xloggc:&lt;GC-log-file-path&gt;
+For Java 9 and later: -Xlog:gc*:file=&lt;gc-log-file-path&gt;
             </p>
           </div>
         </div>
-        <div className="dots-line first"></div>
+        <div className="dots-line first" style={{marginLeft:"-24px"}}></div>
         <div className="col-md-6 col-lg-3">
           <div className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0">
             <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
-              <span className="h2 mb-0 text-primary fw-bold">2</span>
+              <span className="h2 mb-0 text-light fw-bold">2</span>
             </div>
-            <h3 className="h5">Designing</h3>
-            <p className="mb-0">
-              Uniquely pursue compelling initiatives expanded.
+            <h3 className="h5">Transfer GC Logs to GCeasy</h3>
+            <p className="" style={{marginBottom:"67px"}}>
+            Transfer the generated GC logs to GCeasy and instantly access top-tier GC reports.
             </p>
           </div>
         </div>
-        <div className="dots-line first"></div>
+        <div className="dots-line first "></div>
         <div className="col-md-6 col-lg-3">
           <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 mb-md-0">
             <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
-              <span className="h2 mb-0 text-primary fw-bold">3</span>
+              <span className="h2 mb-0 text-light fw-bold">3</span>
             </div>
-            <h3 className="h5">Building</h3>
-            <p className="mb-0">
-              Uniquely pursue compelling initiatives expanded.
+            <h3 className="h5">Employ JMO</h3>
+            <p className="" style={{marginBottom:"67px"}}>
+            For proactive analysis of numerous JVMs&apos; GC logs, utilize our JMO tool. 
             </p>
           </div>
         </div>
-        <div className="dots-line first"></div>
-        <div className="col-md-6 col-lg-3">
-          <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-0 mb-lg-0 mb-md-0">
-            <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
-              <span className="h2 mb-0 text-primary fw-bold">4</span>
-            </div>
-            <h3 className="h5">Deliver</h3>
-            <p className="mb-0">
-              Uniquely pursue compelling initiatives expanded.
-            </p>
-          </div>
-        </div>
+        
+      </div>
+    </div>
       </div>
     </div>
   </section>
+
+
+
+   
    
     </section>
   
