@@ -1,95 +1,71 @@
-import Link from 'next/link';
+import SectionTitle from '@components/common/SectionTitle';
+
 import React from 'react';
-import { BsArrowRight } from 'react-icons/bs';
+import { BsCodeSlash, BsShieldCheck } from 'react-icons/bs';
+import { RiStackLine } from 'react-icons/ri';
 
 
 const JmoBenifits = () => {
   return (
-    <section className="customer-review pb-120 bg-dark">
-    <div className="container">
-      <div className="row" style={{paddingTop:"30px"}}>
-        <div className="section-heading text-center">
-          <h2 className="fw-medium h4">
-            Rated 5 out of 5 stars by our customers
-          </h2>
-        </div>
-      </div>
-      <div className="row">
-        <div className="col-lg-4 col-md-4">
-          <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-            <img
-              src="/fb-logo-w.svg"
-              width="130"
-              alt="facebook"
-              className="img-fluid m-auto"
-            />
-            <div className="review-info-content mt-2">
-              <p className="mb-4">
-                4.9 out of 5 stars maintainable disseminate parallel team
-                effective standards communities.
-              </p>
+    <section className="feature-promo  bg-light" style={{paddingTop:"30px"}}>
+        <div className="container">
+          <div className="row justify-content-center">
+            <div className="col-lg-6 col-md-10 devopsheading" >
+              <SectionTitle
+                classNam="text-center"
+                title="Definitive DevOps Toolbox Addition"
+                description="Streamline Java GC Analysis with JMO  Engineered by Developers– Your Ultimate DevOps Companion "
+              />
             </div>
-            <Link href="/about-us">
-              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
-                Read Reviews{" "}
-                <i>
-                  <BsArrowRight className="far ms-2 mb-1" />
-                </i>
-              </a>
-            </Link>
           </div>
-        </div>
-        <div className="col-lg-4 col-md-4">
-          <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-            <img
-              src="/g-logo-w.svg"
-              width="130"
-              alt="google"
-              className="img-fluid m-auto"
-            />
-            <div className="review-info-content mt-2">
-              <p className="mb-4">
-                2k+ five star reviews excellent convergence without
-                professional methods of empowerment.
-              </p>
+
+          <div className="row justify-content-center" style={{paddingBottom:"30px"}}>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo   text-center ">
+                <div className="feature-icon icon-center pb-5 rounded-custom bg-primary">
+                  <RiStackLine className="text-white fa-2x" />
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Rapid memory diagnosis</h3>
+                  <p>
+                  Simplify GC log analysis with JMO&apos;s innovative machine learning, which promptly identifies memory leaks, long pauses, and performance concerns.
+
+{" "}
+                  </p>
+                </div>
+              </div>
             </div>
-            <Link    href="/about-us">
-              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
-                Read Reviews{" "}
-                <i>
-                  <BsArrowRight className="far ms-2 mb-1" />
-                </i>
-              </a>
-            </Link>
-          </div>
-        </div>
-        <div className="col-lg-4 col-md-4">
-          <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-            <img
-              src="/li-logo-w.svg"
-              width="130"
-              alt="linkedIn"
-              className="img-fluid m-auto"
-            />
-            <div className="review-info-content mt-2">
-              <p className="mb-4">
-                4.9 out of 5 stars maintainable disseminate parallel team
-                effective standards communities.
-              </p>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo   text-center ">
+                <div className="feature-icon icon-center pb-5 rounded-custom bg-danger">
+                  <BsShieldCheck className="fa-2x text-white" />
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Fine-tune Java GC instantly</h3>
+                  <p>
+                  Empower your application with efficient memory and GC settings tuning, supported by essential performance metrics and GC statistics.{" "}
+                  </p>
+                </div>
+              </div>
             </div>
-            <Link href="/about-us">
-              <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
-                Read Reviews{" "}
-                <i>
-                  <BsArrowRight className="far ms-2 mb-1" />
-                </i>
-              </a>
-            </Link>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo  text-center ">
+                <div className="feature-icon icon-center pb-5 rounded-custom bg-dark">
+                  <BsCodeSlash className="fa-2x text-white" />
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Impressive memory visualing tool</h3>
+                  <p>
+                
+                  Visualizing expert&apos;s vision in Java. Industry leaders&apos; Java memory modeling insights appear in JMO log analysis reports.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
+          
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
   );
 };
 

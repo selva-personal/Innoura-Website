@@ -277,6 +277,25 @@
 }
 
 
+.textcolorlanding{
+  color: white !important;
+}
+@media (min-width: 320px) and (max-width: 767px) {
+
+  .textcolorlanding{
+
+    color: black !important;
+ 
+  }
+
+
+}
+.devopsheading{
+  width: 57% !important;
+}
+
+
+
 /*********ins header ***********/ 
 .ins-header {
   position: relative;
