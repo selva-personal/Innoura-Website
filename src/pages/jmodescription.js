@@ -20,7 +20,7 @@ const JmoDescription = () => {
             <div className="mk-title">
               <h1 className="display-4 fw-bold mk-title textcolorlanding">
                 Advanced Memory Management Using {" "}
-                <mark className="bg-transparent p-0">AI-GC Analyzer</mark>
+                <span className="text-pink">AI-GC Analyzer</span>
               </h1>
             </div>
           </div>

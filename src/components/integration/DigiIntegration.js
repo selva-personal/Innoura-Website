@@ -39,8 +39,8 @@ export default function DigiIntegration() {
                   />
                 </div>
                 <h2 className="text-dark">
-                  Hear what our <span className="text-pink">amazing</span>
-                  customers say
+                  Hear what our  <span className="text-pink">amazing</span>
+                  {" "} customers say
                 </h2>
               </div>
             </div>
