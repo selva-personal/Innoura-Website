@@ -18,6 +18,20 @@
 
 
 }
+.featureicon{
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.iconspaceright{
+  margin-right: 10px;
+}
+.lineboldicon{
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: bold;
+}
 .custom-shadow {
   box-shadow: 0 5px 20px 0 rgba(210, 210, 245, 0.5);
 }
