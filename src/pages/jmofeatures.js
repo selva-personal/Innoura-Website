@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
-import { BsShieldCheck } from "react-icons/bs";
-import {  FaFingerprint } from "react-icons/fa";
+// import { BsShieldCheck } from "react-icons/bs";
+// import {  FaFingerprint } from "react-icons/fa";
 import Circle from "@components/common/Circle";
 
 const JmoThree = () => {
@@ -15,7 +15,7 @@ const JmoThree = () => {
               <div className="why-choose-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fas text-white">
-                    <BsShieldCheck />
+                  <img src="/jmo/log-analy.svg" alt="icon"/>
                   </span>
                 </div>
                 <h2>Automated GC Log Analysis</h2>
@@ -72,7 +72,7 @@ const JmoThree = () => {
               <div className="feature-img-content">
                 <div className="icon-box rounded-custom bg-dark shadow-sm d-inline-block">
                   <span className="fal text-white">
-                    <FaFingerprint />
+                   <img src="/jmo/robust-jmo.svg" alt="icon"/>
                   </span>
                 </div>
                 <h2>Robust JMO GC Log Analyzer</h2>

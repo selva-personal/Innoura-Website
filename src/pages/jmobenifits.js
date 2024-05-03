@@ -26,7 +26,7 @@ const JmoBenifits = () => {
                   <RiStackLine className="text-white fa-2x" />
                 </div>
                 <div className="feature-info-wrap">
-                  <h3  style={{fontWeight:"bold"}}>Rapid memory diagnosis</h3>
+                  <h3  style={{fontWeight:"bold"}}>Rapid Memory Diagnosis</h3>
                   <p>
                   Simplify GC log analysis with JMO&apos;s innovative machine learning, which promptly identifies memory leaks, long pauses, and performance concerns.
 
@@ -41,7 +41,7 @@ const JmoBenifits = () => {
                   <BsShieldCheck className="fa-2x text-white" />
                 </div>
                 <div className="feature-info-wrap">
-                  <h3  style={{fontWeight:"bold"}}>Fine-tune Java GC instantly</h3>
+                  <h3  style={{fontWeight:"bold"}}>Fine-Tune Java GC Instantly</h3>
                   <p>
                   Empower your application with efficient memory and GC settings tuning, supported by essential performance metrics and GC statistics.{" "}
                   </p>
@@ -54,7 +54,7 @@ const JmoBenifits = () => {
                   <BsCodeSlash className="fa-2x text-white" />
                 </div>
                 <div className="feature-info-wrap">
-                  <h3  style={{fontWeight:"bold"}}>Impressive memory visualing tool</h3>
+                  <h3  style={{fontWeight:"bold"}}>Memory Visualization Tool</h3>
                   <p>
                 
                   Visualizing expert&apos;s vision in Java. Industry leaders&apos; Java memory modeling insights appear in JMO log analysis reports.{" "}
