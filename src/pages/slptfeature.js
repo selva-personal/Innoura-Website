@@ -3,16 +3,18 @@ import React from 'react'
 export default function SlptFeature() {
     return (
         <section
-            className="ptb-60"
-            style={{ background: "url('/payment-step.jpg')no-repeat center center / cover" }}
+          
         >
+
+          <div   className="ptb-60"
+            style={{ background: "url('/payment-step.jpg')no-repeat center center / cover", marginBottom:"150px" }}>
             <div className="container">
-                <div className="row justify-content-center">
+                <div className="row justify-content-center" >
                     <div className="col-lg-6">
                         <div className="text-center mb-5">
                             <h2 className="text-white mb-3">SLPT Evolution Suite</h2>
                             <p className="text-off-white">
-                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying PTaaS for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
+                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying Shift Left Perf Testing (SLPT) for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
                             </p>
                         </div>
                     </div>
@@ -47,8 +49,27 @@ export default function SlptFeature() {
                         </div>
                     </div> */}
                 </div>
+                
+                
             </div>
+            </div>
+            <section className="promo-section  " style={{marginTop:"60px", marginBottom:"60px"}}>
+        <div className="container">
+          <div className="row justify-content-center">
+            <div className=" col-lg-12 ">
+            
+              <h1 style={{textAlign:"center"}}>Scalable Performance Validation</h1>
+              <p style={{textAlign:"center"}}>Our Performance Testing Services, available on-demand and pay-as-you-go, adapt to your environment swiftly and are hosted indefinitely on the Assurity Cloud Platform. Run scalable tests across various apps for comprehensive validation
+                centerAlign</p>
+            </div>
+          </div>
+        
+        </div>
+      </section>
+
+
         </section>
+       
     )
 }
 

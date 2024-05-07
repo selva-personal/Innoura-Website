@@ -68,9 +68,10 @@ const JmoDescription = () => {
                 className="mk-hero-doted position-absolute"
               />
               <img
-                src="/jmo/dashboard.png"
+                src="/jmo/jmo-dashboard.jpeg"
                 alt="not found"
                 className="img-fluid"
+                style={{borderRadius:"30px"}}
               />
               <img
                 src="/marketing/dashboard-sm.png"
