@@ -1,7 +1,13 @@
 import React from "react";
-import Link from 'next/link';
+import Link from "next/link";
 import Image from "next/image";
-import {FaArrowRight,FaDesktop,FaTabletAlt,FaVectorSquare,FaCheck} from 'react-icons/fa'
+import {
+  FaArrowRight,
+  FaDesktop,
+  FaTabletAlt,
+  FaVectorSquare,
+  FaCheck,
+} from "react-icons/fa";
 
 const SlptLoadTest = () => {
   return (
@@ -10,7 +16,9 @@ const SlptLoadTest = () => {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6">
             <div className="text-center">
-              <h2 style={{marginTop:"40px"}}>We Build any Kind Of Technology</h2>
+              <h2 style={{ marginTop: "40px" }}>
+                We Build any Kind Of Technology
+              </h2>
               <p>
                 Credibly grow premier ideas rather than bricks-and-clicks
                 strategic theme areas distributed for stand-alone web-readiness.
@@ -19,7 +27,7 @@ const SlptLoadTest = () => {
           </div>
         </div>
         <div className="row justify-content-center">
-          <div className="col-lg-5">
+          <div className="col-lg-12">
             <div className="service-tabs">
               <ul
                 className="nav nav-pills d-flex justify-content-center"
@@ -31,13 +39,15 @@ const SlptLoadTest = () => {
                     className="nav-link active me-4"
                     id="pills-home-tab"
                     data-bs-toggle="pill"
-                    data-bs-target="#pills-home"
+                    data-bs-target="#pills-home"    
                     type="button"
                     role="tab"
                     aria-controls="pills-home"
                     aria-selected="true"
                   >
-                    <i className="me-3"><FaDesktop/></i>
+                    <i className="me-3">
+                      <FaDesktop />
+                    </i>
                     <span>Web Design</span>
                   </button>
                 </li>
@@ -52,7 +62,9 @@ const SlptLoadTest = () => {
                     aria-controls="pills-profile"
                     aria-selected="false"
                   >
-                    <i className=" me-3"><FaTabletAlt/></i>
+                    <i className=" me-3">
+                      <FaTabletAlt />
+                    </i>
                     <span>App Development</span>
                   </button>
                 </li>
@@ -67,8 +79,44 @@ const SlptLoadTest = () => {
                     aria-controls="pills-contact"
                     aria-selected="false"
                   >
-                    <i className="me-2"><FaVectorSquare/></i>
+                    <i className="me-2">
+                      <FaVectorSquare />
+                    </i>
                     <span>UX/UI Design</span>
+                  </button>
+                </li>
+                <li className="nav-item" role="presentation">
+                  <button
+                    className="nav-link  me-4"
+                    id="pills-home-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-home"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-home"
+                    aria-selected="true"
+                  >
+                    <i className="me-3 " style={{marginLeft:"1rem"}}>
+                      <FaDesktop />
+                    </i>
+                    <span>Web Design</span>
+                  </button>
+                </li>
+                <li className="nav-item" role="presentation">
+                  <button
+                    className="nav-link  me-4"
+                    id="pills-home-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-home"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-home"
+                    aria-selected="true"
+                  >
+                    <i className="me-3">
+                      <FaDesktop />
+                    </i>
+                    <span>Web Design</span>
                   </button>
                 </li>
               </ul>
@@ -99,35 +147,44 @@ const SlptLoadTest = () => {
                   <div className="col-md-6">
                     <div className="tab-right-content">
                       <h2>
-                        We are working with <br />
-                        15 years exprience
+                        Quickly set up large-scale <br />
+                        performance tests
                       </h2>
                       <p>
-                        Continually network effective bandwidth whereas
-                        goal-oriented schemas. Intrinsicly incentivize corporate
-                        synergy with accurate task bricks-and-clicks leadership
-                        skills.
+                        Utilize our user-friendly interface to upload and set up
+                        scripts, integrating popular open-source tools such as
+                        Apache JMeter™, Selenium, Gatling, Grinder, Locust, and
+                        more. Enjoy real-time control over parameters like
+                        threads, hits/sec, and arrival rates. Leverage our
+                        multi-test feature for faster, parallel test cycles and
+                        analysis.
                       </p>
                       <ul className="list-unstyled">
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
-                          <span>Digital Conferance</span>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>User-friendly script setup</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
-                          <span>Great Speak</span>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Real-time control</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
-                          <span>Event Mangement</span>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Multi-test parallelization</span>
                         </li>
                       </ul>
-                      <Link
-                        href="/about-us" 
-                      >
+                      <Link href="/about-us">
                         <a className="text-white link-with-icon text-decoration-none mt-4">
-                        Know More About Us
-                        <i><FaArrowRight/></i>
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
                         </a>
                       </Link>
                     </div>
@@ -156,6 +213,50 @@ const SlptLoadTest = () => {
                   </div>
                   <div className="col-md-6">
                     <div className="tab-right-content">
+                      <h2>
+                        Accelerate testing with parallel <br />
+                        test execution
+                      </h2>
+                      <p>
+                        SLPT enables simulation of over two million virtual
+                        users worldwide, spanning 56 locations (Asia Pacific,
+                        Europe, North and South America). Select AWS, Google, or
+                        Azure as your cloud provider. Need testing within your
+                        network or cloud? No issue. Employ SLPT&apos;s
+                        Dockerized private agents to generate load behind your
+                        firewall. Installation is swift, facilitating continuous
+                        testing from development to production.
+                      </p>
+                      <ul className="list-unstyled">
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Global user simulation</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Cloud provider flexibility</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Firewall load generation</span>
+                        </li>
+                      </ul>
+                      <Link href="/about-us">
+                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
+                        </a>
+                      </Link>
+                    </div>
+                    {/* <div className="tab-right-content">
                       <h2>Automation Power</h2>
                       <p>
                         Continually network effective bandwidth whereas
@@ -165,27 +266,33 @@ const SlptLoadTest = () => {
                       </p>
                       <ul className="list-unstyled">
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Digital Conferance</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Great Speak</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link
-                        href="/about-us" 
-                      >
+                      <Link href="/about-us">
                         <a className="text-white link-with-icon text-decoration-none mt-4">
-                        Know More About Us
-                        <i><FaArrowRight/></i>
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
                         </a>
                       </Link>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>
@@ -210,7 +317,45 @@ const SlptLoadTest = () => {
                     </div>
                   </div>
                   <div className="col-md-6">
-                    <div className="tab-right-content">
+                  <div className="tab-right-content">
+                      <h2>
+                      Scriptless Performance Testing 
+                         <br />
+                         with SLPT
+                      </h2>
+                      <p>
+                      SLPT&apos;s performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.
+                      </p>
+                      <ul className="list-unstyled">
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Mobile integration excellence</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Scalable cloud testing</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Authentic traffic simulation</span>
+                        </li>
+                      </ul>
+                      <Link href="/about-us">
+                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
+                        </a>
+                      </Link>
+                    </div>
+                    {/* <div className="tab-right-content">
                       <h2>Advanced Technology</h2>
                       <p>
                         Continually network effective bandwidth whereas
@@ -220,27 +365,33 @@ const SlptLoadTest = () => {
                       </p>
                       <ul className="list-unstyled">
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Digital Conferance</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Great Speak</span>
                         </li>
                         <li>
-                          <i className="text-primary"><FaCheck/></i>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link
-                        href="/about-us" 
-                      >
+                      <Link href="/about-us">
                         <a className="text-white link-with-icon text-decoration-none mt-4">
-                        Know More About Us
-                        <i><FaArrowRight/></i>
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
                         </a>
                       </Link>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>

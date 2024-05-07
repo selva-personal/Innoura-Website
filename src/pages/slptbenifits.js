@@ -9,10 +9,8 @@ const WorkProcessTwo = ({ hasBg }) => {
           <div className="row justify-content-center">
             <div className="col-md-10 col-lg-6">
               <SectionTitle
-                title="Everything We Do it With Love"
-                description=" Progressively deploy market positioning catalysts for change
-                  and technically sound authoritatively e-enable
-                  resource-leveling infrastructures."
+                title="Scalable Performance Validation"
+                description="Our Performance Testing Services, available on-demand and pay-as-you-go, adapt to your environment swiftly and are hosted indefinitely on the Assurity Cloud Platform. Run scalable tests across various apps for comprehensive validation."
                 centerAlign
               />
             </div>

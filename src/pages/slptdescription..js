@@ -6,7 +6,7 @@ import HeroTitle from "../components/common/HeroTitle";
 const SlptDescription = ({ bgDark }) => {
   return (
     <section
-      className={`hero-section ptb-120 ${bgDark ? "bg-dark" : "bg-white"}`}
+      className={`hero-section ptb-120 ${bgDark ?"bg-white": "bg-dark" }`}
       style={{
         background:
           "url('/shape/dot-dot-wave-shape.svg')no-repeat bottom center",
@@ -15,11 +15,13 @@ const SlptDescription = ({ bgDark }) => {
       <div className="container">
         <div className="row align-items-center justify-content-lg-between">
           <div className="col-xl-5 col-lg-5">
+
+
+            
             <div className="hero-content-wrap mt-5 text-center text-xl-start text-lg-start">
               <HeroTitle
-                title="Advanced Solutions for Your Business"
-                desc="Proactively coordinate quality quality vectors vis-a-vis
-                  supply chains client-centric web services."
+                title="Advanced Solutions for Performance Testing"
+                desc="Improve app performance through thorough testing, enhancing user experience, and minimizing costs."
               />
               <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
                 <form
