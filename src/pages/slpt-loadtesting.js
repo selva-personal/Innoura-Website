@@ -17,11 +17,10 @@ const SlptLoadTest = () => {
           <div className="col-lg-6 col-md-6">
             <div className="text-center">
               <h2 style={{ marginTop: "40px" }}>
-                We Build any Kind Of Technology
+              Why SLPT  <span className="text-pink">Load Test </span>?
               </h2>
               <p>
-                Credibly grow premier ideas rather than bricks-and-clicks
-                strategic theme areas distributed for stand-alone web-readiness.
+              Effortlessly upload, configure, and scale performance tests in minutes with SLPT&apos;s intuitive UI and powerful features
               </p>
             </div>
           </div>
@@ -39,7 +38,7 @@ const SlptLoadTest = () => {
                     className="nav-link active me-4"
                     id="pills-home-tab"
                     data-bs-toggle="pill"
-                    data-bs-target="#pills-home"    
+                    data-bs-target="#pills-home"
                     type="button"
                     role="tab"
                     aria-controls="pills-home"
@@ -48,7 +47,7 @@ const SlptLoadTest = () => {
                     <i className="me-3">
                       <FaDesktop />
                     </i>
-                    <span>Web Design</span>
+                    <span>Seamless Testing Execution</span>
                   </button>
                 </li>
                 <li className="nav-item" role="presentation">
@@ -65,7 +64,7 @@ const SlptLoadTest = () => {
                     <i className=" me-3">
                       <FaTabletAlt />
                     </i>
-                    <span>App Development</span>
+                    <span>Rapid Load Testing</span>
                   </button>
                 </li>
                 <li className="nav-item" role="presentation">
@@ -82,41 +81,42 @@ const SlptLoadTest = () => {
                     <i className="me-2">
                       <FaVectorSquare />
                     </i>
-                    <span>UX/UI Design</span>
+                    <span>
+Enhanced Mobile Integration</span>
                   </button>
                 </li>
                 <li className="nav-item" role="presentation">
                   <button
                     className="nav-link  me-4"
-                    id="pills-home-tab"
+                    id="pills-four-tab"
                     data-bs-toggle="pill"
-                    data-bs-target="#pills-home"
+                    data-bs-target="#pills-four"
                     type="button"
                     role="tab"
-                    aria-controls="pills-home"
-                    aria-selected="true"
+                    aria-controls="pills-four"
+                    aria-selected="false"
                   >
-                    <i className="me-3 " style={{marginLeft:"1rem"}}>
+                    <i className="me-3 " style={{ marginLeft: "1rem" }}>
                       <FaDesktop />
                     </i>
-                    <span>Web Design</span>
+                    <span>Automated Scripting</span>
                   </button>
                 </li>
                 <li className="nav-item" role="presentation">
                   <button
                     className="nav-link  me-4"
-                    id="pills-home-tab"
+                    id="pills-five-tab"
                     data-bs-toggle="pill"
-                    data-bs-target="#pills-home"
+                    data-bs-target="#pills-five"
                     type="button"
                     role="tab"
-                    aria-controls="pills-home"
-                    aria-selected="true"
+                    aria-controls="pills-five"
+                    aria-selected="false"
                   >
                     <i className="me-3">
                       <FaDesktop />
                     </i>
-                    <span>Web Design</span>
+                    <span>Dynamic Detection</span>
                   </button>
                 </li>
               </ul>
@@ -136,7 +136,7 @@ const SlptLoadTest = () => {
                   <div className="col-md-6">
                     <div className="text-center mb-5 mb-lg-0">
                       <Image
-                        src="/tab_img1.png"
+                        src="/slpt/tab_img1.png"
                         alt="Person"
                         className="img-fluid"
                         width={497}
@@ -203,7 +203,7 @@ const SlptLoadTest = () => {
                   <div className="col-md-6">
                     <div className="pe-5 mb-5 mb-lg-0">
                       <Image
-                        src="/tab_img2.png"
+                        src="/slpt/tab_img2.png"
                         alt="Person"
                         className="img-fluid"
                         width={588}
@@ -308,7 +308,7 @@ const SlptLoadTest = () => {
                   <div className="col-md-6">
                     <div className="mb-5 mb-lg-0">
                       <Image
-                        src="/tab_img3.png"
+                        src="/slpt/tab_img3.png"
                         alt="Person"
                         width={555}
                         height={616}
@@ -317,14 +317,20 @@ const SlptLoadTest = () => {
                     </div>
                   </div>
                   <div className="col-md-6">
-                  <div className="tab-right-content">
+                    <div className="tab-right-content">
                       <h2>
-                      Scriptless Performance Testing 
-                         <br />
-                         with SLPT
+                        Improved Mobile Testing
+                        <br />
+                        with SLPT
                       </h2>
                       <p>
-                      SLPT&apos;s performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.
+                        SLPT&apos;s performance testing seamlessly integrates
+                        with mobile testing for comprehensive user experience
+                        evaluation. Coupled with Perfecto, it enables testing of
+                        both mobile UX and backend under cloud load, scaling up
+                        to two million virtual users. The solution replicates
+                        authentic mobile traffic patterns. Experience both
+                        products in action with a personalized demo.
                       </p>
                       <ul className="list-unstyled">
                         <li>
@@ -392,6 +398,145 @@ const SlptLoadTest = () => {
                         </a>
                       </Link>
                     </div> */}
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className="tab-pane fade "
+              id="pills-four"
+              role="tabpanel"
+              aria-labelledby="pills-four-tab"
+            >
+              <div className="tab-content-wrapper pt-60">
+                <div className="row align-items-center">
+                  <div className="col-md-6">
+                    <div className="text-center mb-5 mb-lg-0">
+                      <Image
+                        src="/slpt/tab_img2.png"
+                        alt="Person"
+                        className="img-fluid"
+                        width={497}
+                        height={570}
+                      />
+                    </div>
+                  </div>
+                  <div className="col-md-6">
+                    <div className="tab-right-content">
+                      <h2>
+                        Scriptless Performance Testing
+                        <br />
+                        with SLPT
+                      </h2>
+                      <p>
+                        Easily construct testing scenarios interactively,
+                        ranging from basic single-endpoint tests to intricate
+                        multi-step workflows. Choose between various HTTP
+                        methods like Get, Post, Put, and more. Apply assertions
+                        on different parameters such as Text, Response time,
+                        JSONPath, and Regex. Extract and store response data for
+                        subsequent requests. Set default addresses, global
+                        variables, and headers for multiple calls. Save and
+                        commit created scripts using SLPT after each test run.
+                      </p>
+                      <ul className="list-unstyled">
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Interactive scenario building</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Versatile HTTP methods</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Efficient script management</span>
+                        </li>
+                      </ul>
+                      <Link href="/about-us">
+                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
+                        </a>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className="tab-pane fade "
+              id="pills-five"
+              role="tabpanel"
+              aria-labelledby="pills-five-tab"
+            >
+              <div className="tab-content-wrapper pt-60">
+                <div className="row align-items-center">
+                  <div className="col-md-6">
+                    <div className="text-center mb-5 mb-lg-0">
+                      <Image
+                        src="/slpt/tab_img3.png"
+                        alt="Person"
+                        className="img-fluid"
+                        width={497}
+                        height={570}
+                      />
+                    </div>
+                  </div>
+                  <div className="col-md-6">
+                    <div className="tab-right-content">
+                      <h2>
+                        Guarantee Accurate API Testing <br />
+                        with SLPT&apos;s Auto Correlation Plugin
+                      </h2>
+                      <p>
+                        SLPT&apos;s Auto Correlation feature ensures precise API
+                        testing in dynamic environments. This plugin employs
+                        advanced algorithms to detect dynamic parameters,
+                        eliminating manual updates and saving significant time.
+                        Proposed changes are automatically applied, streamlining
+                        script preparation for execution. Additionally, users
+                        can save correlation rules as templates, enhancing
+                        testing efficiency and facilitating collaboration within
+                        teams through BlazeMeter&apos;s repository integration.
+                      </p>
+                      <ul className="list-unstyled">
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Dynamic parameter detection</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Automatic updates</span>
+                        </li>
+                        <li>
+                          <i className="text-primary">
+                            <FaCheck />
+                          </i>
+                          <span>Template collaboration efficiency</span>
+                        </li>
+                      </ul>
+                      <Link href="/about-us">
+                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                          Know More About Us
+                          <i>
+                            <FaArrowRight />
+                          </i>
+                        </a>
+                      </Link>
+                    </div>
                   </div>
                 </div>
               </div>

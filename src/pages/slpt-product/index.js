@@ -8,6 +8,7 @@ import SlptFeature from "@pages/slptfeature";
 import SlptLoadTest from "@pages/slpt-loadtesting";
 import SlptFeatureSecond from "@pages/slpt-features";
 import SlptBenifitsSeconds from "@pages/slpt-benifits";
+import DigiContact from "@components/contact-us/DigiContact";
 
 const SassCompanyTwoHome = () => {
   return (
@@ -20,6 +21,7 @@ const SassCompanyTwoHome = () => {
      <SlptLoadTest/>
      <SlptFeatureSecond/>
      <SlptBenifitsSeconds/>
+     <DigiContact/>
    
    
     </Layout>

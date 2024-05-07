@@ -1,6 +1,5 @@
 import React from "react";
-import Link from "next/link";
-import { FiArrowRight } from "react-icons/fi";
+
 
 export default function SlptBenifitsSeconds() {
   return (
@@ -15,8 +14,8 @@ export default function SlptBenifitsSeconds() {
               </div>
               <h2>
 
-                <span className="text-orange"> Services</span>
-                {" "}We offer
+                <span className="text-orange"> Benifits</span>
+                {" "}of SLPT
               </h2>
             </div>
           </div>
@@ -25,73 +24,39 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-1.svg" alt="icon" />
-              <h3 className="h5">Performance Engineering</h3>
+              <h3 className="h5">Identify Bottlenecks</h3>
               <p>
-              Performance Engineering involves methodically designing, developing, and fine-tuning systems to meet specific performance benchmarks.
-              </p>
-              <Link href="/services">
-                <a className="read-more-link text-decoration-none">
-                  {" "}
-                  Explore More{" "}
-                  <i>
-                    <FiArrowRight />
-                  </i>
-                </a>
-              </Link>
+              Testing performance and load locates system weaknesses, enabling optimization and boosting reliability for improved performance        </p>
+             
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-2.svg" alt="icon" />
-              <h3 className="h5">Performance Testing</h3>
+              <h3 className="h5"> Enhance Scalability</h3>
               <p>
-              Performance Testing evaluates system responsiveness, scalability, reliability under varied conditions, including heavy loads, network changes.
-              </p>
-              <Link href="/services">
-                <a className="read-more-link text-decoration-none">
-                  {" "}
-                  Explore More{" "}
-                  <i>
-                    <FiArrowRight />
-                  </i>
-                </a>
-              </Link>
+              Through simulating real-world conditions, testing ensures systems can manage higher user loads without performance degradation        </p>
+             
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-3.svg" alt="icon" />
-              <h3 className="h5">Chaos Engineering</h3>
+              <h3 className="h5">Validate Stability</h3>
               <p>
-              Chaos Engineering deliberately induces system failures to reveal weaknesses and enhance resilience through intentional testing.
+              Testing confirms system stability under stress, minimizing crash or downtime risks by assessing performance under different conditions
               </p>
-              <Link href="/services">
-                <a className="read-more-link text-decoration-none">
-                  {" "}
-                  Explore More{" "}
-                  <i>
-                    <FiArrowRight />
-                  </i>
-                </a>
-              </Link>
+              
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img src="/icons/d-4.svg" alt="icon" />
-              <h3 className="h5">Cyber Security</h3>
+              <h3 className="h5">Improve User Experience</h3>
               <p>
-              Cyber Security is to protect digital systems, networks, and data from unauthorized access, cyber attacks, and other malicious activities.
+              By optimizing performance, testing ensures faster response times and smoother interactions, leading to a better user experience
               </p>
-              <Link href="/services">
-                <a className="read-more-link text-decoration-none">
-                  {" "}
-                  Explore More{" "}
-                  <i>
-                    <FiArrowRight />
-                  </i>
-                </a>
-              </Link>
+             
             </div>
           </div>
         </div>

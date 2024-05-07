@@ -1,7 +1,7 @@
 
 import React from "react";
-import { FaRegCheckCircle } from "react-icons/fa";
-import HeroTitle from "../components/common/HeroTitle";
+// import { FaRegCheckCircle } from "react-icons/fa";
+// import HeroTitle from "../components/common/HeroTitle";
 
 const SlptDescription = ({ bgDark }) => {
   return (
@@ -19,11 +19,23 @@ const SlptDescription = ({ bgDark }) => {
 
             
             <div className="hero-content-wrap mt-5 text-center text-xl-start text-lg-start">
-              <HeroTitle
+              {/* <HeroTitle
                 title="Advanced Solutions for Performance Testing"
                 desc="Improve app performance through thorough testing, enhancing user experience, and minimizing costs."
-              />
-              <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
+              /> */}
+               <div className="mk-title">
+              <h1 className="display-4 fw-bold mk-title ">
+              Advanced Solutions for  {" "}
+                <span className="text-pink">Performance Testing</span>
+              </h1>
+            </div>
+            <div className="mk-hero-content">
+              <p className="mb-4  ">
+              Improve app performance through  testing, enhancing user experience, and minimizing costs using SLPT
+              </p>
+             
+            </div>
+              {/* <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
                 <form
                   id="subscribe-form"
                   name="email-form"
@@ -59,7 +71,7 @@ const SlptDescription = ({ bgDark }) => {
                     </span>
                   </li>
                 </ul>
-              </div>
+              </div> */}
             </div>
           </div>
           <div className="col-xl-6 col-lg-6 mt-4 mt-xl-0">
