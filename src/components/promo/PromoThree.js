@@ -3,7 +3,7 @@ import SectionTitle from "../common/SectionTitle";
 
 const PromoThree = ({ hasBg }) => {
   return (
-    <>
+  
       <section className={`promo-section ptb-120 ${hasBg ? "bg-light" : ""}`}>
         <div className="container">
           <div className="row justify-content-center">
@@ -56,7 +56,7 @@ const PromoThree = ({ hasBg }) => {
           </div>
         </div>
       </section>
-    </>
+ 
   );
 };
 

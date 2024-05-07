@@ -7,8 +7,7 @@ import DigiIntegration from "@components/integration/DigiIntegration";
 import DigiSerives from "@components/services/DigiServies";
 import DigiWhyChoose from "@components/workprocess/DigiWhyChoose";
 import DigiWorkProcess from "@components/workprocess/DigiWorkProcess";
-import Footer from "@layout/Footer/Footer";
-import Navbar from "@layout/Header/Navbar";
+
 import Layout from "@layout/Layout";
 import React from "react";
 
