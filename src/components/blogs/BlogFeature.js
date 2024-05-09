@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React from 'react';
-import Image from 'next/image';
+
 import Link from 'next/link';
 
 import { blogFeatureData } from '../../utils/data';
@@ -129,7 +129,7 @@ const BlogFeature = () => {
               <div className="single-article rounded-custom my-3">
                 <Link href="/blog-single" >
                   <div className="article-img">
-                    <Image
+                    <img
                       width={414}
                       height={224}
                       src={blog.image}

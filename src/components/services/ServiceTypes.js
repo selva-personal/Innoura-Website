@@ -1,12 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import Link from "next/link";
-import SectionTitle from "../common/SectionTitle";
-import { FaCheckCircle, FaRegUser } from "react-icons/fa";
-import { BsArrowRight, BsShieldCheck, BsWatch } from "react-icons/bs";
-import Image from "next/image";
+
 import { service_list } from "@utils/data";
-import { FcApproval, FcEngineering } from "react-icons/fc";
+import { FcEngineering } from "react-icons/fc";
+
 
 const ServiceTypes = ({ service }) => {
   const content = service_list?.find((x) => x.title === service);

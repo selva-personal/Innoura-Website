@@ -4,10 +4,7 @@ import Link from "next/link";
 import { HiMenu, HiOutlineX } from "react-icons/hi";
 
 import OffCanvasMenu from "./OffCanvasMenu";
-import {
-  navHomeOne,
- 
-} from "../../utils/data";
+import { navHomeOne } from "../../utils/data";
 import dynamic from "next/dynamic";
 
 const Navbar = ({ navDark, insurance, classOption }) => {
@@ -41,25 +38,23 @@ const Navbar = ({ navDark, insurance, classOption }) => {
         } sticky-header ${scroll > headerTop ? "affix" : ""}`}
       >
         <div className="container d-flex align-items-center justify-content-lg-between position-relative">
-          <Link href="/" >
+          <Link href="/">
             <div className="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
               {scroll > headerTop || !navDark ? (
-                <div style={{width:"60%"}}>
-                <img
-                
-                  src="/logo/innoura-logo.png"
-                  alt="logo"
-                  className="img-fluid logo-color"
-                />
+                <div style={{ width: "60%" }}>
+                  <img
+                    src="/logo/innoura-logo.png"
+                    alt="logo"
+                    className="img-fluid logo-color"
+                  />
                 </div>
               ) : (
-                <div style={{width:"60%"}}> 
-                <img
-               
-                  src="/logo/logo-white.png"
-                  alt="logo"
-                  className="img-fluid logo-white"
-                />
+                <div style={{ width: "60%" }}>
+                  <img
+                    src="/logo/logo-white.png"
+                    alt="logo"
+                    className="img-fluid logo-white"
+                  />
                 </div>
               )}
             </div>
@@ -81,19 +76,21 @@ const Navbar = ({ navDark, insurance, classOption }) => {
           <div className="collapse navbar-collapse justify-content-center">
             <ul className="nav col-12 col-md-auto justify-content-center main-menu">
               <li className="nav-item">
-                <Link href="/" >
-                  <div className={
-                    window.location.pathname==("/")
-                    ? "nav-link text-primary"
-                    : "nav-link"
-                  }>Home</div>
+                <Link href="/">
+                  <div
+                    className={
+                      window.location.pathname == "/"
+                        ? "nav-link text-primary"
+                        : "nav-link"
+                    }
+                  >
+                    Home
+                  </div>
                 </Link>
               </li>
 
-             
-
               <li>
-                <Link href="/services" >
+                <Link href="/services">
                   <div
                     className={
                       window.location.pathname.includes("services")
@@ -107,13 +104,31 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 </Link>
               </li>
 
-              <li className="nav-item dropdown">
+              <li className="nav-item dropdown " 
+              
+              
+              style={{marginTop:"11px" }}
+              
+              >
                 <a
-                  className="nav-link dropdown-toggle"
+                  className="headernavbardrop  dropdown-toggle"
                   href="#"
                   role="button"
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
+                  style={{
+                    color:
+                      window.location.pathname.includes("slpt-product") ||
+                      window.location.pathname.includes("java-profiler") ||
+                      window.location.pathname.includes(
+                        "java-memory-optimizer"
+                      ) ||
+                      window.location.pathname.includes("continuous-profiling")
+                        ? "rgba(var(--bs-primary-rgb)"
+                        : "#575757",
+
+                       
+                  }}
                 >
                   Products
                 </a>
@@ -123,8 +138,11 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                       {/* <h6 className="drop-heading">Different Home</h6> */}
                       {navHomeOne.map((navH, i) => (
                         <span key={i + 1}>
-                          <Link href={navH.href} >
-                            <div className="dropdown-link">
+                          <Link href={navH.href}>
+                            <div
+                              className="dropdown-link"
+                              style={{ display: "flex" }}
+                            >
                               <span className="demo-list bg-primary rounded text-white fw-bold">
                                 {i + 1}
                               </span>
@@ -137,14 +155,12 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                         </span>
                       ))}
                     </div>
-                    
                   </div>
                 </div>
               </li>
 
-
               <li>
-                <Link href="/blogs"  >
+                <Link href="/blogs">
                   <div
                     className={
                       window.location.pathname.includes("blogs")
@@ -157,9 +173,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 </Link>
               </li>
 
-             
               <li>
-                <Link href="/about-us" >
+                <Link href="/about-us">
                   <div
                     className={
                       window.location.pathname.includes("about")
@@ -180,7 +195,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                Sign In 
               </div>
             </Link> */}
-            <Link href="contact-us" >
+            <Link href="contact-us">
               <div
                 className={
                   insurance ? "ins-btn ins-primary-btn" : "btn btn-primary"
@@ -196,8 +211,11 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             tabIndex="-1"
             id="offcanvasWithBackdrop"
           >
-            <div className="offcanvas-header d-flex align-items-center mt-4" style={{display:"flex", justifyContent:"space-between"}}>
-              <Link href="/" >
+            <div
+              className="offcanvas-header d-flex align-items-center mt-4"
+              style={{ display: "flex", justifyContent: "space-between" }}
+            >
+              <Link href="/">
                 <div className="d-flex align-items-center mb-md-0 text-decoration-none">
                   <Image
                     width={121}

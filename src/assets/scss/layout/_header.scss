@@ -85,7 +85,16 @@
     }
   }
   li{
-    a.nav-link{
+    div.nav-link{
+      padding: 0.85rem 1rem;
+      font-size: $font-size-md;
+      font-weight: $font-weight-medium-light;
+      position: relative;
+      font-family: $headings-font-family;
+    }
+  }
+  li{
+    a.headernavbardrop{
       padding: 0.85rem 1rem;
       font-size: $font-size-md;
       font-weight: $font-weight-medium-light;
@@ -100,18 +109,29 @@
   transform: translate(-50%, 0);
 }
 
-.navbar-dark .main-menu li a.nav-link {
+.navbar-dark .main-menu li div.nav-link {
   color: $gray-300;
 }
-.navbar-dark .action-btns a.btn-link {
+
+.navbar-dark .main-menu li div.headernavbardrop {
+  color: $gray-300;
+}
+.navbar-dark .action-btns div.btn-link {
   color: $gray-300;
 }
 
 /*navbar-light*/
-.navbar-light .main-menu li a.nav-link,
-.navbar-light .action-btns a.btn-link,
-.navbar-dark.sticky-header.affix .main-menu li a.nav-link,
-.navbar-dark.sticky-header.affix .action-btns a.btn-link {
+.navbar-light .main-menu li div.nav-link,
+.navbar-light .action-btns div.btn-link,
+.navbar-dark.sticky-header.affix .main-menu li div.nav-link,
+.navbar-dark.sticky-header.affix .action-btns div.btn-link {
+  color: $body-color;
+}
+
+.navbar-light .main-menu li div.headernavbardrop,
+.navbar-light .action-btns div.btn-link,
+.navbar-dark.sticky-header.affix .main-menu li div.headernavbardrop,
+.navbar-dark.sticky-header.affix .action-btns div.btn-link {
   color: $body-color;
 }
 .navbar-light.sticky-header.affix,
@@ -139,10 +159,17 @@
   display: block;
 }
 
-.main-menu li a.nav-link:hover,
-.action-btns a.btn-link:hover,
-.navbar-dark.sticky-header.affix .main-menu li a.nav-link:hover,
-.navbar-dark.sticky-header.affix .action-btns a.btn-link:hover {
+.main-menu li div.nav-link:hover,
+.action-btns div.btn-link:hover,
+.navbar-dark.sticky-header.affix .main-menu li div.nav-link:hover,
+.navbar-dark.sticky-header.affix .action-btns div.btn-link:hover {
+  color: $primary;
+}
+
+.main-menu li div.headernavbardrop:hover,
+.action-btns div.btn-link:hover,
+.navbar-dark.sticky-header.affix .main-menu li div.headernavbardrop:hover,
+.navbar-dark.sticky-header.affix .action-btns div.btn-link:hover {
   color: $primary;
 }
 .dropdown-grid-item{
@@ -168,8 +195,8 @@
 }
 
 
-.dropdown-grid-item a:hover .drop-title,
-.dropdown-grid-item a:hover span {
+.dropdown-grid-item div:hover .drop-title,
+.dropdown-grid-item div:hover span {
   color: var(--bs-primary);
   opacity: 1;
 }
@@ -179,7 +206,7 @@
   transition: $transition-base;
  
 }
-.dropdown-grid-item a:hover{
+.dropdown-grid-item div:hover{
   &:hover{
     background: $gray-200;
   }
@@ -188,7 +215,7 @@
   }
 }
 .demo-list {
-  width: 32px;
+  width: 32px !important;
   height: 32px;
   line-height: 32px;
   margin-right: 12px;
@@ -227,13 +254,23 @@
     line-height: 29px;
   }
 }
-.offcanvas-body .main-menu li a.nav-link {
+.offcanvas-body .main-menu li div.nav-link {
   color: $body-color;
   padding: 0.5rem 1rem;
 }
-.offcanvas-body .main-menu li a.nav-link:hover {
+
+.offcanvas-body .main-menu li div.headernavbardrop {
+  color: $body-color;
+  padding: 0.5rem 1rem;
+}
+.offcanvas-body .main-menu li div.nav-link:hover {
   color: $primary;
 }
+
+.offcanvas-body .main-menu li div.headernavbardrop:hover {
+  color: $primary;
+}
+
 .offcanvas-body .radius-right-side {
   border-top-right-radius: 0;
   border-bottom-right-radius: 1rem;

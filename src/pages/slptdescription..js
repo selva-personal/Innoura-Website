@@ -26,7 +26,7 @@ const SlptDescription = ({ bgDark }) => {
                <div className="mk-title">
               <h1 className="display-4 fw-bold mk-title ">
               Advanced Solutions for  {" "}
-                <span className="text-pink">Performance Testing</span>
+                <span className="text-pink"> Continuous Performance Testing</span>
               </h1>
             </div>
             <div className="mk-hero-content">
