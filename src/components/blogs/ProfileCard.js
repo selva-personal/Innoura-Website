@@ -24,32 +24,32 @@ const ProfileCard = () => {
       </p>
       <ul className="list-unstyled author-social-list list-inline mt-3 mb-0">
         <li className="list-inline-item">
-          <Link href="#!" passHref>
-            <a className="fab">
+          <Link href="#!" >
+            <div className="fab">
               <FaLinkedinIn />
-            </a>
+            </div>
           </Link>
         </li>
         <li className="list-inline-item">
-          <Link href="#!" passHref>
-            <a className="fab">
+          <Link href="#!" >
+            <div className="fab">
               <FaTwitter />
-            </a>
+            </div>
           </Link>
         </li>
         <li className="list-inline-item">
-          <Link href="#!" passHref>
-            <a className="fab">
+          <Link href="#!" >
+            <div className="fab">
               {' '}
               <FaGithub />
-            </a>
+            </div>
           </Link>
         </li>
         <li className="list-inline-item">
-          <Link href="#!" passHref>
-            <a className="fab">
+          <Link href="#!" >
+            <div className="fab">
               <FaFacebookF />
-            </a>
+            </div>
           </Link>
         </li>
       </ul>

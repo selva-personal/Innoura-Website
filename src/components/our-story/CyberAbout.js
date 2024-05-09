@@ -71,8 +71,9 @@ const CyberAbout = () => {
                     </p>
                     <Link
                       href="/about-us"
+                      
                     >
-                      <a className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></a>
+                      <div className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></div>
                     </Link>
                   </div>
                 </div>
@@ -87,8 +88,9 @@ const CyberAbout = () => {
                     </p>
                     <Link
                       href="/about-us"
+                      
                     >
-                      <a className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></a>
+                      <div className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></div>
                     </Link>
                   </div>
                 </div>

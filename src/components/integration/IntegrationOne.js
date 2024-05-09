@@ -12,8 +12,8 @@ const IntegrationOne = () => {
           <div className="col-lg-3">
             <div className="integration-list-wrap">
               {integrationOneLeft.map((integration, i) => (
-                  <Link href="/integration-single" key={i + 1}>
-                    <a
+                  <Link href="/integration-single" key={i + 1} >
+                    <div
                       className={integration.className}
                       data-bs-toggle="tooltip"
                       data-bs-placement="top"
@@ -26,7 +26,7 @@ const IntegrationOne = () => {
                         alt="integration"
                         className="img-fluid rounded-circle"
                       />
-                    </a>
+                    </div>
                   </Link>
               ))}
             </div>
@@ -35,8 +35,8 @@ const IntegrationOne = () => {
             <div className="section-heading text-center my-5 my-lg-0 my-xl-0">
               <h4 className="text-primary h5">Integration</h4>
               <h2>We Collaborate with Top Software Company</h2>
-              <Link href="/integrations">
-                <a className="mt-4 btn btn-primary"> View all Integration</a>
+              <Link href="/integrations" >
+                <div className="mt-4 btn btn-primary"> View all Integration</div>
               </Link>
             </div>
           </div>
@@ -44,8 +44,8 @@ const IntegrationOne = () => {
             <div className="col-lg-4">
               <div className="integration-list-wrap">
                 {integrationOneRight.map((integration, i) => (
-                    <Link href="/integration-single" key={i + 1}>
-                      <a
+                    <Link href="/integration-single" key={i + 1} >
+                      <div
                         className={integration.className}
                         data-bs-toggle="tooltip"
                         data-bs-placement="top"
@@ -56,7 +56,7 @@ const IntegrationOne = () => {
                           alt="integration"
                           className="img-fluid rounded-circle"
                         />
-                      </a>
+                      </div>
                     </Link>
                 ))}
               </div>

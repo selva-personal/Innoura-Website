@@ -113,13 +113,13 @@ const ServiceOne = ({ bgDark }) => {
                     </li>
                   </ul>
                 </div>
-                <Link href="/service-single">
-                  <a className="link-with-icon text-decoration-none mt-3">
+                <Link href="/service-single" >
+                  <div className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
                       <BsArrowRight />
                     </i>
-                  </a>
+                  </div>
                 </Link>
               </div>
               <div
@@ -140,13 +140,13 @@ const ServiceOne = ({ bgDark }) => {
                   Cloud scaling boosts app scalability. Testing optimizes performance, removes bottlenecks.
                   </p>
                 </div>
-                <Link href="/performance-testing-services">
-                  <a className="link-with-icon text-decoration-none mt-3">
+                <Link href="/performance-testing-services" >
+                  <div className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
                       <BsArrowRight />
                     </i>
-                  </a>
+                  </div>
                 </Link>
               </div>
               <div
@@ -168,13 +168,13 @@ const ServiceOne = ({ bgDark }) => {
                    
                   </p>
                 </div>
-                <Link href="/continuous-profiling-services">
-                  <a className="link-with-icon text-decoration-none mt-3">
+                <Link href="/continuous-profiling-services" >
+                  <div className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
                       <BsArrowRight />
                     </i>
-                  </a>
+                  </div>
                 </Link>
               </div>
               <div
@@ -196,12 +196,12 @@ const ServiceOne = ({ bgDark }) => {
                   </p>
                 </div>
                 <Link href="/gc-log-analyzer-services">
-                  <a className="link-with-icon text-decoration-none mt-3">
+                  <div className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
                       <BsArrowRight />
                     </i>
-                  </a>
+                  </div>
                 </Link>
               </div>
               <div
@@ -222,13 +222,13 @@ const ServiceOne = ({ bgDark }) => {
                   Memory profiling finds leaks, excessive usage. Thread profiling detects deadlocks, race conditions.
                   </p>
                 </div>
-                <Link href="/deep-profiling-services">
-                  <a className="link-with-icon text-decoration-none mt-3">
+                <Link href="/deep-profiling-services" >
+                  <div className="link-with-icon text-decoration-none mt-3">
                     View Details{" "}
                     <i className="far mb-1">
                       <BsArrowRight />
                     </i>
-                  </a>
+                  </div>
                 </Link>
               </div>
             </div>

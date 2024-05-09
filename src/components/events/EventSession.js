@@ -718,8 +718,8 @@ export default function EventSession() {
             </div>
           </div>
           <div className="text-center mt-3">
-            <Link href="/request-demo">
-              <a className="btn btn-primary bg-dark-blue"> Download Brochure</a>
+            <Link href="/request-demo" >
+              <div className="btn btn-primary bg-dark-blue"> Download Brochure</div>
             </Link>
           </div>
           <ul className="circel-shape list-unstyled d-none d-lg-block mb-0">

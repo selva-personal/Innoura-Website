@@ -1,7 +1,7 @@
-import Link from "next/link";
-import { FaRegCheckCircle } from "react-icons/fa";
+
+
 import React, { useState } from "react";
-import { IoPlayCircleOutline } from "react-icons/io5";
+
 import ModalVideo from "react-modal-video";
 
 const SupportOne = ({ className }) => {

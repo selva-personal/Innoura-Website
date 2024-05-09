@@ -10,49 +10,49 @@ const HelpCenterSingleDetails = () => {
         <div className="row justify-content-between">
           <div className="col-lg-4 col-md-4 d-none d-md-block d-lg-block">
             <div className="support-article-sidebar sticky-sidebar">
-              <Link href="/help-center">
-                <a className="btn btn-primary mb-4 btn-sm">
+              <Link href="/help-center" >
+                <div className="btn btn-primary mb-4 btn-sm">
                   <i className="far fa-angle-left me-2"></i> Go Back
-                </a>
+                </div>
               </Link>
               <div className="nav flex-column nav-pills support-article-tab bg-light rounded-custom p-5">
                 <h5>Related Support Articles</h5>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     Can retailers opt-out of participation at any time?
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     How long does enforcement take after a MAP violation attempt
                     is made?
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     After retailer acceptance, how long does it take for
                     enforcement href occur?
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     What is the monthly cost of your app?
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     Do you offer refunds for the subscriptions?
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/help-center-single">
-                  <a className="text-muted text-decoration-none py-2 d-block">
+                <Link href="/help-center-single" >
+                  <div className="text-muted text-decoration-none py-2 d-block">
                     Are notifications sent when MAP violation attempts occur?
-                  </a>
+                  </div>
                 </Link>
               </div>
               <div className="bg-light p-5 mt-4 rounded-custom quick-support">
                 <Link href="/contact-us">
-                  <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                  <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                     <div className="quick-support-icon rounded-circle bg-success-soft me-3">
                       <i className="far text-success">
                         <FaRegListAlt />
@@ -61,10 +61,11 @@ const HelpCenterSingleDetails = () => {
                     <div className="contact-option-text">
                       Quick Support Form
                     </div>
-                  </a>
+                  </div>
                 </Link>
-                <Link href="mailto:info@themetags.com">
-                  <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                <Link href="mailto:info@themetags.com" 
+                >
+                  <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                     <div className="quick-support-icon rounded-circle bg-primary-soft me-3">
                       <i className="far text-primary">
                         <FaRegEnvelope />
@@ -73,17 +74,17 @@ const HelpCenterSingleDetails = () => {
                     <div className="contact-option-text">
                       info@themetags.com
                     </div>
-                  </a>
+                  </div>
                 </Link>
-                <Link href="#!">
-                  <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                <Link href="#!" >
+                  <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                     <div className="quick-support-icon rounded-circle bg-danger-soft me-3">
                       <i className="far text-danger">
                         <BiCommentDetail />
                       </i>
                     </div>
                     <div className="contact-option-text">Live Support Chat</div>
-                  </a>
+                  </div>
                 </Link>
               </div>
             </div>

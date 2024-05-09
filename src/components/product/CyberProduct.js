@@ -50,7 +50,7 @@ const CyberProduct = () => {
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
                   <Link href='/about-us' >
-                      <a className="text-decoration-none">   Combination Padlock</a>
+                      <div className="text-decoration-none">   Combination Padlock</div>
                   </Link>
                 </h6>
                 <span className="fw-bold">120.00$ </span>
@@ -82,10 +82,10 @@ const CyberProduct = () => {
               </div>
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
-                  <Link href='/about-us'>
-                    <a className="text-decoration-none">
+                  <Link href='/about-us' >
+                    <div className="text-decoration-none">
                     Biometrics-Fingerprint
-                    </a>
+                    </div>
                   </Link>
                 </h6>
                 <span className="fw-bold">56.00$ </span>
@@ -116,7 +116,7 @@ const CyberProduct = () => {
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
                   <Link href='/about-us' >
-                    <a className="text-decoration-none"> WeJupit Fingerprint Key</a>
+                    <div className="text-decoration-none"> WeJupit Fingerprint Key</div>
                   </Link>
                 </h6>
                 <span className="fw-bold">175.00$ </span>
@@ -147,7 +147,7 @@ const CyberProduct = () => {
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
                   <Link href='/about-us' >
-                   <a className="text-decoration-none"> Smart Fingerprint Lock</a>
+                   <div className="text-decoration-none"> Smart Fingerprint Lock</div>
                   </Link>
                 </h6>
                 <span className="fw-bold">175.00$ </span>

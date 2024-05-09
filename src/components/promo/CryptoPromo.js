@@ -29,8 +29,8 @@ const CryptoPromo = () => {
               Cryptocurrency does not exist in physical form like paper money
               and is typically not issued by a central authority.
             </p>
-            <Link href="/about-us">
-              <a> Explore More <FaArrowRight/></a>
+            <Link href="/about-us" >
+              <div> Explore More <FaArrowRight/></div>
             </Link>
           </div>
         </div>
@@ -44,8 +44,8 @@ const CryptoPromo = () => {
               Cryptocurrency does not exist in physical form like paper money
               and is typically not issued by a central authority.
             </p>
-            <Link href="/about-us">
-              <a> Explore More <FaArrowRight/></a>
+            <Link href="/about-us" >
+              <div> Explore More <FaArrowRight/></div>
             </Link>
           </div>
         </div>
@@ -59,8 +59,8 @@ const CryptoPromo = () => {
               Cryptocurrency does not exist in physical form like paper money
               and is typically not issued by a central authority.
             </p>
-            <Link href="/about-us">
-              <a> Explore More <FaArrowRight/></a>
+            <Link href="/about-us" >
+              <div> Explore More <FaArrowRight/></div>
             </Link>
           </div>
         </div>

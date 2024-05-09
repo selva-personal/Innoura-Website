@@ -23,8 +23,8 @@ const CryptoBlog = () => {
             {cryptoBlogData.map((item,i)=>(
                 <div className="col-lg-4 col-md-6" key={i+1}>
                  <div className="crypto-blog-card bg-soft-black mb-30 mb-lg-0">
-                 <Link href="/blog-single" passHref>
-                    <a className="text-decoration-none text-white">
+                 <Link href="/blog-single" >
+                    <div className="text-decoration-none text-white">
                     <div className="blog-thumb">
                     <Image
                       src={item.blogThumb}
@@ -54,7 +54,7 @@ const CryptoBlog = () => {
                     <span className="text-muted">{item.postDate}</span>
                   </div>
                 </div>
-                    </a>
+                    </div>
                 </Link>
                  </div>
                </div>
@@ -65,10 +65,11 @@ const CryptoBlog = () => {
             <div className="text-center mt-5">
               <Link
                 href="/blogs"
+                
               >
-                  <a className="btn-outline-primary btn rounded-pill">
+                  <div className="btn-outline-primary btn rounded-pill">
                   All Blog Post
-                  </a>
+                  </div>
               </Link>
             </div>
           </div>

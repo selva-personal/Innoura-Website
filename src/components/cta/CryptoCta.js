@@ -19,8 +19,9 @@ const CryptoCta = () => {
                 <div className="crypto-btn-wrapper">
                   <Link
                     href="https://play.google.com/store" 
+                    
                   >
-                    <a className="crypto-app-btn me-3 text-decoration-none mb-3 mb-xl-0">
+                    <div className="crypto-app-btn me-3 text-decoration-none mb-3 mb-xl-0">
                     <span className="crypto-btn-content-wrapper">
                       <span className="crypto-btn-icon">
                         <i><FaGooglePlay/></i>
@@ -30,12 +31,13 @@ const CryptoCta = () => {
                         <span className="crypto-btn-text">Play Store</span>
                       </span>
                     </span>
-                    </a>
+                    </div>
                   </Link>
                   <Link
                     href="https://www.apple.com/store"
+                    
                   >
-                    <a className="crypto-app-btn me-3 text-decoration-none">
+                    <div className="crypto-app-btn me-3 text-decoration-none">
                     <span className="crypto-btn-content-wrapper">
                       <span className="crypto-btn-icon">
                         <i><FaApple/></i>
@@ -45,7 +47,7 @@ const CryptoCta = () => {
                         <span className="crypto-btn-text">Play Store</span>
                       </span>
                     </span>
-                    </a>
+                    </div>
                   </Link>
                 </div>
               </div>

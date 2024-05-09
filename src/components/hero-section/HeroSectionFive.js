@@ -23,11 +23,11 @@ const HeroSectionFive = () => {
               />
 
               <div className="action-btns mt-5">
-                <Link href="/request-for-demo">
-                  <a className="btn btn-primary me-3">Request Demo</a>
+                <Link href="/request-for-demo" >
+                  <div className="btn btn-primary me-3">Request Demo</div>
                 </Link>
-                <Link href="/contact-us">
-                  <a className="btn btn-outline-light">Contact Us</a>
+                <Link href="/contact-us" >
+                  <div className="btn btn-outline-light">Contact Us</div>
                 </Link>
               </div>
               <ul className="nav subscribe-feature-list d-flex justify-content-center justify-content-lg-start w-100 mt-3">

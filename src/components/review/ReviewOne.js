@@ -29,13 +29,13 @@ const ReviewOne = () => {
                   effective standards communities.
                 </p>
               </div>
-              <Link href="/about-us">
-                <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+              <Link href="/about-us" >
+                <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>
                     <BsArrowRight className="far ms-2 mb-1" />
                   </i>
-                </a>
+                </div>
               </Link>
             </div>
           </div>
@@ -53,13 +53,13 @@ const ReviewOne = () => {
                   professional methods of empowerment.
                 </p>
               </div>
-              <Link href="/about-us">
-                <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+              <Link href="/about-us" >
+                <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>
                     <BsArrowRight className="far ms-2 mb-1" />
                   </i>
-                </a>
+                </div>
               </Link>
             </div>
           </div>
@@ -77,13 +77,13 @@ const ReviewOne = () => {
                   effective standards communities.
                 </p>
               </div>
-              <Link href="/about-us">
-                <a className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
+              <Link href="/about-us" >
+                <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>
                     <BsArrowRight className="far ms-2 mb-1" />
                   </i>
-                </a>
+                </div>
               </Link>
             </div>
           </div>

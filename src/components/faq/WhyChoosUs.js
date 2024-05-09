@@ -76,13 +76,13 @@ const WhyChoosUs = () => {
                   Showcasing success
                 </li>
               </ul>
-              <Link href="/about-us">
-              <a
+              <Link href="/about-us" >
+              <div
                 className="link-with-icon text-decoration-none mt-3 btn btn-primary"
               >
                 Learn More
                 <i><FaArrowRight/></i>
-              </a>
+              </div>
               </Link>
             </div>
           </div>

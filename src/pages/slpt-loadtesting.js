@@ -179,13 +179,13 @@ Enhanced Mobile Integration</span>
                           <span>Multi-test parallelization</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -247,13 +247,13 @@ Enhanced Mobile Integration</span>
                           <span>Firewall load generation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                     {/* <div className="tab-right-content">
@@ -284,13 +284,13 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div> */}
                   </div>
@@ -352,13 +352,13 @@ Enhanced Mobile Integration</span>
                           <span>Authentic traffic simulation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                     {/* <div className="tab-right-content">
@@ -389,13 +389,13 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div> */}
                   </div>
@@ -459,13 +459,13 @@ Enhanced Mobile Integration</span>
                           <span>Efficient script management</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -528,13 +528,13 @@ Enhanced Mobile Integration</span>
                           <span>Template collaboration efficiency</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>

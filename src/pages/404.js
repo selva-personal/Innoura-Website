@@ -23,8 +23,8 @@ const NotFoundPage = () => {
                   before robust potentialities.{' '}
                 </p>
 
-                <Link href="/">
-                  <a className="btn btn-primary mt-4">Go Back Home</a>
+                <Link href="/" >
+                  <div className="btn btn-primary mt-4">Go Back Home</div>
                 </Link>
               </div>
             </div>

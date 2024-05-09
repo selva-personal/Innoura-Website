@@ -12,7 +12,7 @@ export default function GamePrice() {
               <h2 className="text-white mb-4">Check Out Our Hosting Suite</h2>
               <p className="m-0 text-off-white">
                 There are many variations of passages of Lorem Ipsum available,
-                but the majority randomised words which don't look even slightly
+                but the majority randomised words which don&apos;t look even slightly
                 believable.
               </p>
             </div>
@@ -70,8 +70,8 @@ export default function GamePrice() {
                 </li>
               </ul>
               <div className="game-price-btn">
-                <Link href="/contact-us">
-                  <a className="mt-4">Check More Plans</a>
+                <Link href="/contact-us" >
+                  <div className="mt-4">Check More Plans</div>
                 </Link>
               </div>
             </div>
@@ -126,9 +126,9 @@ export default function GamePrice() {
                   <span>Multiple Data Centers</span>
                 </li>
               </ul>
-              <div className="game-price-btn">
-                <Link href="/contact-us">
-                  <a className="mt-4">Check More Plans</a>
+              <div className="game-price-btn" >
+                <Link href="/contact-us" >
+                  <div className="mt-4">Check More Plans</div>
                 </Link>
               </div>
             </div>
@@ -184,8 +184,8 @@ export default function GamePrice() {
                 </li>
               </ul>
               <div className="game-price-btn">
-                <Link href="/contact-us">
-                  <a className="mt-4">Check More Plans</a>
+                <Link href="/contact-us" >
+                  <div className="mt-4">Check More Plans</div>
                 </Link>
               </div>
             </div>

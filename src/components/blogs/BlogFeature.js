@@ -127,15 +127,15 @@ const BlogFeature = () => {
           {blogFeatureData.map((blog, i) => (
             <div key={i + 1} className="col-lg-4 col-md-6">
               <div className="single-article rounded-custom my-3">
-                <Link href="/blog-single">
-                  <a className="article-img">
+                <Link href="/blog-single" >
+                  <div className="article-img">
                     <Image
                       width={414}
                       height={224}
                       src={blog.image}
                       alt="article"
                     />
-                  </a>
+                  </div>
                 </Link>
                 <div className="article-content p-4">
                   <div className="article-category mb-4 d-block">
@@ -146,12 +146,12 @@ const BlogFeature = () => {
                       {blog.type}
                     </a>
                   </div>
-                  <Link href={`/${blog.path}`}>
-                    <a>
+                  <Link href={`/${blog.path}`} >
+                    <div>
                       <h2 className="h5 article-title limit-2-line-text">
                         {blog.header}
                       </h2>
-                    </a>
+                    </div>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
                 

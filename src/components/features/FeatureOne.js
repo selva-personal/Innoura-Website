@@ -76,11 +76,11 @@ const FeatureOne = () => {
                   </p>
                 </div>
                 <div className="action-btns mt-auto">
-                  <Link href="/request-demo">
-                    <a className="btn btn-outline-primary btn-sm">
+                  <Link href="/request-demo" >
+                    <div className="btn btn-outline-primary btn-sm">
                       {" "}
                       Start For Free
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div className="cta-img position-absolute right-0 bottom-0">
@@ -105,9 +105,9 @@ const FeatureOne = () => {
                 </div>
                 <div className="action-btns mt-auto">
                   <Link href="/request-for-demo">
-                    <a className="btn btn-outline-primary btn-sm">
+                    <div className="btn btn-outline-primary btn-sm">
                       Start For Free
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div className="cta-img position-absolute right-0 bottom-0">

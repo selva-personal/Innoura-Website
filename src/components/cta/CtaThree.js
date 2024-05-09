@@ -27,39 +27,39 @@ const CtaThree = () => {
               <div className="action-btns mt-3">
                 <ul className="list-unstyled text-center">
                   <li className="d-inline-block me-2 mb-lg-0">
-                    <Link href="#!">
-                      <a className="d-flex align-items-center text-decoration-none rounded">
+                    <Link href="#!" > 
+                      <div className="d-flex align-items-center text-decoration-none rounded">
                         <i className="fab pe-2">
                           <FaApple className="mb-1" />
                         </i>
                         <span>
                           Available on the <span>App Store</span>
                         </span>
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="d-inline-block me-2 mb-lg-0">
-                    <Link href="#!">
-                      <a className="d-flex align-items-center text-decoration-none rounded">
+                    <Link href="#!" >
+                      <div className="d-flex align-items-center text-decoration-none rounded">
                         <i className="fab pe-2">
                           <FaGooglePlay className="mb-1" />
                         </i>
                         <span>
                           Available on the <span>Google Play</span>
                         </span>
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="d-inline-block mb-lg-0">
-                    <Link href="#!">
-                      <a className="d-flex align-items-center text-decoration-none rounded">
+                    <Link href="#!" >
+                      <div className="d-flex align-items-center text-decoration-none rounded">
                         <i className="fab pe-2">
                           <FaWindows className="mb-1" />
                         </i>
                         <span>
                           Available on the <span>Google Play</span>
                         </span>
-                      </a>
+                      </div>
                     </Link>
                   </li>
                 </ul>

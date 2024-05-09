@@ -29,8 +29,9 @@ export default function DigiBlog() {
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-4">
-              <Link href="/blog-single">
-                <a>
+              <Link href="/blog-single" >
+                <div
+                >
                   <div className="digi-blog-thumb">
                     <img
                       src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg"
@@ -50,23 +51,24 @@ export default function DigiBlog() {
                     <p>
                     In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
                     </p>
-                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing">
-                      <a className="read-more-link text-decoration-none">
+                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing" >
+                      <div
+                       className="read-more-link text-decoration-none">
                         Explore More{" "}
                         <i>
                           <FiArrowRight />
                         </i>
-                      </a>
+                      </div>
                     </Link>
                   </div>
-                </a>
+                </div>
               </Link>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-0">
-              <Link href="/blog-single">
-                <a>
+              <Link href="/blog-single" >
+                <div>
                   <div className="digi-blog-thumb">
                     <img
                       src="/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg"
@@ -86,24 +88,25 @@ export default function DigiBlog() {
                     <p>
                     Garbage collection (GC) is essential in managing memory for Java applications. Analyzing logs helps optimize performance.
                     </p>
-                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools">
-                      <a className="read-more-link text-decoration-none">
+                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools" >
+                      <div className="read-more-link text-decoration-none">
                         {" "}
                         Explore More{" "}
                         <i>
                           <FiArrowRight />
                         </i>
-                      </a>
+                      </div>
                     </Link>
                   </div>
-                </a>
+                </div>
               </Link>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-0">
-              <Link href="/blog-single">
-                <a>
+              <Link href="/blog-single" >
+                <div
+                >
                   <div className="digi-blog-thumb">
                     <img
                       src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg"
@@ -123,17 +126,17 @@ export default function DigiBlog() {
                     <p>
                     In software development, ensuring top performance is essential. Continuous profiling provides insights.
                     </p>
-                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog">
-                      <a className="read-more-link text-decoration-none">
+                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog" >
+                      <div className="read-more-link text-decoration-none">
                         {" "}
                         Explore More{" "}
                         <i>
                           <FiArrowRight />
                         </i>
-                      </a>
+                      </div>
                     </Link>
                   </div>
-                </a>
+                </div>
               </Link>
             </div>
           </div>

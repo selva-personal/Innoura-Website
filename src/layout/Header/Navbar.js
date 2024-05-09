@@ -41,8 +41,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
         } sticky-header ${scroll > headerTop ? "affix" : ""}`}
       >
         <div className="container d-flex align-items-center justify-content-lg-between position-relative">
-          <Link href="/">
-            <a className="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
+          <Link href="/" >
+            <div className="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
               {scroll > headerTop || !navDark ? (
                 <div style={{width:"60%"}}>
                 <img
@@ -62,7 +62,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 />
                 </div>
               )}
-            </a>
+            </div>
           </Link>
           <button
             className="navbar-toggler position-absolute right-0 border-0"
@@ -81,20 +81,20 @@ const Navbar = ({ navDark, insurance, classOption }) => {
           <div className="collapse navbar-collapse justify-content-center">
             <ul className="nav col-12 col-md-auto justify-content-center main-menu">
               <li className="nav-item">
-                <Link href="/">
-                  <a className={
+                <Link href="/" >
+                  <div className={
                     window.location.pathname==("/")
                     ? "nav-link text-primary"
                     : "nav-link"
-                  }>Home</a>
+                  }>Home</div>
                 </Link>
               </li>
 
              
 
               <li>
-                <Link href="/services">
-                  <a
+                <Link href="/services" >
+                  <div
                     className={
                       window.location.pathname.includes("services")
                         ? "nav-link text-primary"
@@ -103,7 +103,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   >
                     {" "}
                     Services
-                  </a>
+                  </div>
                 </Link>
               </li>
 
@@ -123,8 +123,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                       {/* <h6 className="drop-heading">Different Home</h6> */}
                       {navHomeOne.map((navH, i) => (
                         <span key={i + 1}>
-                          <Link href={navH.href}>
-                            <a className="dropdown-link">
+                          <Link href={navH.href} >
+                            <div className="dropdown-link">
                               <span className="demo-list bg-primary rounded text-white fw-bold">
                                 {i + 1}
                               </span>
@@ -132,7 +132,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                                 <span className="drop-title">{navH.title}</span>
                                 {/* <span>{navH.info}</span> */}
                               </span>
-                            </a>
+                            </div>
                           </Link>
                         </span>
                       ))}
@@ -144,8 +144,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
 
 
               <li>
-                <Link href="/blogs">
-                  <a
+                <Link href="/blogs"  >
+                  <div
                     className={
                       window.location.pathname.includes("blogs")
                         ? "nav-link text-primary"
@@ -153,14 +153,14 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                     }
                   >
                     Blogs
-                  </a>
+                  </div>
                 </Link>
               </li>
 
              
               <li>
-                <Link href="/about-us">
-                  <a
+                <Link href="/about-us" >
+                  <div
                     className={
                       window.location.pathname.includes("about")
                         ? "nav-link text-primary"
@@ -168,26 +168,26 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                     }
                   >
                     About
-                  </a>
+                  </div>
                 </Link>
               </li>
             </ul>
           </div>
 
           <div className="action-btns text-end me-5 me-lg-0 d-none d-md-block d-lg-block">
-            {/* <Link href="/login">
-              <a className ="btn btn-link text-decoration-none me-2">
+            {/* <Link href="/login" >
+              <div className ="btn btn-link text-decoration-none me-2">
                Sign In 
-              </a>
+              </div>
             </Link> */}
-            <Link href="contact-us">
-              <a
+            <Link href="contact-us" >
+              <div
                 className={
                   insurance ? "ins-btn ins-primary-btn" : "btn btn-primary"
                 }
               >
                 Contact Us
-              </a>
+              </div>
             </Link>
           </div>
 
@@ -197,8 +197,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             id="offcanvasWithBackdrop"
           >
             <div className="offcanvas-header d-flex align-items-center mt-4" style={{display:"flex", justifyContent:"space-between"}}>
-              <Link href="/">
-                <a className="d-flex align-items-center mb-md-0 text-decoration-none">
+              <Link href="/" >
+                <div className="d-flex align-items-center mb-md-0 text-decoration-none">
                   <Image
                     width={121}
                     height={36}
@@ -206,7 +206,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                     alt="logo"
                     className="img-fluid ps-2"
                   />
-                </a>
+                </div>
               </Link>
               <button
                 type="button"

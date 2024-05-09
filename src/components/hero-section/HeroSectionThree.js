@@ -22,11 +22,11 @@ const HeroSectionThree = () => {
                   cross-media expertise."
               />
               <div className="action-btns text-center pt-4">
-                <Link href="/request-demo">
-                  <a className="btn btn-primary me-3"> Start a Free Trial</a>
+                <Link href="/request-demo" >
+                  <div className="btn btn-primary me-3"> Start a Free Trial</div>
                 </Link>
-                <Link href="/contact-us">
-                  <a className="btn btn-outline-primary">Talk to Sales</a>
+                <Link href="/contact-us" >
+                  <div className="btn btn-outline-primary">Talk to Sales</div>
                 </Link>
               </div>
             </div>

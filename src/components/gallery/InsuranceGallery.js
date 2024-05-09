@@ -1,5 +1,5 @@
 import { insuranceGallery } from "@utils/data";
-import Image from "next/image";
+// import Image from "next/image";
 import Link from "next/link";
 import React, { useRef, useState } from "react";
 import { FaAngleLeft, FaAngleRight, FaPlay } from "react-icons/fa";
@@ -58,8 +58,8 @@ const InsuranceGallery = () => {
                 and trouble that are bound through shrinking.
               </p>
               <div className="d-flex align-items-center ins-gallery-info-btns flex-wrap">
-                <Link href="/contact-us">
-                  <a className="ins-btn ins-secondary-btn">
+                <Link href="/contact-us" >
+                  <div className="ins-btn ins-secondary-btn">
                     Get a Quote
                     <span className="ms-1">
                       <svg
@@ -80,7 +80,7 @@ const InsuranceGallery = () => {
                         />
                       </svg>
                     </span>
-                  </a>
+                  </div>
                 </Link>
                 <ModalVideo
                   channel="youtube"

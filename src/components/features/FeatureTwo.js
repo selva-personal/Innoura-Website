@@ -109,11 +109,11 @@ const FeatureTwo = ({ cardDark }) => {
                       </li>
                     </ul>
                   </div>
-                  <Link href="/single-service">
-                    <a className="link-with-icon text-decoration-none mt-3">
+                  <Link href="/single-service" >
+                    <div className="link-with-icon text-decoration-none mt-3">
                       {" "}
                       View Details <i className="far fa-arrow-right"></i>
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div
@@ -133,11 +133,11 @@ const FeatureTwo = ({ cardDark }) => {
                       economically imperatives.
                     </p>
                   </div>
-                  <Link href="/single-service">
-                    <a className="link-with-icon text-decoration-none mt-3">
+                  <Link href="/single-service" >
+                    <div className="link-with-icon text-decoration-none mt-3">
                       {" "}
                       View Details <i className="far fa-arrow-right"></i>
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div
@@ -157,11 +157,11 @@ const FeatureTwo = ({ cardDark }) => {
                       benefits.
                     </p>
                   </div>
-                  <Link href="/single-service">
-                    <a className="link-with-icon text-decoration-none mt-3">
+                  <Link href="/single-service" >
+                    <div className="link-with-icon text-decoration-none mt-3">
                       {" "}
                       View Details <i className="far fa-arrow-right"></i>
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div
@@ -181,10 +181,10 @@ const FeatureTwo = ({ cardDark }) => {
                       driven action.
                     </p>
                   </div>
-                  <Link href="/single-service">
-                    <a className="link-with-icon text-decoration-none mt-3">
+                  <Link href="/single-service" >
+                    <div className="link-with-icon text-decoration-none mt-3">
                       View Details <i className="far fa-arrow-right"></i>
-                    </a>
+                    </div>
                   </Link>
                 </div>
                 <div
@@ -204,11 +204,11 @@ const FeatureTwo = ({ cardDark }) => {
                       relationships.
                     </p>
                   </div>
-                  <Link href="/single-service">
-                    <a className="link-with-icon text-decoration-none mt-3">
+                  <Link href="/single-service" >
+                    <div className="link-with-icon text-decoration-none mt-3">
                       {" "}
                       View Details <i className="far fa-arrow-right"></i>
-                    </a>
+                    </div>
                   </Link>
                 </div>
               </div>

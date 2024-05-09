@@ -48,7 +48,7 @@ const TestimonialSix = () => {
               </p>
               <div className="action-btn mt-5">
                 <Link href="/request-demo" >
-                    <a className="btn btn-primary me-3">More Testimonial</a>
+                    <div className="btn btn-primary me-3">More Testimonial</div>
                 </Link>
               </div>
             </div>

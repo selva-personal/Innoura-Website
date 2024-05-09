@@ -28,8 +28,8 @@ const CyberCta = () => {
           </div>
           <div className="col-lg-3">
             <div className="cyber-cta-btn">
-              <Link href="/contact-us" >
-                  <a className="mt-3 btn btn-primary me-auto">Making Appoinment </a>
+              <Link href="/contact-us"  >
+                  <div className="mt-3 btn btn-primary me-auto">Making Appoinment </div>
               </Link>
             </div>
           </div>

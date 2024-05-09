@@ -37,14 +37,14 @@ const FeatureFive = () => {
                         Authoritatively productize orthogonal networks rather
                         than state of the art interfaces.
                       </p>
-                      <Link href="/single-service">
-                        <a className="link-with-icon text-decoration-none">
+                      <Link href="/single-service" >
+                        <div className="link-with-icon text-decoration-none">
                           {' '}
                           View Details{' '}
                           <i className="far mb-1">
                             <BsArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -62,14 +62,14 @@ const FeatureFive = () => {
                         Enthusiastically envisioneer integrated catalysts for
                         change before fully researched vortals.
                       </p>
-                      <Link href="/single-service">
-                        <a className="link-with-icon text-decoration-none">
+                      <Link href="/single-service" >
+                        <div className="link-with-icon text-decoration-none">
                           {' '}
                           View Details{' '}
                           <i className="far mb-1">
                             <BsArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -87,13 +87,13 @@ const FeatureFive = () => {
                         Authoritatively syndicate focused ideas whereas
                         revolutionary outsourcing.
                       </p>
-                      <Link href="/single-service">
-                        <a className="link-with-icon text-decoration-none">
+                      <Link href="/single-service" >
+                        <div className="link-with-icon text-decoration-none">
                           View Details{' '}
                           <i className="far mb-1">
                             <BsArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -111,13 +111,13 @@ const FeatureFive = () => {
                         Rapidiously reintermediate plug-and-play potentialities
                         via cross-unit e-markets.
                       </p>
-                      <Link href="/single-service">
-                        <a className="link-with-icon text-decoration-none">
+                      <Link href="/single-service" >
+                        <div className="link-with-icon text-decoration-none">
                           View Details{' '}
                           <i className="far mb-1">
                             <BsArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>

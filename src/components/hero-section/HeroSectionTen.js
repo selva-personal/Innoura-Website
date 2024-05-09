@@ -32,17 +32,17 @@ const HeroSectionTen = () => {
                 veniam consequat sunt nostrud amet.
               </p>
               <div className="action-btns mt-5 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
-                <Link href="/request-demo">
-                  <a className="btn btn-primary">Discover More</a>
+                <Link href="/request-demo" >
+                  <div className="btn btn-primary">Discover More</div>
                 </Link>
-                <Link href="/">
-                  <a
+                <Link href="/" >
+                  <div
                     onClick={() => setOpen(true)}
                     type="button"
                     className="text-decoration-none d-inline-flex align-items-center watch-now-btn"
                   >
                     <IoPlayCircleOutline className="ms-2" /> Watch Demo
-                  </a>
+                  </div>
                 </Link>
               </div>
             </div>
@@ -60,10 +60,10 @@ const HeroSectionTen = () => {
           </div>
         </div>
         <div className="cyber-down-btn text-center position-relative d-none d-lg-block">
-          <Link href="#cyber-about">
-            <a className="text-primary">
+          <Link href="#cyber-about" >
+            <div className="text-primary">
               <RiArrowDownLine />
-            </a>
+            </div>
           </Link>
         </div>
       </div>

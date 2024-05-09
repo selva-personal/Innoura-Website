@@ -27,22 +27,22 @@ const FooterTwo = () => {
                 </p>
                 <ul className="list-unstyled list-inline cyber-footer-social-list mb-0">
                   <li className="list-inline-item">
-                    <a href="/#">
+                    <a href="#">
                       <i><FaFacebookF/></i>
                     </a>
                   </li>
                   <li className="list-inline-item">
-                    <a href="/#">
+                    <a href="#">
                       <i><FaInstagram/></i>
                     </a>
                   </li>
                   <li className="list-inline-item">
-                    <a href="/#">
+                    <a href="#">
                       <i><FaDribbble/></i>
                     </a>
                   </li>
                   <li className="list-inline-item">
-                    <a href="/#">
+                    <a href="#">
                       <i><FaGithub/></i>
                     </a>
                   </li>
@@ -57,36 +57,38 @@ const FooterTwo = () => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       <li>
                         <Link href="/" >
-                          <a className="text-decoration-none">Threat Hunter</a>
+                          <div className="text-decoration-none">Threat Hunter</div>
                         </Link>
                       </li>
                       <li>
                         <Link href="/about-us" >
-                          <a className="text-decoration-none">Incident Responder</a>
+                          <div className="text-decoration-none">Incident Responder</div>
                         </Link>
                       </li>
                       <li>
-                        <Link href="/services" >
-                            <a className="text-decoration-none">Secure Managed IT</a>
+                        <Link href="/services"  >
+                            <div className="text-decoration-none">Secure Managed IT</div>
                         </Link>
                       </li>
                       <li>
-                        <Link href="/career">
-                          <a  className="text-decoration-none">Compliance</a>
+                        <Link href="/career" >
+                          <div  className="text-decoration-none">Compliance</div>
                         </Link>
                       </li>
                       <li>
                         <Link
                           href="/integrations"
+                          
                         >
-                          <a className="text-decoration-none">Cyber Security</a>
+                          <div className="text-decoration-none">Cyber Security</div>
                         </Link>
                       </li>
                       <li>
                         <Link
                           href="/integration-single"
+                          
                         >
-                            <a className="text-decoration-none">  Disaster Planning</a>
+                            <div className="text-decoration-none">  Disaster Planning</div>
                         </Link>
                       </li>
                     </ul>
@@ -98,33 +100,33 @@ const FooterTwo = () => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       <li>
                         <Link href="/contact-us" >
-                            <a className="text-decoration-none"> Contact Us</a>                      
+                            <div className="text-decoration-none"> Contact Us</div>                      
                         </Link>
                       </li>
                       <li>
                         <Link href="/about-us" >
-                        <a className="text-decoration-none">FAQ</a>
+                        <div className="text-decoration-none">FAQ</div>
                           
                         </Link>
                       </li>
                       <li>
                         <Link href="/services" >
-                        <a className="text-decoration-none">   Privacy Policy</a>
+                        <div className="text-decoration-none">   Privacy Policy</div>
                        
                         </Link>
                       </li>
                       <li>
-                        <Link href="/career" >
-                        <a className="text-decoration-none">Terms & Conditions</a>
+                        <Link href="/career"  >
+                        <div className="text-decoration-none">Terms & Conditions</div>
                           
                         </Link>
                       </li>
                       <li>
                         <Link
                           href="/integrations"
-                         
+                          
                         >
-                             <a className="text-decoration-none">Team</a>
+                             <div className="text-decoration-none">Team</div>
                           
                         </Link>
                       </li>

@@ -18,8 +18,8 @@ const CtaThree = () => {
                   scenarios. Uniquely evolve partnerships rather than
                   cross-platform interfaces."
                 />
-                <Link href="/contact-us">
-                  <a className="btn btn-primary">Get Start Now</a>
+                <Link href="/contact-us" >
+                  <div className="btn btn-primary">Get Start Now</div>
                 </Link>
               </div>
             </div>

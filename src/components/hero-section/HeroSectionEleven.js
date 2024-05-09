@@ -29,17 +29,17 @@ const HeroSectionEleven = () => {
               </p>
               <div className="action-btns mt-5 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
                 <Link href="/request-demo" >
-                 <a className="btn rounded-pill btn-primary me-3"> Get Started</a>
+                 <div className="btn rounded-pill btn-primary me-3"> Get Started</div>
                 </Link>
                 <div>
-                    <Link href="/#">
-                      <a
+                    <Link href="/#" >
+                      <div
                         onClick={() => setOpen(true)}
                         type="button"
                         className="text-decoration-none d-inline-flex align-items-center watch-now-btn"
                       >
                         <IoPlayCircleOutline className="me-2" /> Watch Demo
-                      </a>
+                      </div>
                     </Link>
                   </div>
               </div>

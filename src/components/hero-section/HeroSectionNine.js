@@ -2,7 +2,7 @@ import React from "react";
 import Link from 'next/link';
 import Image from 'next/image';
 
-import VideoModal from '../common/VideoModal';
+// import VideoModal from '../common/VideoModal';
 import DarkModal from "@components/common/DarkModal";
 
 const HeroSectionNine = () => {
@@ -26,7 +26,7 @@ const HeroSectionNine = () => {
               </p>
               <div className="action-btn mt-5 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
                 <Link href="/request-demo" >
-                  <a  className="btn btn-primary me-3">Request For Demo</a>
+                  <div  className="btn btn-primary me-3">Request For Demo</div>
                 </Link>
                <DarkModal className="true"/>
               </div>

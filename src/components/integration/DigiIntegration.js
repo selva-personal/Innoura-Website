@@ -190,16 +190,16 @@ export default function DigiIntegration() {
                 Intergrated with 20+ Widely Used Software
               </h2>
               <div>
-                <Link href="/contact-us">
-                  <a className="btn rounded-pill btn-primary me-3 mb-3">
+                <Link href="/contact-us" >
+                  <div className="btn rounded-pill btn-primary me-3 mb-3">
                     {" "}
                     Get in touch
-                  </a>
+                  </div>
                 </Link>
-                <Link href="/integrations">
-                  <a className="btn rounded-pill btn-outline-light mb-3">
+                <Link href="/integrations" >
+                  <div className="btn rounded-pill btn-outline-light mb-3">
                     Browse all integration
-                  </a>
+                  </div>
                 </Link>
               </div>
             </div>

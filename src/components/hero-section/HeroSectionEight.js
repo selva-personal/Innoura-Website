@@ -25,8 +25,8 @@ const HeroSectionEight = () => {
                 theme areas without cooperative.
               </p>
               <div className="action-btns mt-5">
-                <Link href="/about-us">
-                  <a className="btn btn-outline-light">Explore More</a>
+                <Link href="/about-us" >
+                  <div className="btn btn-outline-light">Explore More</div>
                 </Link>
               </div>
             </div>
