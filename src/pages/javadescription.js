@@ -19,8 +19,8 @@ export default function JavaDescription() {
                                 competencies functionalities.ompetently pursue client-centric
                                 relationships .
                             </p>
-                            <Link href='/contact-us'>
-                                <a className="btn-gradient-sqr">Get Started</a>
+                            <Link href='/contact-us' >
+                                <div className="btn-gradient-sqr">Get Started</div>
                             </Link>
                         </div>
                     </div>

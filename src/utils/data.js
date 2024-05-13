@@ -15,7 +15,7 @@ import { FaLaptopCode, FaRegClock, FaRegTrashAlt } from "react-icons/fa";
 import { FaLocationDot } from "react-icons/fa6";
 import { MdPhoneCallback } from "react-icons/md";
 import Circle from "@components/common/Circle";
-import colour from "sharp/lib/colour";
+// import colour from "sharp/lib/colour";
 import { Tooltip } from "antd";
 
 import { FcSalesPerformance } from "react-icons/fc";

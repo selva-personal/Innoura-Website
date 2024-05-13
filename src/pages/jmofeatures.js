@@ -1,9 +1,10 @@
 import React from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
 // import { BsShieldCheck } from "react-icons/bs";
 // import {  FaFingerprint } from "react-icons/fa";
 import Circle from "@components/common/Circle";
+
 
 const JmoThree = () => {
   return (
@@ -52,10 +53,10 @@ const JmoThree = () => {
             </div>
             <div className="col-lg-6 col-12">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
-                <Image
+                <img
                   width={636}
                   height={464}
-                  layout="responsive"
+                  // layout="responsive"
                   src="/screen/widget-11.png"
                   className="img-fluid"
                   alt="feature-image"
@@ -65,6 +66,9 @@ const JmoThree = () => {
           </div>
         </div>
       </section>
+     
+  
+
       <section className="image-feature pt-60 pb-120">
         <div className="container">
           <div className="row justify-content-between align-items-center">
@@ -172,10 +176,10 @@ const JmoThree = () => {
             </div>
             <div className="col-lg-6 col-12 order-lg-0">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
-                <Image
+                <img
                   width={636}
                   height={492}
-                  layout="responsive"
+                  // layout="responsive"
                   src="/jmo/widget-12.png"
                   className="img-fluid"
                   alt="feature-image"

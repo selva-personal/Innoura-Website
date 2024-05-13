@@ -22,11 +22,11 @@ export default function DigiWorkProcess() {
                 bottlenecks in advance can be challenging, leading to costly
                 repercussions in terms of time and resources.
               </p>
-              <Link href="/request-for-demo">
-                <a className="btn rounded-pill bg-orange mt-3">
+              <Link href="/request-for-demo" >
+                <div className="btn rounded-pill bg-orange mt-3">
                   {" "}
                   Request a Quoate
-                </a>
+                </div>
               </Link>
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function DigiWorkProcess() {
                       {/* <span className="text-orange fw-bold">Step 3</span> */}
                       <h6>Impact of Defects</h6>
                       <p className="m-0">
-                      Defects' expense includes direct fix costs and indirect losses from business and development time.
+                      Defects&apos; expense includes direct fix costs and indirect losses from business and development time.
                       </p>
                     </div>
                   </li>

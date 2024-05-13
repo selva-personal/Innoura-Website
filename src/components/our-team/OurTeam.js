@@ -1,7 +1,7 @@
 import React from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import { FaFacebookF, FaGithub, FaLinkedinIn, FaTwitter } from 'react-icons/fa';
+
+// import Link from 'next/link';
+// import { FaFacebookF, FaGithub, FaLinkedinIn, FaTwitter } from 'react-icons/fa';
 import { ourTeam } from '../../utils/data';
 
 const OurTeam = () => {
@@ -26,7 +26,7 @@ const OurTeam = () => {
             <div key={i + 1} className="col-lg-3 col-md-6">
               <div className="team-single-wrap mb-5">
                 <div className="team-img rounded-custom">
-                  <Image width={300} height={320} src={team.image} alt="team" />
+                  <img width={300} height={320} src={team.image} alt="team" />
                   {/* <ul className="list-unstyled team-social-list d-flex flex-column mb-0">
                     <li className="list-inline-item">
                       <Link href="#!">

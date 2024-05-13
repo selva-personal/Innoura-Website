@@ -30,10 +30,10 @@ export default function HeroFourteen() {
               Complete performance Engineering, Testing Solutions and Securtiy testing
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
-                <Link href="/contact-us">
-                  <a className="btn rounded-pill bg-orange me-3">
+                <Link href="/contact-us" >
+                  <div className="btn rounded-pill bg-orange me-3">
                   Let&apos;s Connect
-                  </a>
+                  </div>
                 </Link>
                 {/* <a
                   href="#!"

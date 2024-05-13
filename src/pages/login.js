@@ -17,8 +17,8 @@ const Login = () => {
           <div className="row align-items-center justify-content-center">
             <div className="col-lg-5 col-md-8 col-12">
               <div>
-              <Link href="/">
-                <a className="mb-5 d-xl-block d-lg-block text-center">
+              <Link href="/" >
+                <div className="mb-5 d-xl-block d-lg-block text-center">
            
                   <img
                     width={113}
@@ -29,7 +29,7 @@ const Login = () => {
                    
                   />
              
-                </a>
+                </div>
               </Link>
               </div>
               <div className="register-wrap p-5 bg-light shadow rounded-custom">
@@ -102,12 +102,12 @@ const Login = () => {
                   </div>
                   <p className="font-monospace fw-medium text-center text-muted mt-3 pt-4 mb-0">
                     Don’t have an account?{' '}
-                    <Link href="/register">
-                      <a className="text-decoration-none">Sign up Today</a>
+                    <Link href="/register" >
+                      <div className="text-decoration-none">Sign up Today</div>
                     </Link>
                     <br />
-                    <Link href="/password-reset">
-                      <a className="text-decoration-none">Forgot password</a>
+                    <Link href="/password-reset" >
+                      <div className="text-decoration-none">Forgot password</div>
                     </Link>
                   </p>
                 </form>

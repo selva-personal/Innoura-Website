@@ -23,31 +23,31 @@ const FooterShort = () => {
               <div className="footer-single-col text-start text-lg-end text-md-end">
                 <ul className="list-unstyled list-inline footer-social-list mb-0">
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaFacebook />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaTwitter />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaDribbble />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaGithub />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                 </ul>

@@ -32,18 +32,18 @@ const HeroSectionSeven = () => {
                   supply chains. Quickly engage client-centric web services."
                 />
                 <div className="action-btns mt-5 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
-                  <Link href="/request-demo">
-                    <a className="btn btn-danger me-3">Request For Demo</a>
+                  <Link href="/request-demo" >
+                    <div className="btn btn-danger me-3">Request For Demo</div>
                   </Link>
                   <div>
-                    <Link href="/#">
-                      <a
+                    <Link href="/#" >
+                      <div
                         onClick={() => setOpen(true)}
                         type="button"
                         className="text-decoration-none d-inline-flex align-items-center watch-now-btn"
                       >
                         <IoPlayCircleOutline className="me-2" /> Watch Demo
-                      </a>
+                      </div>
                     </Link>
                   </div>
                 </div>

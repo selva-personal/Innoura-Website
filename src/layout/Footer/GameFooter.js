@@ -12,28 +12,28 @@ export default function GameFooter() {
                 <h5 className="text-white position-relative mb-3">Others  Services</h5>
                 <ul className="list-unstyled">
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Wordpress Hosting</a>
-                    </Link>
-                  </li>
-                  <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Shared Cloud Hosting</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Wordpress Hosting</div>
                     </Link>
                   </li>
                   <li className="py-1">
                     <Link href='/' >
-                      <a className="text-decoration-none">VPS Cloud Hosting</a>
+                      <div className="text-decoration-none">Shared Cloud Hosting</div>
+                    </Link>
+                  </li>
+                  <li className="py-1">
+                    <Link href='/'  >
+                      <div className="text-decoration-none">VPS Cloud Hosting</div>
+                    </Link>
+                  </li>
+                  <li className="py-1">
+                    <Link href='/' >
+                      <div className="text-decoration-none">Dedicated CPU Servers</div>
                     </Link>
                   </li>
                   <li className="py-1">
                     <Link href='/'>
-                      <a className="text-decoration-none">Dedicated CPU Servers</a>
-                    </Link>
-                  </li>
-                  <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Domains Search</a>
+                      <div className="text-decoration-none">Domains Search</div>
                     </Link>
                   </li>
                 </ul>
@@ -44,28 +44,28 @@ export default function GameFooter() {
                 <h5 className="text-white position-relative mb-3">Game Servers</h5>
                 <ul className="list-unstyled">
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Game Servers</a>
-                    </Link>
-                  </li>
-                  <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Battlefield 4 Servers</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Game Servers</div>
                     </Link>
                   </li>
                   <li className="py-1">
                     <Link href='/' >
-                      <a className="text-decoration-none">Minecraft Servers</a>
+                      <div className="text-decoration-none">Battlefield 4 Servers</div>
                     </Link>
                   </li>
                   <li className="py-1">
                     <Link href='/' >
-                      <a className="text-decoration-none">DayZ Servers</a>
+                      <div className="text-decoration-none">Minecraft Servers</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none"> Battlefield 3 Hosting</a>
+                    <Link href='/'  >
+                      <div className="text-decoration-none">DayZ Servers</div>
+                    </Link>
+                  </li>
+                  <li className="py-1">
+                    <Link href='/' >
+                      <div className="text-decoration-none"> Battlefield 3 Hosting</div>
                     </Link>
                   </li>
                 </ul>
@@ -76,28 +76,28 @@ export default function GameFooter() {
                 <h5 className="text-white position-relative mb-3">Others  Services</h5>
                 <ul className="list-unstyled">
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Wordpress Hosting</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Wordpress Hosting</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Shared Cloud Hosting</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Shared Cloud Hosting</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">VPS Cloud Hosting</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">VPS Cloud Hosting</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Dedicated CPU Servers</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Dedicated CPU Servers</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">Domains Search</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">Domains Search</div>
                     </Link>
                   </li>
                 </ul>
@@ -109,26 +109,26 @@ export default function GameFooter() {
                 <ul className="list-unstyled">
                   <li className="py-1">
                     <Link href='/'>
-                      <a className="text-decoration-none">Nominet Terms</a>
-                    </Link>
-                  </li>
-                  <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">  UK Service Level Commitment</a>
+                      <div className="text-decoration-none">Nominet Terms</div>
                     </Link>
                   </li>
                   <li className="py-1">
                     <Link href='/' >
-                      <a className="text-decoration-none">Complaints Procedure</a>
+                      <div className="text-decoration-none">  UK Service Level Commitment</div>
+                    </Link>
+                  </li>
+                  <li className="py-1" >
+                    <Link href='/' >
+                      <div className="text-decoration-none">Complaints Procedure</div>
                     </Link>
                   </li>
                   <li className="py-1">
-                    <Link href='/'>
-                      <a className="text-decoration-none">WooCommerce Tutorials</a>
+                    <Link href='/' >
+                      <div className="text-decoration-none">WooCommerce Tutorials</div>
                     </Link>
                   </li>
-                  <li className="py-1">
-                    <Link href='/'>
+                  <li className="py-1" >
+                    <Link href='/' >
                       <a className="text-decoration-none">Prestashop Tutorials</a>
                     </Link>
                   </li>
@@ -175,11 +175,11 @@ export default function GameFooter() {
           </div>
           <div className="col-lg-6 col-md-6 col-sm-12">
             <div className="c-right text-md-end">
-              <Link href='/' >
-                <a className="text-decoration-none text-white pe-4">Privacy Policy</a>
+              <Link href='/'  >
+                <div className="text-decoration-none text-white pe-4">Privacy Policy</div>
               </Link>
-              <Link href='/'>
-                <a className="text-decoration-none text-white">Terms & Conditons</a></Link>
+              <Link href='/' >
+                <div className="text-decoration-none text-white">Terms & Conditons</div></Link>
             </div>
           </div>
         </div>

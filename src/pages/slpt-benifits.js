@@ -23,7 +23,7 @@ export default function SlptBenifitsSeconds() {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-1.svg" alt="icon" />
+            <img src="/slpt/Identify-Bottlenecks.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Identify Bottlenecks</h3>
               <p>
               Testing performance and load locates system weaknesses, enabling optimization and boosting reliability for improved performance        </p>
@@ -32,7 +32,7 @@ export default function SlptBenifitsSeconds() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-2.svg" alt="icon" />
+            <img src="/slpt/enhance-scalability.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5"> Enhance Scalability</h3>
               <p>
               Through simulating real-world conditions, testing ensures systems can manage higher user loads without performance degradation        </p>
@@ -41,7 +41,7 @@ export default function SlptBenifitsSeconds() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-3.svg" alt="icon" />
+            <img src="/slpt/Validate-Stability.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Validate Stability</h3>
               <p>
               Testing confirms system stability under stress, minimizing crash or downtime risks by assessing performance under different conditions
@@ -51,7 +51,7 @@ export default function SlptBenifitsSeconds() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-4.svg" alt="icon" />
+            <img src="/slpt/Improve-User-Experience.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Improve User Experience</h3>
               <p>
               By optimizing performance, testing ensures faster response times and smoother interactions, leading to a better user experience

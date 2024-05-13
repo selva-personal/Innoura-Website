@@ -1,10 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import {
-  navCompanyLinks,
-  navCompanyPage,
   navHomeOne,
-  offcanvasMenuData,
 } from "../../utils/data";
 
 const OffCanvasMenu = () => {
@@ -12,21 +9,21 @@ const OffCanvasMenu = () => {
     <div className="offcanvas-body">
       <ul className="nav col-12 col-md-auto justify-content-center main-menu">
         <li className="nav-item">
-        <Link href="/">
-          <a
+        <Link href="/" >
+          <div
             className="nav-link"
             href="#"
             role="button"
             aria-expanded="false"
           >
             Home
-          </a>
+          </div>
           </Link>
 
         </li>
         <li data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/services">
-            <a className="nav-link">Services</a>
+          <Link href="/services" >
+            <div className="nav-link">Services</div>
           </Link>
         </li>
       
@@ -48,8 +45,8 @@ const OffCanvasMenu = () => {
               <div className="dropdown-grid-item">
                 {navHomeOne.map((navLink, i) => (
                   <span key={i + 1}>
-                    <Link href={navLink.href}>
-                      <a
+                    <Link href={navLink.href} >
+                      <div
                         className="dropdown-link px-0"
                         data-bs-dismiss="offcanvas"
                         aria-label="Close"
@@ -58,7 +55,7 @@ const OffCanvasMenu = () => {
                         <span className="drop-title mb-0">
                           {navLink.title}{" "}
                         </span>
-                      </a>
+                      </div>
                     </Link>
                   </span>
                 ))}
@@ -69,27 +66,27 @@ const OffCanvasMenu = () => {
         </li>
       
         <li data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/blogs">
-            <a className="nav-link">Blogs</a>
+          <Link href="/blogs" >
+            <div className="nav-link">Blogs</div>
           </Link>
         </li>
         <li data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/about-us">
-            <a className="nav-link">About</a>
+          <Link href="/about-us" >
+            <div className="nav-link">About</div>
           </Link>
         </li>
       </ul>
       <div className="action-btns mt-4 ps-3">
         <span data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/login">
-            <a className="btn btn-outline-primary text-decoration-none me-2">
+          <Link href="/login" >
+            <div className="btn btn-outline-primary text-decoration-none me-2">
               Sign In
-            </a>
+            </div>
           </Link>
         </span>
         <span data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/contact-us">
-            <a className="btn btn-primary">Contact Us</a>
+          <Link href="/contact-us" >
+            <div className="btn btn-primary">Contact Us</div>
           </Link>
         </span>
       </div>

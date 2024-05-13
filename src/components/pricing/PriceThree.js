@@ -66,8 +66,9 @@ const PriceThree = () => {
                 </div>
                 <Link
                   href="/request-demo"
+                  
                 >
-                    <a className="btn btn-outline-primary mt-2"> Get Started Now</a>
+                    <div className="btn btn-outline-primary mt-2"> Get Started Now</div>
                 </Link>
               </div>
             </div>
@@ -119,7 +120,7 @@ const PriceThree = () => {
                   </ul>
                 </div>
                 <Link href="/request-demo" >
-                    <a className="btn btn-primary mt-2">Get Started Now</a>
+                    <div className="btn btn-primary mt-2">Get Started Now</div>
                 </Link>
               </div>
             </div>
@@ -172,8 +173,9 @@ const PriceThree = () => {
                 </div>
                 <Link
                   href="/request-demo"
+                  
                 >
-                    <a className="btn btn-outline-primary mt-2">Get Started Now</a>
+                    <div className="btn btn-outline-primary mt-2">Get Started Now</div>
                   
                 </Link>
               </div>

@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import React from "react";
-import { FaGrinStars, FaShieldAlt, FaViber } from "react-icons/fa";
+
 
 // import SectionTitle from "../components/common/SectionTitle";
 
@@ -30,11 +30,13 @@ const SlptFeatureSecond = () => {
             <div className="col-lg-4 col-md-6">
               <div className="position-relative">
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
-                  <div className="feature-icon d-inline-block bg-primary-soft rounded-circle mb-32">
-                    <i className="fad text-primary fa-2x">
-                      <FaShieldAlt />
-                    </i>
-                  </div>
+                <div className="    ">
+                  <img
+                    src="/slpt/mirror-test.png"
+                    alt="icon"
+                    style={{ fontSize: "10px", width: "16%" }}
+                  />
+                </div>
                   <h3 className="h5">Mirror Test</h3>
                   <p className="mb-0">
                   Compares application builds, evaluating performance metrics to detect differences between target and baseline versions
@@ -49,11 +51,14 @@ const SlptFeatureSecond = () => {
             <div className="col-lg-4 col-md-6">
               <div className="position-relative">
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0">
-                  <div className="feature-icon d-inline-block bg-danger-soft rounded-circle mb-32">
-                    <i className="fad text-danger fa-2x">
-                      <FaViber />
-                    </i>
-                  </div>
+                <div className="    ">
+                  <img
+                    src="/slpt/APM-Integration-and-Server-side-Metrics.png"
+                    alt="icon"
+                    style={{ fontSize: "10px", width: "16%" }}
+                  />
+                </div>
+               
                   <h3 className="h5">APM Integration and Server-side Metrics</h3>
                   <p className="mb-0">
                   Allows real-time monitoring and observation of application data metrics
@@ -64,11 +69,15 @@ const SlptFeatureSecond = () => {
             <div className="col-lg-4 col-md-6">
               <div className="position-relative">
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
-                  <div className="feature-icon d-inline-block bg-success-soft rounded-circle mb-32">
-                    <i className="fad text-success fa-2x">
-                      <FaGrinStars />
-                    </i>
-                  </div>
+                
+                  <div className="    ">
+                  <img
+                    src="/slpt/Test-Environment-Integration.png"
+                    alt="icon"
+                    style={{ fontSize: "10px", width: "16%" }}
+                  />
+                </div>
+                 
                   <h3 className="h5">Test Environment Integration</h3>
                   <p className="mb-0">
                   Instant creation of test environments, eliminating user effort and enabling testing with provided application data
@@ -85,11 +94,13 @@ const SlptFeatureSecond = () => {
             <div className="col-lg-4 col-md-6">
               <div className="position-relative">
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
-                  <div className="feature-icon d-inline-block bg-primary-soft rounded-circle mb-32">
-                    <i className="fad text-primary fa-2x">
-                      <FaShieldAlt />
-                    </i>
-                  </div>
+                <div className="    ">
+                  <img
+                    src="/slpt/Test-Script-Generation-via-Postman.png"
+                    alt="icon"
+                    style={{ fontSize: "10px", width: "16%" }}
+                  />
+                </div>
                   <h3 className="h5">Test Script Generation via Postman</h3>
                   <p className="mb-0">
                   Converts Postman collections into JMX scripts for use with SLPT
@@ -104,11 +115,13 @@ const SlptFeatureSecond = () => {
             <div className="col-lg-4 col-md-6">
               <div className="position-relative">
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
-                  <div className="feature-icon d-inline-block bg-success-soft rounded-circle mb-32">
-                    <i className="fad text-success fa-2x">
-                      <FaGrinStars />
-                    </i>
-                  </div>
+                <div className="    ">
+                  <img
+                    src="/slpt/On-Demand-Profiling-Integration.png"
+                    alt="icon"
+                    style={{ fontSize: "10px", width: "16%" }}
+                  />
+                </div>
                   <h3 className="h5">On-Demand Profiling Integration</h3>
                   <p className="mb-0">
                   SLPT triggers On-Demand Profiling for CPU, Memory, and Thread issues

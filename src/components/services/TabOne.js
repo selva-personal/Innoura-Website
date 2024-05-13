@@ -1,13 +1,14 @@
 /* eslint-disable @next/next/no-img-element */
-import React from "react";
+
 import Link from "next/link";
-import { FiArrowRight } from "react-icons/fi";
+// import { FiArrowRight } from "react-icons/fi";
 
 import SectionTitle from "../common/SectionTitle";
-import { service_list } from "@utils/data";
+// import { service_list } from "@utils/data";
 import { FaCheckCircle } from "react-icons/fa";
 
-const TabOne = ({ setService }) => {
+const TabOne = ({setService, service}) => {
+ console.log(service,"Performance Engineering")
   return (
     <section className="feature-tab-section ptb-120 bg-light">
       <div className="container">
@@ -32,8 +33,8 @@ const TabOne = ({ setService }) => {
               role="tablist"
             >
               <li className="nav-item">
-                <Link href="#!">
-                  <a
+                <Link href="#!" >
+                  <div
                     className="nav-link active"
                     to="#tab-1"
                     data-bs-toggle="tab"
@@ -43,14 +44,18 @@ const TabOne = ({ setService }) => {
                     onClick={() => {
                       setService("Performance Engineering");
                     }}
+                    style={{backgroundColor:service === "Performance Engineering"?"#175cff":"hsla(0, 0%, 85%, .25)",
+                      color:service ==="Performance Engineering"?"white":"#575757", 
+                      border:service === "Performance Engineering"? "2px solid hsla(0, 0%, 85%, .2)":"#175cff"
+                     }}
                   >
                     Performance Engineering
-                  </a>
+                  </div>
                 </Link>
               </li>
               <li className="nav-item">
-                <Link href="#!">
-                  <a
+                <Link href="#!" >
+                  <div
                     className="nav-link"
                     to="#tab-2"
                     data-bs-toggle="tab"
@@ -60,14 +65,19 @@ const TabOne = ({ setService }) => {
                     onClick={() => {
                       setService("Performance Testing");
                     }}
+                    style={{backgroundColor:service === "Performance Testing"?"#175cff":"hsla(0, 0%, 85%, .25)",
+                    color:service ==="Performance Testing"?"white":"#575757", 
+                    border:service === "Performance Testing"? "2px solid hsla(0, 0%, 85%, .2)":"#175cff"
+                   }}
+                   
                   >
                     Performance Testing
-                  </a>
+                  </div>
                 </Link>
               </li>
               <li className="nav-item">
                 <Link href="#!">
-                  <a
+                  <div
                     className="nav-link"
                     to="#tab-3"
                     data-bs-toggle="tab"
@@ -77,14 +87,19 @@ const TabOne = ({ setService }) => {
                     onClick={() => {
                       setService("Chaos Engineering");
                     }}
+                    style={{backgroundColor:service === "Chaos Engineering"?"#175cff":"hsla(0, 0%, 85%, .25)",
+                    color:service ==="Chaos Engineering"?"white":"#575757", 
+                    border:service === "Chaos Engineering"? "2px solid hsla(0, 0%, 85%, .2)":"#175cff"
+                   }}
                   >
+
                     Chaos Engineering
-                  </a>
+                  </div>
                 </Link>
               </li>
               <li className="nav-item">
-                <Link href="#!">
-                  <a
+                <Link href="#!" >
+                  <div
                     className="nav-link"
                     to="#tab-4"
                     data-bs-toggle="tab"
@@ -94,9 +109,13 @@ const TabOne = ({ setService }) => {
                     onClick={() => {
                       setService("Cyber Security");
                     }}
+                    style={{backgroundColor:service === "Cyber Security"?"#175cff":"hsla(0, 0%, 85%, .25)",
+                    color:service ==="Cyber Security"?"white":"#575757", 
+                    border:service === "Cyber Security"? "2px solid hsla(0, 0%, 85%, .2)":"#175cff"
+                   }}
                   >
                     Cyber Security
-                  </a>
+                  </div>
                 </Link>
               </li>
             </ul>
@@ -191,7 +210,7 @@ const TabOne = ({ setService }) => {
                       </p>
                       <p>
                         Its primary goal is to uncover potential bottlenecks and
-                        guarantee the system's optimal performance and
+                        guarantee the system&apos;s optimal performance and
                         reliability under various circumstances.
                       </p>
                     </div>

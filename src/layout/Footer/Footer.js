@@ -79,11 +79,11 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerPrimaryPages.map((primaryPage, i) => (
                         <li key={i + 1}>
-                          <Link href={primaryPage.href}>
-                            <a className="text-decoration-none">
+                          <Link href={primaryPage.href} >
+                            <div className="text-decoration-none">
                               {" "}
                               {primaryPage.title}
-                            </a>
+                            </div>
                           </Link>
                         </li>
                       ))}
@@ -96,14 +96,14 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerPages.map((page, i) => (
                         <li key={i + 1}>
-                          <Link href={page.href}>
-                            <a className="text-decoration-none">
+                          <Link href={page.href} >
+                            <div className="text-decoration-none">
                               {" "}
                               <div style={{ display: "flex", gap: "5px" }}>
                                 <div className="">{page.icon}</div>
                                 <div className="">{page.title}</div>
                               </div>
-                            </a>
+                            </div>
                           </Link>
                         </li>
                       ))}
@@ -119,12 +119,12 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerTemplate.map((template, i) => (
                         <li key={i + 1}>
-                          <Link href={template.href}>
-                            <a className="text-decoration-none">
+                          <Link href={template.href} >
+                            <div className="text-decoration-none">
                               {template.title}
                               {template.image}
                            
-                            </a>
+                            </div>
                           </Link>
                         </li>
                       ))}
@@ -159,31 +159,31 @@ const Footer = ({ footerLight, style, footerGradient }) => {
               <div className="footer-single-col text-start text-lg-end text-md-end">
                 <ul className="list-unstyled list-inline footer-social-list mb-0">
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.facebook.com/profile.php?id=61555696344471">
-                      <a>
+                    <Link href="https://www.facebook.com/profile.php?id=61555696344471" >
+                      <div>
                         <FaFacebook />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.instagram.com/">
-                      <a>
+                    <Link href="https://www.instagram.com/" >
+                      <div>
                         <FaInstagram />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.linkedin.com/company/innoura-technologies/">
-                      <a>
+                    <Link href="https://www.linkedin.com/company/innoura-technologies/" >
+                      <div>
                         <FaLinkedin />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    {/* <Link href="#">
-                          <a>
+                    {/* <Link href="#" >
+                          <div>
                             <FaGithub />
-                          </a>
+                          </div>
                         </Link> */}
                   </li>
                 </ul>

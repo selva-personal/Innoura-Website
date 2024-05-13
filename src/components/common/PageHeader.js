@@ -33,8 +33,8 @@ const PageHeader = ({ title, desc, integration, blogtags }) => {
               </div>
               <div className="col-lg-3 col-12">
                 <div className="action-btns mt-4 mt-lg-0 mt-xl-0">
-                  <Link href="#">
-                    <a className="btn btn-outline-light">Connect with Google</a>
+                  <Link href="#" >
+                    <div className="btn btn-outline-light">Connect with Google</div>
                   </Link>
                 </div>
               </div>
@@ -64,57 +64,57 @@ const PageHeader = ({ title, desc, integration, blogtags }) => {
             {blogtags ? (
               <div className="row justify-content-center text-center">
                 <div className="col-xl-8">
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       Marketing
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Sales
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Design
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Development
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Product Design
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Customers
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Agency
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       {' '}
                       Investors
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#">
-                    <a className="btn btn-soft-primary btn-pill btn-sm m-2">
+                  <Link href="#" >
+                    <div className="btn btn-soft-primary btn-pill btn-sm m-2">
                       Research
-                    </a>
+                    </div>
                   </Link>
                 </div>
               </div>

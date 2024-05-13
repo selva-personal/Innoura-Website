@@ -16,8 +16,8 @@ const ComingSoon = () => {
         <div className="row">
           <div className="col-lg-5 col-12">
             <div className="coming-soon-content-wrap position-relative z-2">
-              <Link href="/">
-                <a className="mb-5 d-block">
+              <Link href="/" >
+                <div className="mb-5 d-block">
                   <Image
                     width={113}
                     height={36}
@@ -25,7 +25,7 @@ const ComingSoon = () => {
                     alt="logo"
                     className="img-fluid logo-color"
                   />
-                </a>
+                </div>
               </Link>
 
               <h5 className="text-white">We are Coming Soon...</h5>
@@ -43,31 +43,31 @@ const ComingSoon = () => {
               <div className="social-list-wrap mt-100">
                 <ul className="list-unstyled author-social-list social-bg-ts list-inline mb-0">
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaFacebook />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaTwitter />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaDribbble />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
-                    <Link href="#">
-                      <a>
+                    <Link href="#" >
+                      <div>
                         <FaGithub />
-                      </a>
+                      </div>
                     </Link>
                   </li>
                 </ul>

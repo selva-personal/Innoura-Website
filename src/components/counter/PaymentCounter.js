@@ -55,8 +55,8 @@ export default function PaymentCounter() {
                                     bleeding-edge e-business Appropriately matrix quality.
                                 </p>
                             </div>
-                            <Link href="/contact-us">
-                                <a className="btn-gradient-sqr mt-40"> Get Started </a>
+                            <Link href="/contact-us" >
+                                <div className="btn-gradient-sqr mt-40"> Get Started </div>
                             </Link>
                         </div>
                     </div>

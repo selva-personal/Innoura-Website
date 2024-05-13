@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
+
 import {
   FaArrowRight,
   FaDesktop,
@@ -8,6 +8,7 @@ import {
   FaVectorSquare,
   FaCheck,
 } from "react-icons/fa";
+
 
 const SlptLoadTest = () => {
   return (
@@ -135,7 +136,7 @@ Enhanced Mobile Integration</span>
                 <div className="row align-items-center">
                   <div className="col-md-6">
                     <div className="text-center mb-5 mb-lg-0">
-                      <Image
+                      <img
                         src="/slpt/tab_img1.png"
                         alt="Person"
                         className="img-fluid"
@@ -179,13 +180,13 @@ Enhanced Mobile Integration</span>
                           <span>Multi-test parallelization</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -202,7 +203,7 @@ Enhanced Mobile Integration</span>
                 <div className="row align-items-center">
                   <div className="col-md-6">
                     <div className="pe-5 mb-5 mb-lg-0">
-                      <Image
+                      <img
                         src="/slpt/tab_img2.png"
                         alt="Person"
                         className="img-fluid"
@@ -219,8 +220,7 @@ Enhanced Mobile Integration</span>
                       </h2>
                       <p>
                         SLPT enables simulation of over two million virtual
-                        users worldwide, spanning 56 locations (Asia Pacific,
-                        Europe, North and South America). Select AWS, Google, or
+                        users worldwide. Select AWS, Google, or
                         Azure as your cloud provider. Need testing within your
                         network or cloud? No issue. Employ SLPT&apos;s
                         Dockerized private agents to generate load behind your
@@ -247,13 +247,13 @@ Enhanced Mobile Integration</span>
                           <span>Firewall load generation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                     {/* <div className="tab-right-content">
@@ -284,13 +284,13 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div> */}
                   </div>
@@ -307,7 +307,7 @@ Enhanced Mobile Integration</span>
                 <div className="row align-items-center">
                   <div className="col-md-6">
                     <div className="mb-5 mb-lg-0">
-                      <Image
+                      <img
                         src="/slpt/tab_img3.png"
                         alt="Person"
                         width={555}
@@ -352,13 +352,13 @@ Enhanced Mobile Integration</span>
                           <span>Authentic traffic simulation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                     {/* <div className="tab-right-content">
@@ -389,13 +389,13 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div> */}
                   </div>
@@ -412,7 +412,7 @@ Enhanced Mobile Integration</span>
                 <div className="row align-items-center">
                   <div className="col-md-6">
                     <div className="text-center mb-5 mb-lg-0">
-                      <Image
+                      <img
                         src="/slpt/tab_img2.png"
                         alt="Person"
                         className="img-fluid"
@@ -459,13 +459,13 @@ Enhanced Mobile Integration</span>
                           <span>Efficient script management</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -482,7 +482,7 @@ Enhanced Mobile Integration</span>
                 <div className="row align-items-center">
                   <div className="col-md-6">
                     <div className="text-center mb-5 mb-lg-0">
-                      <Image
+                      <img
                         src="/slpt/tab_img3.png"
                         alt="Person"
                         className="img-fluid"
@@ -528,13 +528,13 @@ Enhanced Mobile Integration</span>
                           <span>Template collaboration efficiency</span>
                         </li>
                       </ul>
-                      <Link href="/about-us">
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                      <Link href="/about-us" >
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
                             <FaArrowRight />
                           </i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>

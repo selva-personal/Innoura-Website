@@ -124,11 +124,12 @@ const TechTab = () => {
                       </ul>
                       <Link
                         href="/about-us" 
+                        
                       >
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                         Know More About Us
                         <i><FaArrowRight/></i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -179,11 +180,12 @@ const TechTab = () => {
                       </ul>
                       <Link
                         href="/about-us" 
+                        
                       >
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                         Know More About Us
                         <i><FaArrowRight/></i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>
@@ -234,11 +236,12 @@ const TechTab = () => {
                       </ul>
                       <Link
                         href="/about-us" 
+                        
                       >
-                        <a className="text-white link-with-icon text-decoration-none mt-4">
+                        <div className="text-white link-with-icon text-decoration-none mt-4">
                         Know More About Us
                         <i><FaArrowRight/></i>
-                        </a>
+                        </div>
                       </Link>
                     </div>
                   </div>

@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import Image from "next/image";
+
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper";
 
@@ -41,7 +41,7 @@ const TestimonialTwo = ({ sectionBgClass, swiperBgClass }) => {
     },
   };
   return (
-    <>
+   
       <section
         className={`testimonial-section ${
           sectionBgClass ? sectionBgClass : "bg-light"
@@ -90,7 +90,7 @@ const TestimonialTwo = ({ sectionBgClass, swiperBgClass }) => {
                           className="position-absolute left-0 top-0 z--1 p-3"
                         />
                         <div className="d-flex mb-32 align-items-center">
-                          <Image
+                          <img
                             width={60}
                             height={60}
                             src={data.authorImg}
@@ -120,7 +120,7 @@ const TestimonialTwo = ({ sectionBgClass, swiperBgClass }) => {
           </div>
         </div>
       </section>
-    </>
+ 
   );
 };
 

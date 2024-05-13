@@ -72,7 +72,7 @@ const RelatedJob = () => {
                     </span>
                   ))}
                 </ul>
-                <Link href="/career-single" passHref>
+                <Link href="/career-single" >
                   <div className="btn btn-primary btn-sm d-inline-block mt-4">
                     Apply Now
                   </div>

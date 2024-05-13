@@ -14,7 +14,7 @@ export default function SlptFeature() {
                         <div className="text-center mb-5">
                             <h2 className="text-white mb-3">SLPT Evolution Suite</h2>
                             <p className="text-off-white">
-                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying Shift Left Perf Testing (SLPT) for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
+                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying <br></br> <span className="text-pink"> Shift Left Perf Testing (SLPT) </span> for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
                             </p>
                         </div>
                     </div>
@@ -22,21 +22,21 @@ export default function SlptFeature() {
                 <div className="row mb--150">
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/pi-1.png" alt="icon" />
+                            <img src="/slpt/implement.svg" alt="icon" style={{width:"10%"}} />
                             <h6 className="mt-3">Implement</h6>
                             <p className="mb-0">Eliminate licensing and infrastructure setup hassles with SLPT adoption</p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/pi-2.png" alt="icon" />
+                            <img src="/slpt/upgrade.svg" alt="icon" style={{width:"10%"}} />
                             <h6 className="mt-3">Upgrade</h6>
                             <p className="mb-0">Stay current with evolving performance testing methodologies and technologies</p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/pi-3.png" alt="icon" />
+                            <img src="/slpt/migrate.svg" alt="icon" style={{width:"10%"}} />
                             <h6 className="mt-3">Migrate</h6>
                             <p className="mb-0">Minimize downtime during migration with expert guidance from Assurity</p>
                         </div>

@@ -37,8 +37,8 @@ const HeroSeventeen = () => {
                 departments work properly together.
               </p>
               <div className="d-flex align-items-center mk-btn-group flex-wrap">
-                <Link href="#">
-                  <a className="ins-btn mk-white-btn">Get Started</a>
+                <Link href="#" >
+                  <div className="ins-btn mk-white-btn">Get Started</div>
                 </Link>
                 <ModalVideo
                   channel="youtube"

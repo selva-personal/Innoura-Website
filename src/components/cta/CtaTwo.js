@@ -48,8 +48,8 @@ const CtaTwo = () => {
                   </ul>
                 </div>
                 <div className="action-btns mt-5">
-                  <Link href="/contact-us">
-                    <a className="btn btn-outline-light">Learn More</a>
+                  <Link href="/contact-us" >
+                    <div className="btn btn-outline-light">Learn More</div>
                   </Link>
                 </div>
               </div>

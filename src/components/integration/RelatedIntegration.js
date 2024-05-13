@@ -17,8 +17,8 @@ const RelatedIntegration = () => {
           </div>
           <div className="col-lg-7 col-md-12">
             <div className="text-lg-end mb-4 mb-xl-0 mb-lg-0">
-              <Link href="/integrations">
-                <a className="btn btn-primary">View All Integration</a>
+              <Link href="/integrations" >
+                <div className="btn btn-primary">View All Integration</div>
               </Link>
             </div>
           </div>
@@ -26,8 +26,8 @@ const RelatedIntegration = () => {
         <div className="row">
           {integrationFeature.slice(0, 3).map((integration, i) => (
             <div key={i + 1} className="col-lg-4 col-md-6">
-              <Link href="/integration-single">
-                <a className="position-relative text-decoration-none connected-app-single bg-white border border-2 promo-border-hover bg-white mt-0 mt-xl-0 mt-lg-0 transition-base rounded-custom d-block overflow-hidden p-5">
+              <Link href="/integration-single" >
+                <div className="position-relative text-decoration-none connected-app-single bg-white border border-2 promo-border-hover bg-white mt-0 mt-xl-0 mt-lg-0 transition-base rounded-custom d-block overflow-hidden p-5">
                   <div className="position-relative connected-app-content">
                     <div className="integration-logo bg-white rounded-circle p-2 d-inline-block">
                       <img
@@ -45,7 +45,7 @@ const RelatedIntegration = () => {
                   >
                     {integration.type}
                   </span>
-                </a>
+                </div>
               </Link>
             </div>
           ))}

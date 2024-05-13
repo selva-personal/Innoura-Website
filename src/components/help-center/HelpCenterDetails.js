@@ -102,8 +102,8 @@ const HelpCenterDetails = () => {
                   </button>
                 </div>
                 <div className="bg-light p-5 mt-4 rounded-custom quick-support">
-                  <Link href="/contact-us">
-                    <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                  <Link href="/contact-us" >
+                    <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                       <div className="quick-support-icon rounded-circle bg-success-soft me-3">
                         <i className="far text-success">
                           <FaRegListAlt />
@@ -112,10 +112,10 @@ const HelpCenterDetails = () => {
                       <div className="contact-option-text">
                         Quick Support Form
                       </div>
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="mailto:info@themetags.com">
-                    <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                  <Link href="mailto:info@themetags.com" >
+                    <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                       <div className="quick-support-icon rounded-circle bg-primary-soft me-3">
                         <i className="far text-primary">
                           <FaRegEnvelope />
@@ -124,10 +124,10 @@ const HelpCenterDetails = () => {
                       <div className="contact-option-text">
                         info@themetags.com
                       </div>
-                    </a>
+                    </div>
                   </Link>
-                  <Link href="#!">
-                    <a className="text-decoration-none text-muted d-flex align-items-center py-2">
+                  <Link href="#!" >
+                    <div className="text-decoration-none text-muted d-flex align-items-center py-2">
                       <div className="quick-support-icon rounded-circle bg-danger-soft me-3">
                         <i className="far text-danger">
                           <BiCommentDetail />
@@ -136,7 +136,7 @@ const HelpCenterDetails = () => {
                       <div className="contact-option-text">
                         Live Support Chat
                       </div>
-                    </a>
+                    </div>
                   </Link>
                 </div>
               </div>
@@ -158,8 +158,8 @@ const HelpCenterDetails = () => {
                             key={i + 1}
                             className="py-4 border-top border-light"
                           >
-                            <Link href={list.href}>
-                              <a className="text-decoration-none d-block text-muted">
+                            <Link href={list.href} >
+                              <div className="text-decoration-none d-block text-muted">
                                 <h3 className="h5 support-article-title">
                                   {list.header}
                                 </h3>
@@ -170,7 +170,7 @@ const HelpCenterDetails = () => {
                                     <FiArrowRight className="far ms-2" />
                                   </span>
                                 </span>
-                              </a>
+                              </div>
                             </Link>
                           </li>
                         ))}

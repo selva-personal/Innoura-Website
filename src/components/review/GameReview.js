@@ -13,10 +13,10 @@ export default function GameReview() {
                     </div>
                     <div className="col-lg-8 col-md-4">
                         <div className="text-md-end">
-                            <Link href="/about-us">
-                                <a className="game-btn-mdm text-white">
+                            <Link href="/about-us" >
+                                <div className="game-btn-mdm text-white">
                                     More Feedback
-                                </a>
+                                </div>
                             </Link>
                         </div>
                     </div>
@@ -45,9 +45,9 @@ export default function GameReview() {
                                 </svg>
                             </span>
                             <p className="mt-3 text-off-white">
-                                "Humouror randomised words which look even slightly believable. If
-                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn't anything
-                                embarrassing."
+                                Humouror randomised words which look even slightly believable. If
+                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn&apos;t anything
+                                embarrassing.
                             </p>
                             <hr className="spacer" />
                             <div
@@ -90,9 +90,9 @@ export default function GameReview() {
                                 </svg>
                             </span>
                             <p className="mt-3 text-off-white">
-                                "Humouror randomised words which look even slightly believable. If
-                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn't anything
-                                embarrassing."
+                                Humouror randomised words which look even slightly believable. If
+                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn&apos;t anything
+                                embarrassing.
                             </p>
                             <hr className="spacer" />
                             <div
@@ -135,9 +135,9 @@ export default function GameReview() {
                                 </svg>
                             </span>
                             <p className="mt-3 text-off-white">
-                                "Humouror randomised words which look even slightly believable. If
-                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn't anything
-                                embarrassing."
+                                Humouror randomised words which look even slightly believable. If
+                                Lorem Ipsum Lorem Ipsum, you need to be sure there isn&apos;t anything
+                                embarrassing.
                             </p>
                             <hr className="spacer" />
                             <div
@@ -177,8 +177,8 @@ export default function GameReview() {
                                         Globally foster interoperable infomediaries before turnkey
                                         content. Holisticly scale client-centric.
                                     </p>
-                                    <Link href="/contact-us">
-                                        <a className="game-btn-mdm mt-4 text-white">Purchase Now</a>
+                                    <Link href="/contact-us" >
+                                        <div className="game-btn-mdm mt-4 text-white">Purchase Now</div>
                                     </Link>
                                 </div>
                             </div>

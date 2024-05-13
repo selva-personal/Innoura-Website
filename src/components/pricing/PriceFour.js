@@ -53,12 +53,12 @@ const PriceFour = () => {
                 </li>
               </ul>
             </div>
-            <Link href="/request-demo">
-            <a
+            <Link href="/request-demo" >
+            <div
               className="btn btn-outline-primary mt-2"
             >
               Get Started Now
-            </a>
+            </div>
             </Link>
           </div>
         </div>
@@ -94,10 +94,10 @@ const PriceFour = () => {
                 </li>
               </ul>
             </div>
-           <Link href="/request-demo">
-           <a  className="btn btn-primary mt-2">
+           <Link href="/request-demo" >
+           <div  className="btn btn-primary mt-2">
               Get Started Now
-            </a>
+            </div>
            </Link>
           </div>
         </div>
@@ -133,12 +133,12 @@ const PriceFour = () => {
                 </li>
               </ul>
             </div>
-            <Link href="/request-demo">
-            <a
+            <Link href="/request-demo" >
+            <div
               className="btn btn-outline-primary mt-2"
             >
               Get Started Now
-            </a>
+            </div>
             </Link>
           </div>
         </div>

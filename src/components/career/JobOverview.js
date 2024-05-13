@@ -56,8 +56,8 @@ const JobOverview = () => {
             </div>
           </li>
         </ul>
-        <Link href="/contact-us">
-          <a className="btn btn-primary d-block mt-5">Apply now</a>
+        <Link href="/contact-us" >
+          <div className="btn btn-primary d-block mt-5">Apply now</div>
         </Link>
       </div>
     </>

@@ -30,8 +30,8 @@ const HeroSectionOne = () => {
                 chains. Quickly engage client-centric web services.
               </p>
               <div className="action-btns mt-5 align-items-center flex d-sm-flex d-lg-flex d-md-flex">
-                <Link href="/request-demo">
-                  <a className="btn btn-primary me-3">Request For Demo</a>
+                <Link href="/request-demo" >
+                  <div className="btn btn-primary me-3">Request For Demo</div>
                 </Link>
                 <div>
                   <a

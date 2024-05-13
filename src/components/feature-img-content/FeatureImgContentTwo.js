@@ -1,5 +1,5 @@
 import React from 'react';
-import Image from 'next/image';
+
 import {
   FaBezierCurve,
   FaCheckCircle,
@@ -81,7 +81,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                   <h6 className="mb-0">Start Tracking your Website</h6>
                 </li>
               </ul>
-              <Image
+              <img
                 width={493}
                 height={662}
                 src="/about/core-team.jpg"

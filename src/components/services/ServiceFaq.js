@@ -1,5 +1,5 @@
-import { service_faq, service_list } from "@utils/data";
-import Image from "next/image";
+import { service_faq,} from "@utils/data";
+
 import React from "react";
 
 export default function ServiceFAQ({ service }) {
@@ -104,8 +104,8 @@ export default function ServiceFAQ({ service }) {
         </div>
         <div className="col-lg-6">
           <div className="cyber-faq-img text-lg-center mt-5 mt-lg-0 0">
-            <Image
-              src="/cb_faq.jpg"
+            <img
+              src="/service/questions.png"
               alt="cyber security"
               className="img-fluid"
               width={562}

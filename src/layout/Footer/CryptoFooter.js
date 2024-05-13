@@ -12,13 +12,13 @@ const CryptoFooter = () => {
             <div className="crypto-footer-widget text-center">
               <div className="">
                 <Link href="/" >
-                  <a className="crypto-logo"><Image
+                  <div className="crypto-logo"><Image
                     src="/logo/logo-white.png"
                     className="mb-30"
                     alt="logo"
                     width={113}
                     height={36}
-                  /></a>
+                  /></div>
                 </Link>
                 <p>
                   Bitcoin, first released as open-source software in is the
@@ -33,7 +33,7 @@ const CryptoFooter = () => {
                       href="/"
                       
                     >
-                       <a className="text-decoration-none fw-semibold text-white">Home</a>
+                       <div className="text-decoration-none fw-semibold text-white">Home</div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
@@ -41,7 +41,7 @@ const CryptoFooter = () => {
                       href="/about-us"
                       
                     >
-                       <a className="text-decoration-none fw-semibold text-white">About</a>
+                       <div className="text-decoration-none fw-semibold text-white">About</div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
@@ -49,21 +49,23 @@ const CryptoFooter = () => {
                       href="/about-us"
                       
                     >
-                       <a className="text-decoration-none fw-semibold text-white">Market</a>
+                       <div className="text-decoration-none fw-semibold text-white">Market</div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
                       href="/about-us"
+                      
                     >
-                        <a className="text-decoration-none fw-semibold text-white">Trading</a>
+                        <div className="text-decoration-none fw-semibold text-white">Trading</div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
                       href="/about-us"
+                      
                     >
-                      <a className="text-decoration-none fw-semibold text-white">Team</a>
+                      <div className="text-decoration-none fw-semibold text-white">Team</div>
                     </Link>
                   </li>
                 </ul>
@@ -112,12 +114,12 @@ const CryptoFooter = () => {
                 <ul className="list-unstyled mt-3 mt-md-0">
                   <li className="list-inline-item pe-2">
                     <Link href="/help-center">
-                      <a  className="text-decoration-none">Support</a>
+                      <div  className="text-decoration-none">Support</div>
                     </Link>
                   </li>
                   <li className="list-inline-item">
                     <Link href="/help-center" >
-                      <a className="text-decoration-none">Privacy Policy</a>
+                      <div className="text-decoration-none">Privacy Policy</div>
                     </Link>
                   </li>
                 </ul>

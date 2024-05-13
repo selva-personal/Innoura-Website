@@ -335,7 +335,7 @@
   background: $dark;
   color: $white;
 }
-.feature-tab-list-2 li a {
+.feature-tab-list-2 li div {
   border: 2px solid rgba(216, 216, 216, 0.2);
   background: rgba(216, 216, 216, 0.25);
   border-radius: 0.5rem;
@@ -347,17 +347,17 @@
   margin-right: 15px;
   transition: $transition-base;
 }
-.feature-tab-list-2 li a:hover {
+.feature-tab-list-2 li div:hover {
   background: $primary;
   border-color: $primary;
   color: $white;
 }
-.feature-tab-list-2 li a.active {
-  background: $primary;
-  color: $white;
-  border-color: $primary;
-}
-.feature-tab-list-2 li:last-child a {
+// .feature-tab-list-2 li div.active {
+//   background: $primary;
+//   color: $white;
+//   border-color: $primary;
+// }
+.feature-tab-list-2 li:last-child div {
   margin-right: 0;
 }
 @media (min-width: 320px) and (max-width: 768px) {
@@ -545,4 +545,35 @@
 .numbercolor{
   color: white !important;
 }
+.buttonlist{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.scrollhead{
+  width: 100%;
+   height: 750px;
+   overflow: auto;
+ 
+}
+.headingfont{
+  font-size: 36px;
+  font-weight: 600;
+}
+.headingfont2{
+  font-size: 34px;
+  font-weight: 500;
+}
+@media (min-width: 320px) and (max-width: 992px) {
+.buttonlist{
+  display: none;
+}
+.scrollhead{
+  overflow: hidden;
+  height: auto;
+
+}
+}
+
+
 
