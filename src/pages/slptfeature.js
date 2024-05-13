@@ -53,7 +53,7 @@ export default function SlptFeature() {
                 
             </div>
             </div>
-            <section className="promo-section  " style={{marginTop:"60px", marginBottom:"60px"}}>
+            {/* <section className="promo-section  " style={{marginTop:"60px", marginBottom:"60px"}}>
         <div className="container">
           <div className="row justify-content-center">
             <div className=" col-lg-12 ">
@@ -65,7 +65,7 @@ export default function SlptFeature() {
           </div>
         
         </div>
-      </section>
+      </section> */}
 
 
         </section>
