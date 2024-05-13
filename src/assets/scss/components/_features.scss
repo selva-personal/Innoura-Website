@@ -545,4 +545,35 @@
 .numbercolor{
   color: white !important;
 }
+.buttonlist{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.scrollhead{
+  width: 100%;
+   height: 750px;
+   overflow: auto;
+ 
+}
+.headingfont{
+  font-size: 36px;
+  font-weight: 600;
+}
+.headingfont2{
+  font-size: 34px;
+  font-weight: 500;
+}
+@media (min-width: 320px) and (max-width: 992px) {
+.buttonlist{
+  display: none;
+}
+.scrollhead{
+  overflow: hidden;
+  height: auto;
+
+}
+}
+
+
 

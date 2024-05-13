@@ -5,6 +5,7 @@ import { FiArrowRight } from "react-icons/fi";
 // import {  FaFingerprint } from "react-icons/fa";
 import Circle from "@components/common/Circle";
 
+
 const JmoThree = () => {
   return (
     <>
@@ -65,6 +66,9 @@ const JmoThree = () => {
           </div>
         </div>
       </section>
+     
+  
+
       <section className="image-feature pt-60 pb-120">
         <div className="container">
           <div className="row justify-content-between align-items-center">
