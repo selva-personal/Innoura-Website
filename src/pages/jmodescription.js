@@ -18,7 +18,7 @@ const JmoDescription = () => {
         <div className="row align-items-center">
           <div className="col-xl-6">
             <div className="mk-title">
-              <h1 className="display-4 fw-bold mk-title textcolorlanding">
+              <h1 className="display-4 fw-bold mk-title textcolorlanding" >
                 Advanced Memory Management Using {" "}
                 <span className="text-pink">AI-GC Analyzer</span>
               </h1>

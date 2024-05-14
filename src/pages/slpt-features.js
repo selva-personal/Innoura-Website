@@ -32,9 +32,9 @@ const SlptFeatureSecond = () => {
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
                 <div className="    ">
                   <img
-                    src="/slpt/mirror-test.png"
+                    src="/slpt/mirror-test-features.png"
                     alt="icon"
-                    style={{ fontSize: "10px", width: "16%" }}
+                    style={{ fontSize: "10px", width: "18%" }}
                   />
                 </div>
                   <h3 className="h5">Mirror Test</h3>
@@ -43,9 +43,9 @@ const SlptFeatureSecond = () => {
                   </p>
                 </div>
 
-                <div className="dot-shape-bg position-absolute z--1 left--40 top--40">
+                {/* <div className="dot-shape-bg position-absolute z--1 left--40 top--40">
                   <img src="/shape/dot-big-square.svg" alt="shape" />
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
@@ -84,9 +84,9 @@ const SlptFeatureSecond = () => {
                   </p>
                 </div>
 
-                <div className="dot-shape-bg position-absolute z--1 right--40 bottom--40">
+                {/* <div className="dot-shape-bg position-absolute z--1 right--40 bottom--40">
                   <img src="/shape/dot-big-square.svg" alt="shape" />
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
@@ -107,9 +107,9 @@ const SlptFeatureSecond = () => {
                   </p>
                 </div>
 
-                <div className="dot-shape-bg position-absolute z--1 left--40 top--40">
+                {/* <div className="dot-shape-bg position-absolute z--1 left--40 top--40">
                   <img src="/shape/dot-big-square.svg" alt="shape" />
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
@@ -128,9 +128,9 @@ const SlptFeatureSecond = () => {
                   </p>
                 </div>
 
-                <div className="dot-shape-bg position-absolute z--1 right--40 bottom--40">
+                {/* <div className="dot-shape-bg position-absolute z--1 right--40 bottom--40">
                   <img src="/shape/dot-big-square.svg" alt="shape" />
-                </div>
+                </div> */}
               </div>
             </div>
             
