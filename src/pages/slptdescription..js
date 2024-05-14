@@ -24,7 +24,7 @@ const SlptDescription = ({ bgDark }) => {
                 desc="Improve app performance through thorough testing, enhancing user experience, and minimizing costs."
               /> */}
                <div className="mk-title">
-              <h1 className="display-4 fw-bold mk-title ">
+              <h1 >
               Advanced Solutions for  {" "}
                 <span className="text-pink"> Continuous Performance Testing</span>
               </h1>

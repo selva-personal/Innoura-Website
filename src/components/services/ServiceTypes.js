@@ -2,7 +2,7 @@
 import React from "react";
 
 import { service_list } from "@utils/data";
-import { FcEngineering } from "react-icons/fc";
+// import { FcEngineering } from "react-icons/fc";
 
 
 const ServiceTypes = ({ service }) => {
@@ -61,12 +61,12 @@ const ServiceTypes = ({ service }) => {
                   <div className="col-md-6 col-lg-4 mt-5" key={i}>
                   <div className="mk-app-single d-flex align-items-center p-3">
                     <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded instagram">
-                      {/* <img
-                        src="/icons/instagram.svg"
+                      <img
+                        src={x.image}
                         alt="instagram"
                         className="img-fluid"
-                      /> */}
-                      <FcEngineering />
+                      />
+                      {/* <FcEngineering /> */}
                     </span>
                     <div className="ms-3">
                       <h6 className="mk-heading mb-1">{x.name}</h6>

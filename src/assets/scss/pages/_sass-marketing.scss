@@ -307,12 +307,12 @@ span.mk-subtitle {
     border-radius: 4px;
     transition: $transition-base;
     .icon-wrapper {
-        width: 60px;
+        width: 50px;
         height: 60px;
         font-size: 32px;
         &.instagram {
-            background-color: rgba($instagram, 0.1);
-            color: $instagram;
+            // background-color: rgba($instagram, 0.1);
+            // color: $instagram;
         }
         &.slack {
             background-color: rgba($slack, 0.1);

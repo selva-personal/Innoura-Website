@@ -35,6 +35,7 @@ const Matrix = ({ hasBg }) => {
                 }
             });
         }, options);
+     
 
         if (counterRef.current) {
             observer.observe(counterRef.current);
@@ -45,7 +46,10 @@ const Matrix = ({ hasBg }) => {
                 observer.unobserve(counterRef.current);
             }
         };
+        
+        
     }, []);
+    
 
     const startCountAnimation = () => {
         const interval = setInterval(() => {
@@ -89,6 +93,7 @@ const Matrix = ({ hasBg }) => {
             }
         }, 20); 
     };
+    
   return (
   
       <section className={`promo-section ${hasBg ? "bg-light" : ""}`}>
