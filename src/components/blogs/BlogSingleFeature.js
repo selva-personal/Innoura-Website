@@ -1,14 +1,12 @@
 import React from "react";
-import Image from "next/image";
 
-import ProfileCard from "./ProfileCard";
 
 const BlogSingleFeature = (props) => {
   console.log("props", props);
 
   const { image, description1, title1,description2 } = props;
   return (
-    <>
+ 
       <section className="blog-details ptb-120">
         <div className="container">
           <div className="row justify-content-between">
@@ -95,7 +93,7 @@ const BlogSingleFeature = (props) => {
           </div>
         </div>
       </section>
-    </>
+ 
   );
 };
 

@@ -29,7 +29,7 @@ export default function DigiBlog() {
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-4">
-              <Link href="/blog-single" >
+              <div >
                 <div
                 >
                   <div className="digi-blog-thumb">
@@ -46,10 +46,10 @@ export default function DigiBlog() {
                       <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2022
                     </span>
                     <h4>
-                    Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing
+                    Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing 
                     </h4>
                     <p>
-                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
+                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance .
                     </p>
                     <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing" >
                       <div
@@ -62,12 +62,12 @@ export default function DigiBlog() {
                     </Link>
                   </div>
                 </div>
-              </Link>
+              </div>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-0">
-              <Link href="/blog-single" >
+              <div >
                 <div>
                   <div className="digi-blog-thumb">
                     <img
@@ -99,12 +99,12 @@ export default function DigiBlog() {
                     </Link>
                   </div>
                 </div>
-              </Link>
+              </div>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-0">
-              <Link href="/blog-single" >
+              <div >
                 <div
                 >
                   <div className="digi-blog-thumb">
@@ -137,7 +137,7 @@ export default function DigiBlog() {
                     </Link>
                   </div>
                 </div>
-              </Link>
+              </div>
             </div>
           </div>
           {/* <div className="col-lg-4 col-md-6">
