@@ -44,7 +44,7 @@ const LoadTestSlpt = () => {
               <h2 style={{ marginTop: "40px" }}>
                 Why SLPT <span className="" style={{color:"#2465ff"}}>Load Test </span>?
               </h2>
-              <p>
+              <p style={{marginBottom:"60px"}}>
                 Effortlessly upload, configure, and scale performance tests in
                 minutes with SLPT&apos;s intuitive UI and powerful features
               </p>

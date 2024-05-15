@@ -97,7 +97,7 @@ const Matrix = ({ hasBg }) => {
   return (
   
       <section className={`promo-section ${hasBg ? "bg-light" : ""}`}>
-        <div className="container">
+        <div className="container" style={{marginBottom:"30px"}}>
           <div className="row justify-content-center">
             {/* <div className="col-md-10 col-lg-6">
               <SectionTitle

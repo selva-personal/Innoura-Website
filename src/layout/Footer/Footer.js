@@ -96,7 +96,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerPages.map((page, i) => (
                         <li key={i + 1}>
-                          <Link href={page.href} >
+                          <div >
                             <div className="text-decoration-none">
                               {" "}
                               <div style={{ display: "flex", gap: "5px" }}>
@@ -104,7 +104,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                                 <div className="">{page.title}</div>
                               </div>
                             </div>
-                          </Link>
+                          </div>
                         </li>
                       ))}
                     </ul>
