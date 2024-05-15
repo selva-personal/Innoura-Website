@@ -969,27 +969,27 @@ export const service_list = [
       {
         name: "Capacity Planning",
         description: "Evaluating infrastructure needs based on projected traffic patterns.",
-        image:"/service/capacity-planning.png"
+        image:"/service/capacity-planninf-features.png"
       },
       {
         name: "Load Testing",
         description: "Simulating real-world loads to test systems under high traffic.",
-        image:"/service/load-test.png"
+        image:"/service/load-test-features.svg"
       },
       {
         name: "Performance Monitoring",
         description: "Ongoing analysis of system performance to ensure optimal operation.",
-        image:"/service/performance-monitoring.png"
+        image:"/service/performance-monitoring-features.png"
       },
       {
         name: "Performance optimization",
-        description: "Tweaking systems to improve speed and efficiency.",
-        image:"/service/performance-optimizations.png"
+        description: "Optimizing systems to boost speed, efficiency, performance, and overall effectiveness.",
+        image:"/service/performance-optimization-features.png"
       },
       {
         name: "Scalability Solutions",
         description: "Designing systems to scale seamlessly with increased demand.",
-        image:"/service/scalability-solutions.png"
+        image:"/service/scalability-solutions-features.png"
       },
     ],
     features:[
