@@ -14,7 +14,7 @@ export default function SlptFeature() {
                         <div className="text-center mb-5">
                             <h2 className="text-white mb-3">SLPT Evolution Suite</h2>
                             <p className="text-off-white">
-                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying <br></br> <span className="text-pink"> Shift Left Perf Testing (SLPT) </span> for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
+                            Transition smoothly with Assurity&apos;s expert guidance, effortlessly deploying <br></br> <span className="" style={{color:"#2465ff"}}> Shift Left Perf Testing (SLPT) </span> for seamless performance testing, upgrading prowess, and ensuring uninterrupted operations
                             </p>
                         </div>
                     </div>

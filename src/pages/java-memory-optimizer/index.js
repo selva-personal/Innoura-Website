@@ -3,7 +3,7 @@ import Layout from "@layout/Layout";
 
 
 
-import JmoDescription from "@pages/jmodescription";
+// import JmoDescription from "@pages/jmodescription";
 import JmoBenifits from "@pages/jmobenifits";
 
 //  
@@ -12,6 +12,7 @@ import HighlightsJmo from "@pages/highlightsjmo";
 import JmoFeatures from "@pages/featuresjmo";
 import DigiIntegration from "@components/integration/DigiIntegration";
 import DigiContact from "@components/contact-us/DigiContact";
+import JmoDescription2 from "@pages/jmodiscripsion2";
 
 
 const JmoProduct = () => {
@@ -23,7 +24,8 @@ const JmoProduct = () => {
         desc="Completely integrate equity invested partnerships without revolutionary systems. Monotonectally network pandemic e-services via bricks-and-clicks information."
         blogtags
       /> */}
-      <JmoDescription/>
+      {/* <JmoDescription/> */}
+      <JmoDescription2/>
   <JmoBenifits/>
     <JmoThree/>
     <HighlightsJmo/>

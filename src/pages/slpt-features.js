@@ -21,7 +21,7 @@ const SlptFeatureSecond = () => {
                 Revolutionize workflows effortlessly with SLPT's intuitive interface, unparalleled efficiency, and seamless collaboration capabilities"
                 centerAlign
               /> */}
-                 <h1 style={{textAlign:"center"}}>Our Special <span className="text-pink">Features</span></h1>
+                 <h1 style={{textAlign:"center"}}>Our Special <span className="" style={{color:"#2465ff"}}>Features</span></h1>
               <p style={{textAlign:"center"}}>Our Performance Testing Services, available on-demand and pay-as-you-go, adapt to your environment swiftly and are hosted indefinitely on the Assurity Cloud Platform. Run scalable tests across various apps for comprehensive validation
                 centerAlign</p>
             </div>

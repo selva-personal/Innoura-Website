@@ -42,7 +42,7 @@ const LoadTestSlpt = () => {
           <div className="col-lg-6 col-md-6">
             <div className="text-center">
               <h2 style={{ marginTop: "40px" }}>
-                Why SLPT <span className="text-pink">Load Test </span>?
+                Why SLPT <span className="" style={{color:"#2465ff"}}>Load Test </span>?
               </h2>
               <p>
                 Effortlessly upload, configure, and scale performance tests in

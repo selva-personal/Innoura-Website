@@ -14,7 +14,7 @@ export default function SlptBenifitsSeconds() {
               </div>
               <h2>
 
-                <span className="text-orange"> Benifits</span>
+                <span className="" style={{color:"#2465ff"}}> Benifits</span>
                 {" "}of SLPT
               </h2>
             </div>
