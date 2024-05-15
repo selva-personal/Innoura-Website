@@ -59,8 +59,8 @@ const ServiceTypes = ({ service }) => {
               content?.types?.map((x,i) =>{
                 return(
                   <div className="col-md-6 col-lg-4 mt-5" key={i}>
-                  <div className="mk-app-single d-flex align-items-center p-3">
-                    <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded instagram">
+                  <div className="mk-app-single  align-items-center p-3">
+                    <span className="icon-wrapper d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded instagram ms-3">
                       <img
                         src={x.image}
                         alt="instagram"
