@@ -1,0 +1,104 @@
+import React from "react";
+
+
+import SectionTitle from "../components/common/SectionTitle";
+
+
+const CoreFeatures = () => {
+  return (
+  
+      <section className="feature-promo ptb-120 bg-light">
+        <div className="container">
+          <div className="row justify-content-center">
+            <div className="col-lg-6 col-md-10">
+              <SectionTitle
+                classNam="text-center"
+                title="With all the Features You Need"
+                description="Credibly grow premier ideas rather than bricks-and-clicks strategic theme areas distributed for stand-alone web-readiness."
+              />
+            </div>
+          </div>
+
+          <div className="row justify-content-center">
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo p-lg-5 p-3 text-center mt-4">
+                <div className="feature-icon icon-center pb-5 rounded-custom ">
+                  {/* <RiStackLine className="text-white fa-2x" /> */}
+                  <img src="/service/capacity-planninf-features.png" alt="icons" style={{width:"100%"}}/>
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Capacity Planning</h3>
+                  <p>
+                  Evaluating infrastructure needs based on projected traffic patterns.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo p-lg-5 p-3 text-center mt-4">
+              <div className="feature-icon icon-center pb-5 rounded-custom ">
+                  {/* <RiStackLine className="text-white fa-2x" /> */}
+                  <img src="/service/load-test-features.svg" alt="icons" style={{width:"100%"}}/>
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Load Testing</h3>
+                  <p>
+                  Simulating real-world loads to test systems under high traffic.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo p-lg-5 p-3 text-center mt-4">
+              <div className="feature-icon icon-center pb-5 rounded-custom ">
+                  {/* <RiStackLine className="text-white fa-2x" /> */}
+                  <img src="/service/performance-monitoring-features.png" alt="icons" style={{width:"100%"}}/>
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Performance Monitoring</h3>
+                  <p>
+                  Ongoing analysis of system performance to ensure optimal operation.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="row justify-content-center">
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo p-lg-5 p-3 text-center mt-4">
+              <div className="feature-icon icon-center pb-5 rounded-custom ">
+                  {/* <RiStackLine className="text-white fa-2x" /> */}
+                  <img src="/service/performance-optimization-features.png" alt="icons" style={{width:"100%"}}/>
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Performance optimization</h3>
+                  <p>
+                  Optimizing systems to boost speed, efficiency, performance, and overall effectiveness.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-4 col-md-6">
+              <div className="single-feature-promo p-lg-5 p-3 text-center mt-4">
+              <div className="feature-icon icon-center pb-5 rounded-custom ">
+                  {/* <RiStackLine className="text-white fa-2x" /> */}
+                  <img src="/service/scalability-solutions-features.png" alt="icons" style={{width:"100%"}}/>
+                </div>
+                <div className="feature-info-wrap">
+                  <h3 className="h5">Scalability Solutions</h3>
+                  <p>
+                  Designing systems to scale seamlessly with increased demand.{" "}
+                  </p>
+                </div>
+              </div>
+            </div>
+          
+          </div>
+       
+        </div>
+      </section>
+ 
+  );
+};
+
+export default CoreFeatures;
