@@ -17,12 +17,12 @@ const EmailSUNContProfiling = () => {
                 <div className="subscribe-info-wrap text-center position-relative z-2">
                   <div className="section-heading">
                     <h4 className="h5 text-warning">
-                      For Latest News &amp; Update
+                      {/* For Latest News &amp; Update */}
+                      To Enhance the Performance of your Application
                     </h4>
-                    <h2>Want Receive the Best SAAS Insights? Subscribe Now!</h2>
+                    <h2>Ready to Elevate Your Application Performance?</h2>
                     <p>
-                      We can help you to create your dream website for better
-                      business revenue.
+                    Experience peak application performance with Innoura&apos;s Continuous Profiling - your pathway to optimization excellence.
                     </p>
                   </div>
                   <div className="form-block-banner mw-60 m-auto mt-5">
