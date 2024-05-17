@@ -1,0 +1,100 @@
+import React from "react";
+import Link from "next/link";
+
+export default function BenifitsContProfiling() {
+  return (
+    <section className="game-services ptb-100">
+      <div className="game-service-bg pt-60 pb-60">
+        <div className="container">
+          <div className="row  align-items-center">
+            <div className="col-lg-5 col-md-8">
+              <div className="section-title mb-5 mb-lg-0">
+                <h2 className="text-white mb-4">
+                  Why Choose Innoura for Continuous Profiling?
+                </h2>
+                <p className="m-0 text-off-white">
+                  Give your Website the speed, security, and uptime it eserves &
+                  become part of the fastest Web Hosting.
+                </p>
+                <Link href="/">
+                  <div className="game-btn-mdm mt-4 text-white">
+                    Explore More
+                  </div>
+                </Link>
+              </div>
+            </div>
+            <div className="col-lg-7 col-md-12">
+              <div className="game-service-right">
+                <div className="row">
+                  <div className="col-lg-6">
+                    <div className="row mb--200">
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img src="/gs1.png" alt="icon" />
+                          </div>
+                          <h4 className="h5 text-white fw-medium m-0 py-3">
+                            Proactive Performance Management
+                          </h4>
+                          <p className="m-0 text-off-white">
+                            With Innoura&apos;s continuous profiling, anticipate
+                            performance issues before they affect your users.
+                            Stay ahead with proactive optimizations that keep
+                            your applications running smoothly under any load
+                          </p>
+                        </div>
+                      </div>
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img src="/gs2.png" alt="icon" />
+                          </div>
+                          <h4 className="h5 text-white fw-medium m-0 py-3">
+                          Cost Efficiency
+                          </h4>
+                          <p className="m-0 text-off-white">
+                          Reduce operational costs by pinpointing unnecessary resource consumption. Optimize your application to use less, saving on infrastructure costs without compromising performance
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="row mt--200">
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img src="/gs2.png" alt="icon" />
+                          </div>
+                          <h4 className="h5 text-white fw-medium m-0 py-3">
+                          Enhanced User Experience
+                          </h4>
+                          <p className="m-0 text-off-white">
+                          Faster, more responsive applications mean happier users. By optimizing your application with our continuous profiling tools, improve response times and overall user satisfaction{" "}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img src="/gs4.png" alt="icon" />
+                          </div>
+                          <h4 className="h5 text-white fw-medium m-0 py-3">
+                          Innovative Technology
+                          </h4>
+                          <p className="m-0 text-off-white">
+                          At Innoura, we utilize the latest in profiling technologies and methodologies, ensuring you have the most advanced tools at your disposal{" "}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

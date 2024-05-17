@@ -1,0 +1,208 @@
+/* eslint-disable @next/next/no-img-element */
+import React, { useState } from "react";
+import { FaBezierCurve, FaFingerprint } from "react-icons/fa";
+
+import SectionTitle from "../components/common/SectionTitle";
+import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
+
+const FeaturesContProfiling = () => {
+  const [currentFeature, setCurrentFeature] = useState(1);
+
+  const handlePrevClick = () => {
+    setCurrentFeature((prevFeature) => (prevFeature > 1 ? prevFeature - 1 : 3));
+  };
+
+  const handleNextClick = () => {
+    setCurrentFeature((prevFeature) => (prevFeature < 3 ? prevFeature + 1 : 1));
+  };
+  return (
+    <section
+      className="feature-section two-bg-dark-light ptb-120"
+      style={{ marginBottom: "110px" }}
+    >
+      <div className="container">
+        <div className="row align-items-center justify-content-between">
+          <div className="col-lg-6 col-md-6">
+            <div className="image-wrap mb-5 mb-md-0 mb-lg-0 mb-xl-0">
+              <img
+                src="/cont-profile/dashboard.png"
+                alt="feature img"
+                className="img-fluid shadow rounded-custom"
+              />
+            </div>
+          </div>
+          <div className="col-lg-5 col-md-6">
+            <div className="digi-nav-control">
+              <span
+                className="swiper-button-prev shadow-sm"
+                onClick={handlePrevClick}
+              >
+                <i>
+                  <FiArrowLeft />
+                </i>
+              </span>
+              <span
+                className="swiper-button-next shadow-sm"
+                onClick={handleNextClick}
+              >
+                <i>
+                  <FiArrowRight />
+                </i>
+              </span>
+            </div>
+            {currentFeature === 1 && (
+              <div className="feature-content-wrap" style={{marginTop:"50px"}}>
+                <SectionTitle
+                  subtitle="Comprehensive Profiling Solutions"
+                  title="Actionable Sale Reports to Grow your Business"
+                  description="Intrinsicly network transparent services whereas B2C ROI.
+                  Globally create installed base quality vectors after
+                  innovative."
+                  leftAlign
+                />
+                <ul className="list-unstyled mt-5">
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-primary rounded me-4">
+                      <span className="fas text-white">
+                        <FaBezierCurve className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">CPU Utilization</h3>
+                      <p>
+                      Dive deep into CPU metrics to understand and optimize compute-heavy processes
+                      </p>
+                    </div>
+                  </li>
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-danger rounded me-4">
+                      <span className="fas text-white">
+                        <FaFingerprint className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Memory Allocation</h3>
+                      <p>
+                      Track down memory leaks and allocation inefficiencies that could be slowing you down
+                      </p>
+                    </div>
+                  </li>
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-primary rounded me-4">
+                      <span className="fas text-white">
+                        <FaBezierCurve className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">I/O Operations</h3>
+                      <p>
+                      Get insights into file and network I/O operations that impact your application performance
+                      </p>
+                    </div>
+                  </li>
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-primary rounded me-4">
+                      <span className="fas text-white">
+                        <FaBezierCurve className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Real-Time Analysis</h3>
+                      <p>
+                      Our tools provide real-time data, ensuring you have the latest information at your fingertips
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            )}
+              {currentFeature === 2 && (
+              <div className="feature-content-wrap" style={{marginTop:"50px"}}>
+                <SectionTitle
+                  subtitle="Data Visualization"
+                  title="Actionable Sale Reports to Grow your Business"
+                  description="Intrinsicly network transparent services whereas B2C ROI.
+                  Globally create installed base quality vectors after
+                  innovative."
+                  leftAlign
+                />
+                <ul className="list-unstyled mt-5">
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-primary rounded me-4">
+                      <span className="fas text-white">
+                        <FaBezierCurve className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Flame Graphs</h3>
+                      <p>
+                      Visual representations of your profiling data that highlight the most resource-intensive operations
+                      </p>
+                    </div>
+                  </li>
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-danger rounded me-4">
+                      <span className="fas text-white">
+                        <FaFingerprint className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Interactive Dashboards</h3>
+                      <p>
+                      Customize and interact with your data to understand complex dependencies and performance metrics
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            )}
+              {currentFeature === 3 && (
+              <div className="feature-content-wrap" style={{marginTop:"50px"}}>
+                <SectionTitle
+                  subtitle="Integration and Support"
+                  title="Actionable Sale Reports to Grow your Business"
+                  description="Intrinsicly network transparent services whereas B2C ROI.
+                  Globally create installed base quality vectors after
+                  innovative."
+                  leftAlign
+                />
+                <ul className="list-unstyled mt-5">
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-primary rounded me-4">
+                      <span className="fas text-white">
+                        <FaBezierCurve className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Seamless Integration</h3>
+                      <p>
+                      Easy to integrate with your existing development and production environments
+                      </p>
+                    </div>
+                  </li>
+                  <li className="d-flex align-items-start mb-4">
+                    <div className="icon-box bg-danger rounded me-4">
+                      <span className="fas text-white">
+                        <FaFingerprint className="fa-lg" />
+                      </span>
+                    </div>
+                    <div className="icon-content">
+                      <h3 className="h5">Expert Support</h3>
+                      <p>
+                      Our team of experts is always ready to help you maximize the potential of your profiling data
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            )}
+
+        
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default FeaturesContProfiling;

@@ -1,27 +1,27 @@
 import React from "react";
 import Layout from "@layout/Layout";
 
-
-import ProfileBenifits from "@pages/profilebenifits";
-import ProfileFeatures from "@pages/profilefeatures";
-import ProfileDescription from "@pages/profiledescription";
-import PageHeader from "@components/common/PageHeader";
+import WhatContProfiling from "@pages/whatcontprofiling";
+import WhyMatrixContProfiling from "@pages/matrixwhycg";
+import EmailSUNContProfiling from "@pages/emailcp";
+import OurContProfiling from "@pages/ourexperticecp";
+import FaqCP from "@pages/faqcp";
+import DigiContact from "@components/contact-us/DigiContact";
+import BenifitsContProfiling from "@pages/benefitscp";
+import FeaturesContProfiling from "@pages/featurescp";
 
 const ContinuousProfiling = () => {
   return (
     <Layout>
-   
-      <PageHeader
-        title="Our Latest News and Blogs"
-        desc="Completely integrate equity invested partnerships without revolutionary systems. Monotonectally network pandemic e-services via bricks-and-clicks information."
-        // blogtags
-      />
-      <ProfileDescription/>
-   <ProfileBenifits/>
- 
-     <ProfileFeatures/>
-   
-    
+      <WhatContProfiling />
+      <WhyMatrixContProfiling />
+      <FeaturesContProfiling />
+      <BenifitsContProfiling />
+      <EmailSUNContProfiling />
+
+      <OurContProfiling />
+      <FaqCP />
+      <DigiContact />
     </Layout>
   );
 };

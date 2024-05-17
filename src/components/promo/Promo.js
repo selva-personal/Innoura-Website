@@ -6,7 +6,7 @@ import SectionTitle from "../common/SectionTitle";
 
 const Promo = ({ bgWhite }) => {
   return (
-    <>
+  
       <section
         className={`promo-section ptb-120 ${
           bgWhite ? "bg-white" : "bg-light"
@@ -100,7 +100,7 @@ const Promo = ({ bgWhite }) => {
           </div>
         </div>
       </section>
-    </>
+   
   );
 };
 

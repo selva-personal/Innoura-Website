@@ -3,7 +3,7 @@ import { RiRecordCircleFill } from 'react-icons/ri';
 
 const NewsLetter = () => {
   return (
-    <>
+    
       <section className="pb-120">
         <div className="container">
           <div
@@ -65,7 +65,7 @@ const NewsLetter = () => {
           </div>
         </div>
       </section>
-    </>
+  
   );
 };
 
