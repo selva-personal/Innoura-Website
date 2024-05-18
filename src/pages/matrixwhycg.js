@@ -1,10 +1,94 @@
 /* eslint-disable @next/next/no-img-element */
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 
 import SectionTitle from "../components/common/SectionTitle";
 
 const WhyMatrixContProfiling = ({ bgWhite }) => {
+  const [count, setCount] = useState(0);
+  const [count1, setCount1] = useState(0);
+  const [count2, setCount2] = useState(0);
+ 
+
+  const targetCount = 150;
+  const targetCount1 = 100;
+  const targetCount2 = 90;
+
+
+  const increment = Math.ceil(targetCount / 100); // Adjust the increment value as needed
+  const increment1 = Math.ceil(targetCount1 / 100);
+  const increment2 = Math.ceil(targetCount2 / 100);
+ 
+
+  const counterRef = useRef(null);
+
+  useEffect(() => {
+      const options = {
+          root: null,
+          rootMargin: "0px",
+          threshold: 0.5, 
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                  startCountAnimation();
+                  observer.unobserve(entry.target);
+              }
+          });
+      }, options);
+   
+
+      if (counterRef.current) {
+          observer.observe(counterRef.current);
+      }
+
+      return () => {
+          if (counterRef.current) {
+              observer.unobserve(counterRef.current);
+          }
+      };
+      
+      
+  }, []);
+  
+
+  const startCountAnimation = () => {
+      const interval = setInterval(() => {
+          if (count < targetCount) {
+              setCount((prevCount) => {
+                  const nextCount = prevCount + increment;
+                  return nextCount > targetCount ? targetCount : nextCount;
+              });
+          } else {
+              clearInterval(interval);
+          }
+      }, 20); 
+      const interval1 = setInterval(() => {
+          if (count1 < targetCount1) {
+              setCount1((prevCount) => {
+                  const nextCount = prevCount + increment1;
+                  return nextCount > targetCount1 ? targetCount1 : nextCount;
+              });
+          } else {
+              clearInterval(interval1);
+          }
+      }, 20); 
+      const interval2 = setInterval(() => {
+          if (count2 < targetCount2) {
+              setCount2((prevCount) => {
+                  const nextCount = prevCount + increment2;
+                  return nextCount > targetCount2 ? targetCount2 : nextCount;
+              });
+          } else {
+              clearInterval(interval2);
+          }
+      }, 20); 
+    
+  };
+
+
+
   return (
   
       <section
@@ -13,7 +97,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
         } `}
      
       >
-        <div className="container" >
+        <div className="container"  >
           <div className="row justify-content-center">
             <div className="col-md-10 col-lg-6">
               <SectionTitle
@@ -26,14 +110,14 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
             </div>
           </div>
           <div className="row">
-            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0 mt-md-0">
+            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0 mt-md-0" ref={counterRef}>
               <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
                 <div className="promo-card-info mb-4">
                   <h3 className="display-5 fw-bold mb-4 text-white">
                     {/* <i className="far text-warning me-2">
                       <FaFingerprint className="mb-3" />
                     </i>{" "} */}
-                    5x
+                    {count}x
                   </h3>
                   <h4>Response Time Improvement</h4>
                   <p className="text-white">
@@ -50,14 +134,14 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                 </div> */}
               </div>
             </div>
-            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0 mt-md-0">
+            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0 mt-md-0" ref={counterRef}>
               <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
                 <div className="promo-card-info mb-4">
                   <h3 className="display-5 fw-bold mb-4 text-white">
                     {/* <i className="far text-warning me-2">
                       <FaRegPaperPlane className="mb-3" />
                     </i>{" "} */}
-                    5k
+                    {count1}k
                   </h3>
                   <h4> Less CPU Utilization Optimization</h4>
                   <p className="text-white">
@@ -67,14 +151,14 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
               
               </div>
             </div>
-            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0">
+            <div className="col-md-6 col-lg-4 mt-4 mt-lg-0" ref={counterRef}>
               <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
                 <div className="promo-card-info mb-4">
                   <h3 className="display-5 fw-bold mb-4 text-white">
                     {/* <i className="far text-warning me-2">
                       <FiPieChart className="mb-3" />
                     </i> */}
-                   60%
+                   {count2}%
                   </h3>
                   <h4> Enhancement in Memory Usage </h4>
                   <p className="text-white">
