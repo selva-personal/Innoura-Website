@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const OurContProfiling = () => {
   return (
@@ -7,14 +7,14 @@ const OurContProfiling = () => {
         <div className="row align-items-center justify-content-between">
           <div className="col-xl-5">
             <div className="mk-sass-content">
-              <span className="mk-subtitle mb-3 fw-bold">Core Features</span>
+              <span className="mk-subtitle mb-3 fw-bold">Our Expertice</span>
               <h3 className="mk-heading lh-lg mb-3">
-                Powerful and Easy to Use Saas Platform!
+                Partner with performance management experts!
               </h3>
               <p className="mb-0">
-                Use marketing automation to identify hot leads and email your
-                sales team telling them to follow up. Nurture and contact leads
-                at the opportune time to maximize.
+                Our team consists of industry veterans who understand the
+                nuances of application performance management. Partner with
+                experts who are as invested in your success as you are.
               </p>
               <a href="#" className="btn btn-primary mt-40">
                 Explore More

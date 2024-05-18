@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useState } from "react";
-import { FaBezierCurve, FaFingerprint } from "react-icons/fa";
+// import { FaBezierCurve, FaFingerprint } from "react-icons/fa";
 
 import SectionTitle from "../components/common/SectionTitle";
 import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
@@ -64,7 +64,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <FaBezierCurve className="fa-lg" />
+                        {/* <FaBezierCurve className="fa-lg" /> */}
+                        <img src="/cont-profile/cpu-utilization.png" alt="icons" style={{width:"70%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">
@@ -77,7 +78,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <FaFingerprint className="fa-lg" />
+                        {/* <FaFingerprint className="fa-lg" /> */}
+                        <img src="/cont-profile/memory-allocation.png"  alt="icons" style={{width:"70%", height:"100%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">
@@ -90,7 +92,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <FaBezierCurve className="fa-lg" />
+                        {/* <FaBezierCurve className="fa-lg" /> */}
+                        <img src="/cont-profile/io-operations.png"  alt="icons" style={{width:"70%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">
@@ -103,7 +106,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <FaBezierCurve className="fa-lg" />
+                        {/* <FaBezierCurve className="fa-lg" /> */}
+                        <img src="/cont-profile/real-time.png"alt="icons" style={{width:"70%", height:"70%"}} />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -130,7 +134,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <FaBezierCurve className="fa-lg" />
+                        {/* <FaBezierCurve className="fa-lg" /> */}
+                        <img src="/cont-profile/Flame-Graphs.png" alt="icons" style={{width:"70%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">
@@ -143,7 +148,9 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <FaFingerprint className="fa-lg" />
+                        {/* <FaFingerprint className="fa-lg" /> */}
+                        <img src="/cont-profile/Interactivedashboards.png" alt="icons" style={{width:"70%"}}/>
+                     
                       </span>
                     </div>
                     <div className="icon-content">
@@ -170,7 +177,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <FaBezierCurve className="fa-lg" />
+                        {/* <FaBezierCurve className="fa-lg" /> */}
+                        <img src="/cont-profile/seamless-integrations.png" alt="icons" style={{width:"70%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">
@@ -183,7 +191,8 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <FaFingerprint className="fa-lg" />
+                        {/* <FaFingerprint className="fa-lg" /> */}
+                        <img src="/cont-profile/Expertsupport.png" alt="icons" style={{width:"70%"}}/>
                       </span>
                     </div>
                     <div className="icon-content">

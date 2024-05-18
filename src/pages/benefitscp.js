@@ -31,7 +31,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2">
-                            <img src="/gs1.png" alt="icon" />
+                            <img src="/cont-profile/Proactive-Performance-Management.png" alt="icon" style={{width:"70%"}} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                             Proactive Performance Management
@@ -47,7 +47,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2">
-                            <img src="/gs2.png" alt="icon" />
+                            <img src="/cont-profile/Costefficiency.png" alt="icon" style={{width:"70%"}} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                           Cost Efficiency
@@ -64,7 +64,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2">
-                            <img src="/gs2.png" alt="icon" />
+                            <img src="/cont-profile/Enhanced-User-Experience.png" alt="icon"  style={{width:"70%"}}/>
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                           Enhanced User Experience
@@ -77,7 +77,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2">
-                            <img src="/gs4.png" alt="icon" />
+                            <img src="/cont-profile/innovative-tech.png" alt="icon" style={{width:"70%"}}/>
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                           Innovative Technology
