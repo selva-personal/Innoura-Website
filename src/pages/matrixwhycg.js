@@ -1,7 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useEffect, useRef, useState } from "react";
 
-
 import SectionTitle from "../components/common/SectionTitle";
 
 const WhyMatrixContProfiling = ({ bgWhite }) => {
@@ -90,6 +89,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
 
 
   return (
+
   
       <section
         className={`promo-section ptb-120 ${
@@ -121,10 +121,12 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                   </h3>
                   <h4>Response Time Improvement</h4>
                   <p className="text-white">
+
+  
                   Achieving a significant reduction in application response time{" "}
-                  </p>
-                </div>
-                {/* <div className="mt-auto">
+                </p>
+              </div>
+              {/* <div className="mt-auto">
                   <img
                     src="/clients/client-logo-4.svg"
                     width="120"
@@ -132,8 +134,8 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                     className="img-fluid me-auto customer-logo"
                   />
                 </div> */}
-              </div>
             </div>
+
             <div className="col-md-6 col-lg-4 mt-4 mt-lg-0 mt-md-0" ref={counterRef}>
               <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
                 <div className="promo-card-info mb-4">
@@ -145,12 +147,12 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                   </h3>
                   <h4> Less CPU Utilization Optimization</h4>
                   <p className="text-white">
+  
                   Lowering CPU usage by a substantial factor{" "}
-                  </p>
-                </div>
-              
+                </p>
               </div>
             </div>
+
             <div className="col-md-6 col-lg-4 mt-4 mt-lg-0" ref={counterRef}>
               <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
                 <div className="promo-card-info mb-4">
@@ -162,10 +164,11 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                   </h3>
                   <h4> Enhancement in Memory Usage </h4>
                   <p className="text-white">
+
                   Improvement in memory consumption efficiency{" "}
-                  </p>
-                </div>
-                {/* <div className="mt-auto">
+                </p>
+              </div>
+              {/* <div className="mt-auto">
                   <img
                     src="/clients/client-logo-3.svg"
                     width="120"
@@ -173,12 +176,11 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
                     className="img-fluid me-auto customer-logo"
                   />
                 </div> */}
-              </div>
             </div>
           </div>
         </div>
-      </section>
-   
+      </div>
+    </section>
   );
 };
 
