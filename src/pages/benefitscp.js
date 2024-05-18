@@ -13,8 +13,7 @@ export default function BenifitsContProfiling() {
                   Why Choose Innoura for Continuous Profiling?
                 </h2>
                 <p className="m-0 text-off-white">
-                  Give your Website the speed, security, and uptime it eserves &
-                  become part of the fastest Web Hosting.
+                Innoura&apos;s continuous profiling anticipates issues, optimizing applications for smoother performance and happier users, reducing costs.
                 </p>
                 <Link href="/">
                   <div className="game-btn-mdm mt-4 text-white">
