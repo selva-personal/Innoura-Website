@@ -104,7 +104,7 @@ const FeaturesContProfiling = () => {
                     </div>
                   </li>
                   <li className="d-flex align-items-start mb-4">
-                    <div className="icon-box bg-primary rounded me-4">
+                    <div className="icon-box bg-danger   rounded me-4">
                       <span className="fas text-white">
                         {/* <FaBezierCurve className="fa-lg" /> */}
                         <img src="/cont-profile/real-time.png"alt="icons" style={{width:"70%", height:"70%"}} />
