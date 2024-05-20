@@ -4,7 +4,7 @@ import { RiRecordCircleFill } from 'react-icons/ri';
 const EmailSUNContProfiling = () => {
   return (
     
-      <section className="pb-120" style={{marginTop:"100px"}}>
+      <section className="pb-120 featurestopspace" >
         <div className="container">
           <div
             className="bg-dark ptb-60 px-5 position-relative overflow-hidden rounded-custom"

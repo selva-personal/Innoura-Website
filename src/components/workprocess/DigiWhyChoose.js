@@ -1,6 +1,99 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 export default function DigiWhyChoose() {
+
+
+
+  const [count, setCount] = useState(0);
+  const [count1, setCount1] = useState(0);
+  const [count2, setCount2] = useState(0);
+  const [count3, setCount3] = useState(0);
+
+
+  const targetCount = 150;
+  const targetCount1 = 100;
+  const targetCount2 = 90;
+  const targetCount3 = 200;
+
+
+  const increment = Math.ceil(targetCount / 100); // Adjust the increment value as needed
+  const increment1 = Math.ceil(targetCount1 / 100);
+  const increment2 = Math.ceil(targetCount2 / 100);
+  const increment3 = Math.ceil(targetCount3 / 100);
+
+
+  const counterRef = useRef(null);
+
+  useEffect(() => {
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.5,
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          startCountAnimation();
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    if (counterRef.current) {
+      observer.observe(counterRef.current);
+    }
+
+    return () => {
+      if (counterRef.current) {
+        observer.unobserve(counterRef.current);
+      }
+    };
+  }, []);
+
+  const startCountAnimation = () => {
+    const interval = setInterval(() => {
+      if (count < targetCount) {
+        setCount((prevCount) => {
+          const nextCount = prevCount + increment;
+          return nextCount > targetCount ? targetCount : nextCount;
+        });
+      } else {
+        clearInterval(interval);
+      }
+    }, 20);
+    const interval1 = setInterval(() => {
+      if (count1 < targetCount1) {
+        setCount1((prevCount) => {
+          const nextCount = prevCount + increment1;
+          return nextCount > targetCount1 ? targetCount1 : nextCount;
+        });
+      } else {
+        clearInterval(interval1);
+      }
+    }, 20);
+    const interval2 = setInterval(() => {
+      if (count2 < targetCount2) {
+        setCount2((prevCount) => {
+          const nextCount = prevCount + increment2;
+          return nextCount > targetCount2 ? targetCount2 : nextCount;
+        });
+      } else {
+        clearInterval(interval2);
+      }
+    }, 20);
+    const interval3 = setInterval(() => {
+      if (count3 < targetCount3) {
+        setCount3((prevCount) => {
+          const nextCount = prevCount + increment3;
+          return nextCount > targetCount3 ? targetCount3 : nextCount;
+        });
+      } else {
+        clearInterval(interval3);
+      }
+    }, 20);
+  };
+
   return (
     <section className="digi-why pt-120">
       <div className="container">
@@ -55,16 +148,23 @@ export default function DigiWhyChoose() {
               </p>
               <div>
                 <ul className="list-unstyled mb-0 mt-5">
-                  <li className="d-flex p-3 align-items-center">
+                  <li className="d-flex p-3 align-items-center" 
+            ref={counterRef}
+                  
+                  >
                     <div className="me-3">
                       <img src="/icons/dw-i-1.svg" alt="icon" />
                     </div>
                     <div>
-                      <h4 className="mb-0">250+</h4>
+                      <h4 className="mb-0">{count}+</h4>
                       <span>Happy Customer</span>
                     </div>
                   </li>
-                  <li className="pe-4 d-flex p-3 align-items-center">
+                  <li className="pe-4 d-flex p-3 align-items-center"
+                  
+            ref={counterRef}
+                  
+                  >
                     <div className="me-3">
                       <img
                         src="/icons/dw-i-2.svg"
@@ -73,11 +173,14 @@ export default function DigiWhyChoose() {
                       />
                     </div>
                     <div>
-                      <h4 className="mb-0">540+</h4>
+                      <h4 className="mb-0">{count1}+</h4>
                       <span>Succesfull Project</span>
                     </div>
                   </li>
-                  <li className="pe-4 d-flex p-3 align-items-center">
+                  <li className="pe-4 d-flex p-3 align-items-center" 
+            ref={counterRef}
+                  
+                  >
                     <div className="me-3">
                       <img
                         src="/icons/dw-i-3.svg"
@@ -86,11 +189,14 @@ export default function DigiWhyChoose() {
                       />
                     </div>
                     <div>
-                      <h4 className="mb-0">80+</h4>
+                      <h4 className="mb-0">{count2}+</h4>
                       <span> Team Member</span>
                     </div>
                   </li>
-                  <li className="pe-4 d-flex p-3 align-items-center">
+                  <li className="pe-4 d-flex p-3 align-items-center"   
+            ref={counterRef}
+                  
+                  >
                     <div className="me-3">
                       <img
                         src="/icons/dw-i-4.svg"
@@ -99,7 +205,7 @@ export default function DigiWhyChoose() {
                       />
                     </div>
                     <div>
-                      <h4 className="mb-0">99%</h4>
+                      <h4 className="mb-0">{count}%</h4>
                       <span>Customer Satisfaction</span>
                     </div>
                   </li>

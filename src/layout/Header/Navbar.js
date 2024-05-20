@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import Link from "next/link";
 import { HiMenu, HiOutlineX } from "react-icons/hi";
+import mobileLogo from "../../../public/logo/innoura-logo.png"
 
 import OffCanvasMenu from "./OffCanvasMenu";
 import { navHomeOne } from "../../utils/data";
@@ -217,11 +218,11 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             >
               <Link href="/">
                 <div className="d-flex align-items-center mb-md-0 text-decoration-none">
-                  <Image
+                  <img
                     width={121}
                     height={36}
-                    src="/logo/innoura-logo.png"
-                    alt="logo"
+                    src={mobileLogo.src}
+                    alt="logtftgygo"
                     className="img-fluid ps-2"
                   />
                 </div>

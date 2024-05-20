@@ -8,8 +8,8 @@ const WhatContProfiling = () => {
   const [isOpen, setOpen] = useState(false);
   return (
     <section
-      className="hero-section ptb-120 text-white bg-gradient"
-      style={{ background: "url('/hero-dot-bg.png')no-repeat center right" }}
+      className="hero-section  text-white bg-gradient"
+      style={{ background: "url('/hero-dot-bg.png')no-repeat center right", padding:"0px 0px 60px 0px" }}
     >
       <ModalVideo
         channel="youtube"

@@ -6,7 +6,7 @@ import ModalVideo from "react-modal-video";
 export default function HeroFourteen() {
   const [isOpen, setOpen] = useState(false);
   return (
-    <section className="digi-hero ptb-120">
+    <section className="digi-hero " style={{paddingTop:"10px"}}>
       <ModalVideo
         channel="youtube"
         isOpen={isOpen}

@@ -17,8 +17,8 @@ const FeaturesContProfiling = () => {
   };
   return (
     <section
-      className="feature-section two-bg-dark-light ptb-120"
-      style={{ marginBottom: "110px" }}
+      className="feature-section two-bg-dark-light ptb-120 featuresbottomremove"
+      // style={{ marginBottom: "110px" }}
     >
       <div className="container">
         <div className="row align-items-center justify-content-between">
