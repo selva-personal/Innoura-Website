@@ -15,9 +15,9 @@ export default function BenifitsContProfiling() {
                 <p className="m-0 text-off-white">
                 Innoura&apos;s continuous profiling anticipates issues, optimizing applications for smoother performance and happier users, reducing costs.
                 </p>
-                <Link href="/">
+                <Link href="/contact-us">
                   <div className="game-btn-mdm mt-4 text-white">
-                    Explore More
+                Talk to an Expert
                   </div>
                 </Link>
               </div>
