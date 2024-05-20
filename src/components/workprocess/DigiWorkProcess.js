@@ -25,7 +25,7 @@ export default function DigiWorkProcess() {
               <Link href="/request-for-demo" >
                 <div className="btn rounded-pill bg-orange mt-3">
                   {" "}
-                  Request a Quoate
+                  Request a Quote
                 </div>
               </Link>
             </div>

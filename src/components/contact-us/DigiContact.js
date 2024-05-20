@@ -29,7 +29,7 @@ export default function DigiContact() {
                   <div className="bg-white contact-box">
                     <img src="/icons/c-i-2.svg" alt="icon" />
                     <h4 className="h5">Phone</h4>
-                    <p className="fw-bold">+914447835097</p>
+                    <p className="fw-bold">+91 444 783 5097</p>
                   </div>
                 </li>
               </ul>

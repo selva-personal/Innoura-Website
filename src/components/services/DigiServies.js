@@ -15,7 +15,7 @@ export default function DigiSerives() {
               </div>
               <h2>
 
-                <span className="text-orange"> Services</span>
+                <span className="" style={{color:"#2465ff"}}> Services</span>
                 {" "}We offer
               </h2>
             </div>
