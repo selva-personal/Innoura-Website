@@ -251,7 +251,8 @@ const footerPages = [
         <FaLocationDot />
       </span>
     ),
-    title: "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+    title:
+      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
 
     href: "/contact-us",
   },
@@ -265,16 +266,14 @@ const footerPages = [
     href: "/contact-us",
   },
   {
-    title:" ",
+    title: " ",
     href: "/contact-us",
   },
- 
-  
 ];
 const footerTemplate = [
   {
     image: (
-    <div className="container">
+      <div className="container">
         <img
           src="map/innouramap.png"
           width="222px"
@@ -282,47 +281,50 @@ const footerTemplate = [
           alt="innouramap"
           style={{ position: "relative", bottom: "80px", maxWidth: "350px" }}
         />
-        <div 
-        // style={{position:"fixed", marginBottom:"30px"}} 
-        >
-
         <div
-          style={{
-            marginLeft: "147px",
-            position: "absolute",
-            // top: "28px",
-            fontSize: "12px",
-            marginTop:"-200px"
-          }}
+        // style={{position:"fixed", marginBottom:"30px"}}
         >
-          <Tooltip title="INDIA">
-            <span style={{ color: "red" }}>
-              {" "}
-              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
-            </span>
-          </Tooltip>
-        </div>
+          <div
+            style={{
+              marginLeft: "147px",
+              position: "absolute",
+              // top: "28px",
+              fontSize: "12px",
+              marginTop: "-200px",
+            }}
+          >
+            <Tooltip title="INDIA">
+              <span style={{ color: "red" }}>
+                {" "}
+                <Circle
+                  textColor={"text"}
+                  className="btn btn-secondary"
+                ></Circle>
+              </span>
+            </Tooltip>
+          </div>
 
-        <div
-          style={{
-            marginLeft: "161px",
-            position: "absolute",
-            // top: "33px",
-            fontSize: "12px",
-            marginTop:"-190px"
-
-          }}
-        >
-          <Tooltip title="SINGAPORE">
-            <span style={{ color: "red" }}>
-              {" "}
-              <Circle textColor={"text"} className="btn btn-secondary"></Circle>
-            </span>
-          </Tooltip>
+          <div
+            style={{
+              marginLeft: "161px",
+              position: "absolute",
+              // top: "33px",
+              fontSize: "12px",
+              marginTop: "-190px",
+            }}
+          >
+            <Tooltip title="SINGAPORE">
+              <span style={{ color: "red" }}>
+                {" "}
+                <Circle
+                  textColor={"text"}
+                  className="btn btn-secondary"
+                ></Circle>
+              </span>
+            </Tooltip>
+          </div>
         </div>
-        </div>
-   
-  </div>
+      </div>
     ),
 
     href: "",
@@ -372,7 +374,6 @@ const navHomeOne = [
     info: " App and Software Landing",
     href: "continuous-profiling",
   },
- 
 ];
 
 const navHomeTwo = [
@@ -926,7 +927,9 @@ const ourTeam = [
   {
     name: "Riaz Ebrahim Mohamed",
     title: "Cyber Security Expert",
-    image: "/coreteam/coreteam.jpg",
+    // image: "/coreteam/coreteam.jpg",
+    image: "/team/team-2.jpg",
+    
   },
   {
     name: "Thiru Kumaran",
@@ -962,211 +965,234 @@ export const service_list = [
     title: "Performance Engineering",
     description:
       "Performance engineering encompasses the systematic design, development, and optimization of systems to ensure they meet desired performance standards. It involves analyzing, optimizing, and testing to enhance efficiency, reliability, and scalability.",
-    feature_title:"Key System Performance Attributes",
-    feature_content:"Maximizing System Performance and Resilience, Seamlessly Adapting to Growing Demands from Planning to Execution",
-    type_header:"Testing strategies for high-traffic system loads",
-      types: [
+    feature_title: "Key System Performance Attributes",
+    feature_content:
+      "Maximizing System Performance and Resilience, Seamlessly Adapting to Growing Demands from Planning to Execution",
+    type_header: "Testing strategies for high-traffic system loads",
+    types: [
       {
         name: "Capacity Planning",
-        description: "Evaluating infrastructure needs based on projected traffic patterns.",
-        image:"/service/capacity-planninf-features.png"
+        description:
+          "Evaluating infrastructure needs based on projected traffic patterns.",
+        image: "/service/capacity-planninf-features.png",
       },
       {
         name: "Load Testing",
-        description: "Simulating real-world loads to test systems under high traffic.",
-        image:"/service/load-test-features.svg"
+        description:
+          "Simulating real-world loads to test systems under high traffic.",
+        image: "/service/load-test-features.svg",
       },
       {
         name: "Performance Monitoring",
-        description: "Ongoing analysis of system performance to ensure optimal operation.",
-        image:"/service/performance-monitoring-features.png"
+        description:
+          "Ongoing analysis of system performance to ensure optimal operation.",
+        image: "/service/performance-monitoring-features.png",
       },
       {
         name: "Performance optimization",
-        description: "Optimizing systems to boost speed, efficiency, performance, and overall effectiveness.",
-        image:"/service/performance-optimization-features.png"
+        description:
+          "Optimizing systems to boost speed, efficiency, performance, and overall effectiveness.",
+        image: "/service/performance-optimization-features.png",
       },
       {
         name: "Scalability Solutions",
-        description: "Designing systems to scale seamlessly with increased demand.",
-        image:"/service/scalability-solutions-features.png"
+        description:
+          "Designing systems to scale seamlessly with increased demand.",
+        image: "/service/scalability-solutions-features.png",
       },
     ],
-    features:[
-     
+    features: [
       {
         name: "High Processing Speed",
         description: "System processes tasks or transactions at a faster rate.",
-        icon:<FcPositiveDynamic size={"30"}/>,
+        icon: <FcPositiveDynamic size={"30"} />,
       },
       {
         name: "Zero Failure Frequency",
-        icon:<FcBullish size={"30"}/>,
-         description: "Rate of occurrence for system errors or failures are low.",
+        icon: <FcBullish size={"30"} />,
+        description:
+          "Rate of occurrence for system errors or failures are low.",
       },
       {
         name: "Efficient Resource Use",
-        icon:<FcComboChart size={"30"}/>,
-        description: "Optimal utilization of system resources like CPU and memory.",
+        icon: <FcComboChart size={"30"} />,
+        description:
+          "Optimal utilization of system resources like CPU and memory.",
       },
       {
-        icon:<FcSalesPerformance size={"30"} color={"#fff"}/>,
+        icon: <FcSalesPerformance size={"30"} color={"#fff"} />,
         name: "Elevated Workload Handling",
-        description: "System's capability to manage varying workloads effectively.",
+        description:
+          "System's capability to manage varying workloads effectively.",
       },
-    ]
+    ],
   },
   {
     title: "Performance Testing",
-    type_header:"Testing key service types for system performance",
-    feature_title:"Key System Performance Attributes",
-    feature_content:"Discovering System Performance through Stress, Volume, Spike, Endurance, and Component-Level Testing to Reveal Strengths and Weaknesses.",
-      types: [
-        {
-          name: "Stress testing",
-          description: "Stress testing involves testing the system's performance beyond its capacity to determine its breaking point and identify any potential failures.",
-        },
-        {
-          name: "Volume Testing",
-          description: "Volume testing involves testing the system's performance with a large volume of data to determine its capacity and identify any performance issues related to data handling.",
-        },
-        {
-          name: "Spike Testing",
-          description: "Spike testing involves testing the system's performance under a sudden and extreme workload to determine its ability to handle unexpected spikes in user traffic.",
-        },
-        
-        {
-          name: "Endurance testing",
-          description: "Endurance testing involves testing the system's performance over an extended period to determine its stability and identify any performance degradation over time.",
-        },
-        
-        {
-          name: "Component testing",
-          description: "Testing individual system components, like databases or APIs, ensures optimal performance by identifying and addressing any issues at the component level.",
-        },
-        
-      ],
-      features:[
-     
-        {
-          name: "Optimal Performance Assurance",
-          icon:<FcPositiveDynamic size="30"/>,
-          description: "Performance Validation maintains high performance standards through rigorous testing.",
-        },
-        {
-          name: "Precise Weakness Identification",
-          icon:<FcBullish size="30"/>,
-          description: "Stability Verification pinpoints weaknesses with remarkable precision and accuracy.",
-        },
-        {
-          name: "Sudden Surge Testing Precision",
-        icon:<FcComboChart size="30"/>,
-        description: "Response Evaluation effectively tests sudden surges with precision.",
-        },
-        {
-          icon:<FcSalesPerformance size="30"/>,
-          name: "Concurrent Handling Assurance",
-          description: "High Parallel Operation Analysis ensures effective concurrent handling.",
-        },
-      ]
+    type_header: "Testing key service types for system performance",
+    feature_title: "Key System Performance Attributes",
+    feature_content:
+      "Discovering System Performance through Stress, Volume, Spike, Endurance, and Component-Level Testing to Reveal Strengths and Weaknesses.",
+    types: [
+      {
+        name: "Stress testing",
+        description:
+          "Stress testing involves testing the system's performance beyond its capacity to determine its breaking point and identify any potential failures.",
+      },
+      {
+        name: "Volume Testing",
+        description:
+          "Volume testing involves testing the system's performance with a large volume of data to determine its capacity and identify any performance issues related to data handling.",
+      },
+      {
+        name: "Spike Testing",
+        description:
+          "Spike testing involves testing the system's performance under a sudden and extreme workload to determine its ability to handle unexpected spikes in user traffic.",
+      },
+
+      {
+        name: "Endurance testing",
+        description:
+          "Endurance testing involves testing the system's performance over an extended period to determine its stability and identify any performance degradation over time.",
+      },
+
+      {
+        name: "Component testing",
+        description:
+          "Testing individual system components, like databases or APIs, ensures optimal performance by identifying and addressing any issues at the component level.",
+      },
+    ],
+    features: [
+      {
+        name: "Optimal Performance Assurance",
+        icon: <FcPositiveDynamic size="30" />,
+        description:
+          "Performance Validation maintains high performance standards through rigorous testing.",
+      },
+      {
+        name: "Precise Weakness Identification",
+        icon: <FcBullish size="30" />,
+        description:
+          "Stability Verification pinpoints weaknesses with remarkable precision and accuracy.",
+      },
+      {
+        name: "Sudden Surge Testing Precision",
+        icon: <FcComboChart size="30" />,
+        description:
+          "Response Evaluation effectively tests sudden surges with precision.",
+      },
+      {
+        icon: <FcSalesPerformance size="30" />,
+        name: "Concurrent Handling Assurance",
+        description:
+          "High Parallel Operation Analysis ensures effective concurrent handling.",
+      },
+    ],
   },
   {
     title: "Chaos Engineering",
-    feature_title:"Key System Performance Attributes",
-    type_header:"Top Strategies for Evaluating System Resilience",
-    feature_content:"Elevate system resilience testing, maximize automated testing, optimize chaos experiments, minimize risks.",
-      types: [
-        {
-          name: "Fault Injection Testing",
-          description: "Injecting faults, errors, or failures into a system assesses its resilience, uncovering weaknesses and informing potential areas for improvement and strengthening.",
-        },
-        {
-          name: "Resource Exhaustion Testing",
-          description: "Evaluating system resilience by intentionally depleting critical resources, such as CPU, memory, or disk space, to identify potential failure points.",
-        },
-        {
-          name: "Resilience Consulting",
-          description: "Evaluating how well a system can handle disruptions in the underlying infrastructure, including cloud services, servers, and data storage.",
-        },
-        
-      
-      ],
-      features:[
-     
-        {
-          name: "Boosted Resilience Assessment",
-          icon:<FcPositiveDynamic size="30"/>,
-          description: "Strengthen system with injection tests for enhanced performance.",
-        },
-        {
-          name: "Optimize Automated Testing Efficiency",
-          icon:<FcBullish size="30"/>,
-          description: "Optimize chaos experiments with automated testing tools.",
-        },
-        {
-          name: "Elevated Controlled Environment",
-        icon:<FcComboChart size="30"/>,
-        description: "Minimize risks by testing in an advanced controlled environment.",
-        },
-        {
-        icon:<FcSalesPerformance size="30"/>,
+    feature_title: "Key System Performance Attributes",
+    type_header: "Top Strategies for Evaluating System Resilience",
+    feature_content:
+      "Elevate system resilience testing, maximize automated testing, optimize chaos experiments, minimize risks.",
+    types: [
+      {
+        name: "Fault Injection Testing",
+        description:
+          "Injecting faults, errors, or failures into a system assesses its resilience, uncovering weaknesses and informing potential areas for improvement and strengthening.",
+      },
+      {
+        name: "Resource Exhaustion Testing",
+        description:
+          "Evaluating system resilience by intentionally depleting critical resources, such as CPU, memory, or disk space, to identify potential failure points.",
+      },
+      {
+        name: "Resilience Consulting",
+        description:
+          "Evaluating how well a system can handle disruptions in the underlying infrastructure, including cloud services, servers, and data storage.",
+      },
+    ],
+    features: [
+      {
+        name: "Boosted Resilience Assessment",
+        icon: <FcPositiveDynamic size="30" />,
+        description:
+          "Strengthen system with injection tests for enhanced performance.",
+      },
+      {
+        name: "Optimize Automated Testing Efficiency",
+        icon: <FcBullish size="30" />,
+        description: "Optimize chaos experiments with automated testing tools.",
+      },
+      {
+        name: "Elevated Controlled Environment",
+        icon: <FcComboChart size="30" />,
+        description:
+          "Minimize risks by testing in an advanced controlled environment.",
+      },
+      {
+        icon: <FcSalesPerformance size="30" />,
         name: "Advanced Failure Response Analysis",
-          description: "Analyze responses to failures for peak resilience improvement.",
-        },
-      ]
+        description:
+          "Analyze responses to failures for peak resilience improvement.",
+      },
+    ],
   },
   {
     title: "Cyber Security",
-    
-    feature_title:"Key System Performance Attributes",
-    type_header:"Top Services for Strengthening Cyber Defenses",
-    feature_content:"Elevate security, maximize penetration testing, optimize cyber-attack simulations, enhance incident response, advance compliance audits.",
-      types: [
-        {
-          name: "Vulnerability Assessment",
-          description: "Identifying security weaknesses in your system",
-        },
-        {
-          name: "Penetration Testing",
-          description: "Simulating cyber-attacks to test defences.",
-        },
-        {
-          name: "Incident Response Planning",
-          description: "Developing plans to counter cyber threats.",
-        },
-        {
-          name: "Compliance Audits",
-          description: "Ensuring adherence to relevant cybersecurity standards and regulations.",
-        },
-        
-        {
-          name: "Security Awareness",
-          description: "Educating staff on cyber security best practices.",
-        },
-      ],
-      features:[
-     
-        {
-          name: "High Vulnerability Assessment",
-          icon:<FcPositiveDynamic size="30"/>,
-          description: "Elevated identification of security weaknesses in your system.",
-        },
-        {
-          name: "Optimize Penetration Testing Efficiency",
-          icon:<FcBullish size="30"/>,
-          description: "Optimize cyber-attack simulations to test defenses.",
-        },
-        {
-          name: "Superior Incident Response Planning",
-          icon:<FcComboChart size="30"/>,
-          description: "Enhance strategies for responding to cyber threats.",
-        },
-        {
-          name: "Advanced Compliance Audits",
-          icon:<FcSalesPerformance size="30"/>,
-          description: "Boost cybersecurity standards and regulations compliance.",
-        },
-      ]
+
+    feature_title: "Key System Performance Attributes",
+    type_header: "Top Services for Strengthening Cyber Defenses",
+    feature_content:
+      "Elevate security, maximize penetration testing, optimize cyber-attack simulations, enhance incident response, advance compliance audits.",
+    types: [
+      {
+        name: "Vulnerability Assessment",
+        description: "Identifying security weaknesses in your system",
+      },
+      {
+        name: "Penetration Testing",
+        description: "Simulating cyber-attacks to test defences.",
+      },
+      {
+        name: "Incident Response Planning",
+        description: "Developing plans to counter cyber threats.",
+      },
+      {
+        name: "Compliance Audits",
+        description:
+          "Ensuring adherence to relevant cybersecurity standards and regulations.",
+      },
+
+      {
+        name: "Security Awareness",
+        description: "Educating staff on cyber security best practices.",
+      },
+    ],
+    features: [
+      {
+        name: "High Vulnerability Assessment",
+        icon: <FcPositiveDynamic size="30" />,
+        description:
+          "Elevated identification of security weaknesses in your system.",
+      },
+      {
+        name: "Optimize Penetration Testing Efficiency",
+        icon: <FcBullish size="30" />,
+        description: "Optimize cyber-attack simulations to test defenses.",
+      },
+      {
+        name: "Superior Incident Response Planning",
+        icon: <FcComboChart size="30" />,
+        description: "Enhance strategies for responding to cyber threats.",
+      },
+      {
+        name: "Advanced Compliance Audits",
+        icon: <FcSalesPerformance size="30" />,
+        description:
+          "Boost cybersecurity standards and regulations compliance.",
+      },
+    ],
   },
 ];
 
@@ -1175,7 +1201,8 @@ export const service_faq = [
     key: "Performance Engineering",
     questions: [
       {
-        question: "Why is performance engineering important for software development?",
+        question:
+          "Why is performance engineering important for software development?",
         answer:
           "Performance engineering is crucial because it helps identify and address performance issues early in the development cycle, ensuring that applications meet user expectations for speed, reliability, and scalability.",
       },
@@ -1212,14 +1239,12 @@ export const service_faq = [
           "The main types of performance testing include load testing, stress testing, scalability testing, endurance testing, and spike testing, each focusing on different aspects of system performance under various conditions.",
       },
       {
-        question:
-          "When should performance testing be conducted?",
+        question: "When should performance testing be conducted?",
         answer:
           "Performance testing should be conducted throughout the software development lifecycle, from early stages to production, to proactively identify and address performance bottlenecks and ensure optimal system performance.",
       },
       {
-        question:
-          "What tools are used for performance testing?",
+        question: "What tools are used for performance testing?",
         answer:
           "There are various performance testing tools available, such as JMeter, LoadRunner, Gatling, and Apache Benchmark, each offering features for simulating different types of workloads, analyzing performance metrics, and identifying performance issues.",
       },
@@ -1239,14 +1264,12 @@ export const service_faq = [
           "Chaos engineering involves deliberately injecting faults or disturbances into systems in a controlled manner to observe how they respond and identify weaknesses that could lead to failures.",
       },
       {
-        question:
-          "What are the benefits of chaos engineering?",
+        question: "What are the benefits of chaos engineering?",
         answer:
           "Chaos engineering helps organizations build more robust and reliable systems, improve incident response capabilities, and enhance customer satisfaction by reducing downtime and mitigating the impact of failures.",
       },
       {
-        question:
-          "When should chaos engineering be implemented?",
+        question: "When should chaos engineering be implemented?",
         answer:
           "Chaos engineering should be implemented continuously throughout the software development lifecycle to proactively identify and address weaknesses in systems and ensure they can withstand unexpected challenges.",
       },
@@ -1272,8 +1295,7 @@ export const service_faq = [
           "Individuals and organizations can improve cybersecurity by implementing strong passwords, using multi-factor authentication, keeping software updated, educating users about cyber risks, and implementing security measures such as firewalls and antivirus software.",
       },
       {
-        question:
-          "What are the consequences of a cyber breach?",
+        question: "What are the consequences of a cyber breach?",
         answer:
           "The consequences of a cyber breach can include financial losses, damage to reputation, legal and regulatory penalties, disruption of operations, loss of customer trust, and potential data breaches leading to identity theft or fraud.",
       },
@@ -1284,12 +1306,14 @@ export const service_faq = [
 
 export const faqQuestions = [
   {
-    question: "What services do you offer for improving software performance and user experience?",
+    question:
+      "What services do you offer for improving software performance and user experience?",
     answer:
       "We offer services such as predictive performance modeling, architecture evaluation, production performance assessment, and enterprise performance process assessment.",
   },
   {
-    question: "How do I know if my business could benefit from your performance engineering services?",
+    question:
+      "How do I know if my business could benefit from your performance engineering services?",
     answer:
       " If your business is experiencing challenges with identifying performance bottlenecks or ensuring scalability, our performance engineering services could be beneficial for you.",
   },
@@ -1325,8 +1349,6 @@ const blogFeatureData = [
       "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
     type: "Design",
 
-  
-
     header:
       "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
@@ -1345,7 +1367,6 @@ const blogFeatureData = [
       "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
     type: "Customer",
 
-    
     header:
       "GC is crucial for memory management. Log analysis boosts performance.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
@@ -1358,15 +1379,11 @@ const blogFeatureData = [
     path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
 
     readingTime: "3mins",
-   
   },
   {
     image:
       "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
     type: "Development",
-
-
-    
 
     header:
       "Maximizing Software Performance with Datadog's Continuous Profiling",
@@ -1380,7 +1397,6 @@ const blogFeatureData = [
     path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
     readingTime: "3mins",
-
   },
   {
     image:
@@ -1389,9 +1405,7 @@ const blogFeatureData = [
 
     header:
       "Evaluating Software Health: The Role of Performance Testing Techniques",
-    
 
-   
     info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
 
     profilePic: "/testimonial/4.jpg",
@@ -1402,7 +1416,6 @@ const blogFeatureData = [
     path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
     readingTime: "4mins",
-  
   },
   {
     image:
@@ -1411,9 +1424,7 @@ const blogFeatureData = [
 
     header:
       "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
-   
 
-    
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
     profilePic: "/testimonial/5.jpg",
@@ -1424,7 +1435,97 @@ const blogFeatureData = [
     path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
     readingTime: "2mins",
-  
+  },
+];
+const blogFeatureData1 = [
+  {
+    image: "/java-profiler/blog-1.jpg",
+    type: "Design",
+
+    header:
+      "In software gayu HIII, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
+    info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
+
+    profilePic: "/testimonial/6.jpg",
+    author: "Rasiga Elagovan",
+    data: "March 20, 2024",
+    class: "bg-warning-soft",
+
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+
+    readingTime: "2mins",
+  },
+  {
+    image: "/java-profiler/blog-2.jpg",
+    type: "Customer",
+
+    header:
+      "GC is crucial for memory management. Log analysis boosts performance.",
+    info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
+
+    profilePic: "/testimonial/1.jpg",
+    author: "Rasiga Elagovan",
+    data: "March 24, 2024",
+    class: "bg-primary-soft",
+
+    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
+
+    readingTime: "3mins",
+  },
+  {
+    image: "/java-profiler/blog-3.jpg",
+    type: "Development",
+
+    header:
+      "Maximizing Software Performance with Datadog's Continuous Profiling",
+    info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
+
+    profilePic: "/testimonial/3.jpg",
+    author: "Rasiga Elagovan",
+    data: "March 29, 2024",
+    class: "bg-danger-soft",
+
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+
+    readingTime: "3mins",
+  },
+  {
+    image:
+      "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
+    type: "Marketing",
+
+    header:
+      "Evaluating Software Health: The Role of Performance Testing Techniques",
+
+    info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
+
+    profilePic: "/testimonial/4.jpg",
+    author: "Rasiga Elagovan",
+    data: "April 1, 2024",
+    class: "bg-primary-soft",
+
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+
+    readingTime: "4mins",
+  },
+  {
+    image:
+      "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
+    type: "UI/UX",
+
+    header:
+      "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
+
+    info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
+
+    profilePic: "/testimonial/5.jpg",
+    author: "Rasiga Elagovan",
+    data: "April 5, 2024",
+    class: "bg-warning-soft",
+
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+
+    readingTime: "2mins",
   },
 ];
 
@@ -2218,4 +2319,5 @@ export {
   brandName,
   insuranceBrands,
   insuranceGallery,
+  blogFeatureData1,
 };

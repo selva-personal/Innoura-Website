@@ -3,7 +3,7 @@ import { FaRegCheckCircle } from 'react-icons/fa';
 
 const CtaSubscribe = () => {
   return (
-    <>
+    
       <section className='cta-subscribe bg-dark ptb-120 position-relative overflow-hidden'>
         <div className='container'>
           <div className='row justify-content-center'>
@@ -75,7 +75,7 @@ const CtaSubscribe = () => {
           <div className='bg-circle rounded-circle circle-shape-1 position-absolute bg-warning right-5'></div>
         </div>
       </section>
-    </>
+ 
   );
 };
 

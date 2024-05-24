@@ -42,11 +42,8 @@ export default function DigiContact() {
           ? ""
           : "Email is not valid";
         break;
-      case "phone_number":
-        tempErrors.phone_number = value ? "" : "Phone Number is required";
-        break;
-      case "message":
-        tempErrors.message = value ? "" : "Message is required";
+      case "subject":
+        tempErrors.subject = value ? "" : "Subject is required";
         break;
       default:
         break;
@@ -62,10 +59,7 @@ export default function DigiContact() {
     tempErrors.email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)
       ? ""
       : "Email is not valid";
-    tempErrors.phone_number = formData.phone_number
-      ? ""
-      : "Phone Number is required";
-    tempErrors.message = formData.message ? "" : "Message is required";
+    tempErrors.subject = formData.subject ? "" : "Subject is required";
     setErrors(tempErrors);
     return Object.values(tempErrors).every((x) => x === "");
   };
@@ -206,11 +200,6 @@ export default function DigiContact() {
                         value={formData.phone_number}
                         onChange={handleChange}
                       />
-                      {errors.phone_number && (
-                        <span className="text-danger">
-                          {errors.phone_number}
-                        </span>
-                      )}
                     </div>
                   </div>
                   <div className="col-lg-6">
@@ -223,6 +212,9 @@ export default function DigiContact() {
                         value={formData.subject}
                         onChange={handleChange}
                       />
+                      {errors.subject && (
+                        <span className="text-danger">{errors.subject}</span>
+                      )}
                     </div>
                   </div>
                   <div className="col-lg-6">
@@ -246,9 +238,6 @@ export default function DigiContact() {
                       value={formData.message}
                       onChange={handleChange}
                     ></textarea>
-                    {errors.message && (
-                      <span className="text-danger">{errors.message}</span>
-                    )}
                   </div>
                   <div className="col-3">
                     <button
