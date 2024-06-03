@@ -99,7 +99,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                           <div >
                             <div className="text-decoration-none">
                               {" "}
-                              <div style={{ display: "flex", gap: "5px" }}>
+                              <div style={{ display: "flex", gap: "5px", lineHeight:"25px", marginBottom:"10px" }}>
                                 <div className="">{page.icon}</div>
                                 <div className="">{page.title}</div>
                               </div>

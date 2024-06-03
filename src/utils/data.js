@@ -252,7 +252,7 @@ const footerPages = [
       </span>
     ),
     title:
-      "Tek Tower, No.11, Ground Floor, Rajiv Gandhi Salai (OMR),Thoraipakkam, Chennai - 600097 ",
+      "Tek Tower, No.11 Ground Floor, Rajiv Gandhi Salai (OMR), Thoraipakkam, Chennai - 600097 ",
 
     href: "/contact-us",
   },

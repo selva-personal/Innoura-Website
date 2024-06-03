@@ -11,7 +11,7 @@ const SlptFeatureSecond = () => {
       <section className="feature-section ptb-120">
         <div className="container">
           <div className="row justify-content-center">
-            <div className="col-lg-6 col-md-12" style={{marginBottom:"30px"}}>
+            <div className="col-lg-9 col-md-12" style={{marginBottom:"30px"}}>
 
                 
               {/* <SectionTitle
@@ -39,7 +39,7 @@ const SlptFeatureSecond = () => {
                 </div>
                   <h3 className="h5">Mirror Test</h3>
                   <p className="mb-0">
-                  Compares application builds, evaluating performance metrics to detect differences between target and baseline versions
+                  Compares application builds, evaluating performance metrics to detect differences between target and baseline versions.
                   </p>
                 </div>
 
@@ -61,7 +61,7 @@ const SlptFeatureSecond = () => {
                
                   <h3 className="h5">APM Integration and Server-side Metrics</h3>
                   <p className="mb-0">
-                  Allows real-time monitoring and observation of application data metrics
+                  Allows real-time monitoring and observation of application data metrics.
                   </p>
                 </div>
               </div>
@@ -80,7 +80,7 @@ const SlptFeatureSecond = () => {
                  
                   <h3 className="h5">Test Environment Integration</h3>
                   <p className="mb-0">
-                  Instant creation of test environments, eliminating user effort and enabling testing with provided application data
+                  Instant creation of test environments, eliminating user effort and enabling testing with provided application data.
                   </p>
                 </div>
 
@@ -103,7 +103,7 @@ const SlptFeatureSecond = () => {
                 </div>
                   <h3 className="h5">Test Script Generation via Postman</h3>
                   <p className="mb-0">
-                  Converts Postman collections into JMX scripts for use with SLPT
+                  Converts Postman collections into JMX scripts for use with SLPT.
                   </p>
                 </div>
 
@@ -124,7 +124,7 @@ const SlptFeatureSecond = () => {
                 </div>
                   <h3 className="h5">On-Demand Profiling Integration</h3>
                   <p className="mb-0">
-                  SLPT triggers On-Demand Profiling for CPU, Memory, and Thread issues
+                  SLPT triggers On-Demand Profiling for CPU, Memory, and Thread issues.
                   </p>
                 </div>
 

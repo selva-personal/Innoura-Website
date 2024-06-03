@@ -113,7 +113,7 @@ const Matrix = ({ hasBg }) => {
             <div className="col-md-3 " ref={counterRef} >
               <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
                 <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4">{count}+</h3>
+                  <h3 className="display-5 fw-medium mb-4" style={{color:"#69AA9D"}}>{count}+</h3>
                   <h2 className="h5">Completed Projects</h2>
                   <p className="mb-0">
                     Rapidiously embrace distinctive best practices after B2B
@@ -125,11 +125,11 @@ const Matrix = ({ hasBg }) => {
             <div className="col-md-3 " ref={counterRef}>
               <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
                 <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4">{count1}k</h3>
+                  <h3 className="display-5 fw-medium mb-4" style={{color:"#E96A3E"}}>{count1}k</h3>
                   <h2 className="h5">Happy Client</h2>
                   <p className="mb-0">
                     Energistically impact synergistic convergence for
-                    leadership..
+                    leadership.
                   </p>
                 </div>
               </div>
@@ -137,7 +137,7 @@ const Matrix = ({ hasBg }) => {
             <div className="col-md-3 " ref={counterRef}>
               <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
                 <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4">{count2}%</h3>
+                  <h3 className="display-5 fw-medium mb-4" style={{color:"#0B91F4"}}>{count2}%</h3>
                   <h2 className="h5">24/7 Support</h2>
                   <p className="mb-0">
                     Synergistically revolutionize leadership whereas platform.{" "}
@@ -148,7 +148,7 @@ const Matrix = ({ hasBg }) => {
             <div className="col-md-3 " ref={counterRef}>
               <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
                 <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4">{count3}%</h3>
+                  <h3 className="display-5 fw-medium mb-4" style={{color:"#782CEC"}}>{count3}%</h3>
                   <h2 className="h5">24/7 Support</h2>
                   <p className="mb-0">
                     Synergistically revolutionize leadership whereas platform.{" "}
