@@ -35,7 +35,7 @@ const TabOne = ({ setService, service }) => {
               <li className="nav-item">
                 <Link href="#!">
                   <div
-                    className="nav-link active"
+                    className="nav-link active "
                     to="#tab-1"
                     data-bs-toggle="tab"
                     data-bs-target="#tab-1"
@@ -57,6 +57,7 @@ const TabOne = ({ setService, service }) => {
                         service === "Performance Engineering"
                           ? "2px solid hsla(0, 0%, 85%, .2)"
                           : "#175cff",
+                          
                     }}
                   >
                     Performance Engineering

@@ -43,13 +43,13 @@ export default function DigiBlog() {
                   </div>
                   <div className="mt-4 digi-blog-info">
                     <span className="fs-sm text-muted fw-normal">
-                      <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2022
+                      <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2024
                     </span>
                     <h4>
                     Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing 
                     </h4>
                     <p>
-                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance .
+                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
                     </p>
                     <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing" >
                       <div
