@@ -242,7 +242,9 @@ const footerPages = [
         <FaLocationDot />
       </span>
     ),
-    title: "3 Shenton Way, #09-07 Shenton House, Singapore 068805 ",
+    title: "3 Shenton Way,  ",
+    title2:" #09-07 Shenton House,",
+    title3:"Singapore - 068805",
     href: "/contact-us",
   },
   {
