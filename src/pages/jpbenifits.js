@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 import {FaListUl,FaCloud,FaDatabase,FaUserLock,FaServer,FaShieldAlt, FaAngleRight} from 'react-icons/fa'
 
-export const JpBenifits = () => {
+const JpBenifits = () => {
   return (
     <section className="cyber-features pt-100 bg-light">
       <div className="container">
@@ -139,3 +139,5 @@ export const JpBenifits = () => {
     </section>
   )
 }
+
+export default JpBenifits;

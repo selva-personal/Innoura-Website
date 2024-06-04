@@ -101,7 +101,13 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                               {" "}
                               <div style={{ display: "flex", gap: "5px", lineHeight:"25px", marginBottom:"10px" }}>
                                 <div className="">{page.icon}</div>
-                                <div className="">{page.title}</div>
+                                <div className="" style={{display:"flex", flexDirection:"column"}}>
+                                  
+                                  {page.title}
+                                  {page.title2}<br></br>
+                                  {page.title3}
+
+                                  </div>
                               </div>
                             </div>
                           </div>
