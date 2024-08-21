@@ -98,14 +98,11 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                     AI-Powered Early and Continuous Testing
                   </h3>
                   <p>
-                    Integrate AI-driven testing tools that can identify and
-                    resolve issues in the early stages of the software
-                    development lifecycle, reducing the need for expensive fixes
-                    later. Implement continuous testing practices powered by AI
-                    to ensure ongoing quality and reliability of software
-                    products. Use AI to predict potential issues before they
-                    arise, allowing for proactive rather than reactive quality
-                    assurance, which saves costs.
+                    Use AI-driven testing to identify and resolve early issues,
+                    reducing expensive fixes. Implement continuous AI-powered
+                    testing for consistent quality and reliability. Predict
+                    issues proactively with AI, enabling cost-saving, proactive
+                    quality assurance.
                   </p>
                 </div>
               </li>
@@ -136,12 +133,11 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <div className="icon-content">
                   <h3 className="h5 mb-2">Customer-Centric Approach</h3>
                   <p>
-                    Partner closely with our clients to understand their unique
-                    challenges and provide AI-enhanced, cost-effective solutions
-                    that exceed their expectations. Offer comprehensive support
-                    and guidance throughout the software development process,
-                    utilizing AI to provide real-time insights and
-                    recommendations that improve efficiency and reduce costs.
+                    Partner with clients to understand challenges and provide
+                    AI-enhanced, cost-effective solutions. Offer support and
+                    guidance throughout development, using AI for real-time
+                    insights and recommendations to improve efficiency and
+                    reduce costs.
                   </p>
                 </div>
               </li>
@@ -187,15 +183,15 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
               <ul className="img-overlay-list list-unstyled position-absolute">
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <FaCheckCircle className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Create a Free Account</h6>
+                  <h6 className="mb-0">Foster Innovation Culture</h6>
                 </li>
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <FaCheckCircle className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Install Our Tracking Pixel</h6>
+                  <h6 className="mb-0">AI-driven Testing</h6>
                 </li>
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <FaCheckCircle className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Start Tracking your Website</h6>
+                  <h6 className="mb-0">Client-Centric Solutions</h6>
                 </li>
               </ul>
               <img
