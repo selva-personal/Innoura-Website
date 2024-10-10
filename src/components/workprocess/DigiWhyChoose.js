@@ -102,19 +102,19 @@ export default function DigiWhyChoose() {
             <div className="digi-why-left">
            
                    <img
-                    src="home-choose/choose.png"
+                    src="home-choose/work_with_us.jpg"
                     className="shadow img-fluid"
                     alt="shape"
                   />
               {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
               <ul className="list-unstyled d-none d-md-block">
               
-                <li>
-                <img
+                <li >
+                {/* <img
                     src="/home-choose/image.png" 
                     className="img-fluid"
                     alt="shape"
-                  />
+                  /> */}
                 </li>
                 <li>
                 <img
