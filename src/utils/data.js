@@ -360,11 +360,11 @@ const navHomeOne = [
     info: "It's for SaaS Software Company",
     href: "slpt-product",
   },
-  {
-    title: "Java Profiler (JP) : CPU/Memory/Thread",
-    info: " Modern Sass agency",
-    href: "java-profiler",
-  },
+  // {
+  //   title: "Java Profiler (JP) : CPU/Memory/Thread",
+  //   info: " Modern Sass agency",
+  //   href: "java-profiler",
+  // },
   {
     title: "Java Memory Optimizer (JMO)",
     info: "Web Software Company",

@@ -103,7 +103,7 @@ export default function DigiContact() {
   };
 
   return (
-    <section className="digi-contact pt-60 pb-120">
+    <section id="digi-contact"  className="digi-contact pt-60 pb-120 tracking-wider" >
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-6 col-md-12">
@@ -181,7 +181,7 @@ export default function DigiContact() {
                         type="text"
                         name="email"
                         className="form-control"
-                        placeholder="Email"
+                        placeholder="Email Address"
                         value={formData.email}
                         onChange={handleChange}
                       />
@@ -196,7 +196,7 @@ export default function DigiContact() {
                         type="text"
                         name="phone_number"
                         className="form-control"
-                        placeholder="Phone"
+                        placeholder="Phone Number"
                         value={formData.phone_number}
                         onChange={handleChange}
                       />
@@ -223,29 +223,31 @@ export default function DigiContact() {
                         type="text"
                         name="company"
                         className="form-control"
-                        placeholder="Company"
+                        placeholder="Company Name"
                         value={formData.company}
                         onChange={handleChange}
                       />
                     </div>
                   </div>
-                  <div className="col-12">
-                    <textarea
-                      rows="5"
-                      name="message"
-                      className="w-100 form-control"
-                      placeholder="Message.."
-                      value={formData.message}
-                      onChange={handleChange}
-                    ></textarea>
+                  <div className="col-lg-12">
+                    <div className="mb-3">
+                      <textarea
+                        name="message"
+                        rows="5"
+                        className="form-control"
+                        placeholder="Your Message"
+                        value={formData.message}
+                        onChange={handleChange}
+                      ></textarea>
+                    </div>
                   </div>
-                  <div className="col-3">
+                  <div className="col-lg-12">
                     <button
                       type="submit"
-                      className="mt-4 btn rounded-pill bg-orange"
+                      className="btn rounded-pill bg-orange text-black"
                       disabled={isSubmitting}
                     >
-                      {isSubmitting ? "Submitting..." : "Get in touch"}
+                      {isSubmitting ? "Submitting..." : "Send Message"}
                     </button>
                   </div>
                 </div>

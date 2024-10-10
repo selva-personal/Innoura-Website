@@ -27,7 +27,7 @@ Explore Innoura&apos;s continuous profiling solutions today and discover how you
           <div className="col-xl-6">
             <div className="mk-sass-dashboard mt-4 mt-xl-0">
               <img
-                src="/marketing/sass-dashboard.png"
+                src="/marketing/people-shaking-hands-meeting.jpeg"
                 alt="dashboard"
                 className="img-fluid"
               />

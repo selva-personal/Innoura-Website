@@ -146,7 +146,7 @@ export default function DigiWhyChoose() {
                 zero-defect systems, accelerate user experience, and streamline
                 time-to-market.
               </p>
-              <div>
+              {/* <div>
                 <ul className="list-unstyled mb-0 mt-5">
                   <li className="d-flex p-3 align-items-center" 
             ref={counterRef}
@@ -210,7 +210,7 @@ export default function DigiWhyChoose() {
                     </div>
                   </li>
                 </ul>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
