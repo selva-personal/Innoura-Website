@@ -6,6 +6,7 @@ import Link from "next/link";
 import SectionTitle from "../common/SectionTitle";
 // import { service_list } from "@utils/data";
 import { FaCheckCircle } from "react-icons/fa";
+import styles from "./style.module.css"
 
 const TabOne = ({ setService, service }) => {
   console.log(service, "Performance Engineering");
@@ -215,9 +216,9 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <img
-                        src="/screen/widget-11.png"
+                        src="/screen/performanceEngi.png"
                         alt="feature tab"
-                        className="img-fluid mt-4 mt-lg-0 mt-xl-0"
+                        className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
                       />
                     </div>
                   </div>
@@ -229,9 +230,9 @@ const TabOne = ({ setService, service }) => {
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <img
-                        src="/screen/widget-11.png"
+                        src="/screen/Performance1.png"
                         alt="feature tab"
-                        className="img-fluid mb-4 mb-lg-0 mb-xl-0"
+                        className={`img-fluid mb-4 mb-lg-0 mb-xl-0 ${styles.imgBorderRadius}`}
                       />
                     </div>
                     <div className="col-lg-5">
@@ -351,9 +352,9 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <img
-                        src="/screen/widget-11.png"
+                        src="/screen/chaosEngineering.png"
                         alt="feature tab"
-                        className="img-fluid mt-4 mt-lg-0 mt-xl-0"
+                        className={`img-fluid mt-4 mt-lg-0 mt-xl-0 ${styles.imgBorderRadius}`}
                       />
                     </div>
                   </div>
@@ -364,9 +365,9 @@ const TabOne = ({ setService, service }) => {
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <img
-                        src="/screen/widget-11.png"
+                        src="/screen/cyberSecurity.png"
                         alt="feature tab"
-                        className="img-fluid mb-4 mb-lg-0 mb-xl-0"
+                        className={`img-fluid mb-4 mb-lg-0 mb-xl-0 ${styles.imgBorderRadius}`}
                       />
                     </div>
                     <div className="col-lg-5">

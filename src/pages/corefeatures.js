@@ -29,7 +29,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
-                  src="/service/capacity-planninf-features.png"
+                  src="/service/capacity-planninf-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
@@ -37,18 +37,21 @@ const CoreFeatures = () => {
               <div className="feature-info-wrap">
                 <h3 className="h5">Capacity Planning</h3>
                 <p>
-                  Evaluating infrastructure needs based on<br></br> projected traffic
-                  patterns.{" "}
+                  Evaluating infrastructure needs based on<br></br> projected
+                  traffic patterns.{" "}
                 </p>
               </div>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
-            <div className="single-feature-promo  p-3 text-center mt-4"  style={{
+            <div
+              className="single-feature-promo  p-3 text-center mt-4"
+              style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
                 boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
-              }}>
+              }}
+            >
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
@@ -60,24 +63,25 @@ const CoreFeatures = () => {
               <div className="feature-info-wrap">
                 <h3 className="h5">Load Testing</h3>
                 <p>
-                  Simulating real-world loads to test systems<br></br> under high
-                  traffic.{" "}
+                  Simulating real-world loads to test systems<br></br> under
+                  high traffic.{" "}
                 </p>
               </div>
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
-            <div className="single-feature-promo  p-3 text-center mt-4"  
-             style={{
-              borderRadius: "6px",
-              backgroundColor: "#fff",
-              boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
-            }}
+            <div
+              className="single-feature-promo  p-3 text-center mt-4"
+              style={{
+                borderRadius: "6px",
+                backgroundColor: "#fff",
+                boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
+              }}
             >
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
-                  src="/service/performance-monitoring-features.png"
+                  src="/service/performance-monitoring-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
@@ -85,8 +89,8 @@ const CoreFeatures = () => {
               <div className="feature-info-wrap">
                 <h3 className="h5">Performance Monitoring</h3>
                 <p>
-                  Ongoing analysis of system performance<br></br> to ensure optimal
-                  operation.{" "}
+                  Ongoing analysis of system performance<br></br> to ensure
+                  optimal operation.{" "}
                 </p>
               </div>
             </div>
@@ -94,18 +98,18 @@ const CoreFeatures = () => {
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
-            <div className="single-feature-promo  p-3 text-center mt-4"
-            
-            style={{
-              borderRadius: "6px",
-              backgroundColor: "#fff",
-              boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
-            }}
+            <div
+              className="single-feature-promo  p-3 text-center mt-4"
+              style={{
+                borderRadius: "6px",
+                backgroundColor: "#fff",
+                boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
+              }}
             >
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
-                  src="/service/performance-optimization-features.png"
+                  src="/service/performance-optimization-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
@@ -120,17 +124,18 @@ const CoreFeatures = () => {
             </div>
           </div>
           <div className="col-lg-4 col-md-6">
-            <div className="single-feature-promo  p-3 text-center mt-4"   
-
-style={{
-  borderRadius: "6px",
-  backgroundColor: "#fff",
-  boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
-}}>
+            <div
+              className="single-feature-promo  p-3 text-center mt-4"
+              style={{
+                borderRadius: "6px",
+                backgroundColor: "#fff",
+                boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
+              }}
+            >
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
-                  src="/service/scalability-solutions-features.png"
+                  src="/service/scalability-solutions-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
