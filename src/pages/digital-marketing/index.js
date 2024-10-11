@@ -2,7 +2,9 @@ import DigiBlog from "@components/blogs/DigiBlog";
 import DigiContact from "@components/contact-us/DigiContact";
 import NewsLetterTwo from "@components/cta/NewsLetterTwo";
 import CustomerBrand from "@components/customer/CustomerBrand";
-import PaymentFeatureTwo from "@components/feature-img-content/PaymentFeatureTwo";
+import ContinuousProfilingThree from "@components/feature-img-content/ContinuousProfilingThree";
+import JMOTwo from "@components/feature-img-content/JMOTwo";
+import SLPTOne from "@components/feature-img-content/SLPTOne";
 import HeroFourteen from "@components/hero-section/HeroFourteen";
 import DigiIntegration from "@components/integration/DigiIntegration";
 import DigiSerives from "@components/services/DigiServies";
@@ -19,7 +21,9 @@ const DigitalMarketing = () => {
       <CustomerBrand />
       <DigiSerives />
       <NewsLetterTwo />
-      <PaymentFeatureTwo />
+      <SLPTOne />
+      <JMOTwo />
+      <ContinuousProfilingThree />
       <DigiWhyChoose />
       <DigiWorkProcess />
       <DigiIntegration />
