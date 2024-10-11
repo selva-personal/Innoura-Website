@@ -7,24 +7,7 @@ export default function PaymentFeatureTwo() {
         <section className="payment-feature-img pt-200">
             <div className="container">
                 <div className="row align-items-center">
-                    <div className="col-lg-5">
-                        <div className="payment-feature-img-left mb-5 mb-lg-0">
-                            <h2 className="mb-4">
-                                Investing isn’t easy We just Professional Way it feel that way
-                            </h2>
-                            <p className="mb-4">
-                                Globally expedite sticky platforms whereas end-to-end vortals.
-                                Energistically synergize emerging . Monotonectally incubate
-                                bleeding-edge e-business Appropriately matrix quality core
-                                competencies functionalities.ompetently pursue client-centric
-                                relationships .
-                            </p>
-                            <Link href='/contact-us' >
-                                <div className="btn-gradient-sqr">Get Started</div>
-                            </Link>
-                        </div>
-                    </div>
-                    <div className="col-lg-7">
+                <div className="col-lg-7">
                         <div
                             className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0"
                         >
@@ -64,6 +47,20 @@ export default function PaymentFeatureTwo() {
                             </div>
                         </div>
                     </div>
+                    <div className="col-lg-5">
+                        <div className="payment-feature-img-left mb-5 mb-lg-0">
+                            <h2 className="mb-4">
+                                Shift Left Perf Testing (SLPT)
+                            </h2>
+                            <p className="mb-4">
+                            Enhance app performance and user experience while minimizing costs with our on-demand SLPT services. Hosted on the Assurity Cloud Platform, run scalable tests effortlessly with expert guidance for seamless operations and improved application quality.
+                            </p>
+                            <Link href='/slpt-product' >
+                                <div className="btn-gradient-sqr">Get Started</div>
+                            </Link>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
         </section>
