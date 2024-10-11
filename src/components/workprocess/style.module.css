@@ -15,3 +15,6 @@
     color: white;
     transform: scale(1.05);
 }
+.imgRadius{
+    border-radius: 20px;
+}

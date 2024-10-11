@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import style from "./style.module.css"
 
 export default function DigiWhyChoose() {
 
@@ -102,19 +103,19 @@ export default function DigiWhyChoose() {
             <div className="digi-why-left">
            
                    <img
-                    src="home-choose/choose.png"
-                    className="shadow img-fluid"
+                    src="home-choose/work_with_us.jpg"
+                    className={`shadow img-fluid ${style.imgRadius}`}
                     alt="shape"
                   />
               {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
               <ul className="list-unstyled d-none d-md-block">
               
-                <li>
-                <img
+                <li >
+                {/* <img
                     src="/home-choose/image.png" 
                     className="img-fluid"
                     alt="shape"
-                  />
+                  /> */}
                 </li>
                 <li>
                 <img
