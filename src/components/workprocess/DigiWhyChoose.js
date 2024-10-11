@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import style from "./style.module.css"
 
 export default function DigiWhyChoose() {
 
@@ -103,7 +104,7 @@ export default function DigiWhyChoose() {
            
                    <img
                     src="home-choose/work_with_us.jpg"
-                    className="shadow img-fluid"
+                    className={`shadow img-fluid ${style.imgRadius}`}
                     alt="shape"
                   />
               {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
