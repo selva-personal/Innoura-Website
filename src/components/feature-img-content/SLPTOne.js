@@ -48,7 +48,7 @@ export default function SLPTOne() {
                                     alt="dot"
                                 />
                                 <img
-                                    src="/blue-shape.png"
+                                    src="/payment-ft.png"
                                     className="shape-four"
                                     alt="shape"
                                 />

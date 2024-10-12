@@ -64,7 +64,7 @@ export default function SlptBenifitsSeconds() {
         <div className="row justify-content-center" style={{marginTop:"40px"}}>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/cost_2.png" alt="icon"  style={{width:"34%", marginBottom:"7px"}}/>
+            <img src="/slpt/cost_Efficiency.png" alt="icon"  style={{width:"34%", marginBottom:"7px",borderRadius:"20px"}}/>
               <h3 className="h5">Cost Efficiency</h3>
               <p>
               Pay for testing as needed, avoiding upfront infrastructure and personnel costs, making it cost-effective      </p>
