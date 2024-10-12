@@ -35,7 +35,7 @@ export default function JMOTwo() {
                                     alt="dot"
                                 />
                                 <img
-                                    src="/blue-shape.png"
+                                    src="/payment-ft.png"
                                     className="shape-four"
                                     alt="shape"
                                 />
