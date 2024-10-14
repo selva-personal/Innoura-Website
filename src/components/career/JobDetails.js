@@ -87,13 +87,13 @@ const JobDetails = () => {
                 </ul>
               </div>
 
-              <Image
+              {/* <Image
                 width={820}
                 height={454}
                 src="/apply-now-1.jpg"
                 className="img-fluid mt-5 rounded-custom"
                 alt="apply"
-              />
+              /> */}
             </div>
           </div>
           <div className="col-lg-4">
