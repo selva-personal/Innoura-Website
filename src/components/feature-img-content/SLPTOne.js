@@ -33,7 +33,7 @@ export default function SLPTOne() {
                 guidance for seamless operations and improved application
                 quality.
               </p>
-              <Link href="/slpt-product">
+              <Link href="/shift-left-perf-testing">
                 <div className="btn-gradient-sqr">Get Started</div>
               </Link>
             </div>
