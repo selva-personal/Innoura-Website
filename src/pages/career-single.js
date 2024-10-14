@@ -19,6 +19,6 @@ const CareerSingle = () => {
       <Footer footerLight />
     </Layout>
   );
-};Continous-profiling1.png
+};
 
 export default CareerSingle;
