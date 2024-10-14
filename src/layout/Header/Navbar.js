@@ -119,7 +119,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   aria-expanded="false"
                   style={{
                     color:
-                      window.location.pathname.includes("slpt-product") ||
+                      window.location.pathname.includes("shift-left-perf-testing") ||
                       window.location.pathname.includes("java-profiler") ||
                       window.location.pathname.includes(
                         "java-memory-optimizer"

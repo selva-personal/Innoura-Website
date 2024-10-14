@@ -358,7 +358,7 @@ const navHomeOne = [
   {
     title: "Shift Left Perf Testing (SLPT)",
     info: "It's for SaaS Software Company",
-    href: "slpt-product",
+    href: "shift-left-perf-testing",
   },
   // {
   //   title: "Java Profiler (JP) : CPU/Memory/Thread",
