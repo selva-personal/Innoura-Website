@@ -65,7 +65,7 @@ const OurOffice = () => {
               className="rounded-custom border d-block office-address overflow-hidden z-2"
               style={{
                 background:
-                  "url('location-image/office-img-2.webp')no-repeat center center / cover",
+                  "url('location-image/tekTower.jpg')no-repeat center center / cover",
               }}
             >
               <div className="office-content text-center p-4">

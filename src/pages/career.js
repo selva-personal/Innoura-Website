@@ -23,7 +23,7 @@ const Career = () => {
       <CareerPromo />
       <CtaTwo /> */}
       <SupportOne className />
-      <Footer footerLight />
+      {/* <Footer footerLight /> */}
     </Layout>
   );
 };
