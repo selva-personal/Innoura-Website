@@ -25,7 +25,7 @@ const FeaturesContProfiling = () => {
           <div className="col-lg-6 col-md-6">
             <div className="image-wrap mb-5 mb-md-0 mb-lg-0 mb-xl-0">
               <img
-                src="/cont-profile/Continous-profiling1.png"
+                src="/cont-profile/comprehensive-profiling.png"
                 alt="feature img"
                 className="img-fluid shadow rounded-custom"
                 style={{borderRadius:"30px"}}
