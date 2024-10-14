@@ -55,7 +55,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
-                  src="/service/load-test-features.svg"
+                  src="/service/load_testing.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
