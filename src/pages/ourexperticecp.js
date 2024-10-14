@@ -7,26 +7,30 @@ const OurContProfiling = () => {
         <div className="row align-items-center justify-content-between">
           <div className="col-xl-5">
             <div className="mk-sass-content">
-
-              <span className="mk-subtitle mb-3 fw-bold">Trusted Expertise</span>
+              <span className="mk-subtitle mb-3 fw-bold">
+                Trusted Expertise
+              </span>
               <h3 className="mk-heading lh-lg mb-3">
-              Partner with Performance Management Experts!
+                Partner with Performance Management Experts!
               </h3>
               <p className="mb-0">
-              Our team consists of industry veterans who understand the nuances of application performance management. Partner with experts who are as invested in your success as you are.
-Ready to Elevate Your Application Performance?
-Explore Innoura&apos;s continuous profiling solutions today and discover how you can transform data into actionable insights for unparalleled application performance.
-
+                Our team consists of industry veterans who understand the
+                nuances of application performance management. Partner with
+                experts who are as invested in your success as you are. Ready to
+                Elevate Your Application Performance? Explore Innoura&apos;s
+                continuous profiling solutions today and discover how you can
+                transform data into actionable insights for unparalleled
+                application performance.
               </p>
               <a href="contact-us" className="btn btn-primary mt-40">
                 Know More
               </a>
-
             </div>
           </div>
           <div className="col-xl-6">
             <div className="mk-sass-dashboard mt-4 mt-xl-0">
               <img
+                style={{borderRadius:"20px"}}
                 src="/marketing/people-shaking-hands-meeting.jpeg"
                 alt="dashboard"
                 className="img-fluid"
