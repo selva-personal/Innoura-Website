@@ -77,7 +77,7 @@ const OurStory = () => {
                 ensuring our clients deliver flawless software products while
                 maximizing their return on investment.{" "}
               </p>
-              <div className="mt-4">
+              {/* <div className="mt-4">
                 <h6 className="mb-3">We Are Awarded By-</h6>
                 <img
                   src="/awards-01.svg"
@@ -85,7 +85,7 @@ const OurStory = () => {
                   className="me-4 img-fluid"
                 />
                 <img src="/awards-02.svg" alt="awards" className="img-fluid" />
-              </div>
+              </div> */}
               <h4 className="h5 text-primary" style={{ marginTop: "20px" }}>
                 Our Mission
               </h4>
@@ -97,7 +97,7 @@ const OurStory = () => {
                 ensuring our clients achieve their software quality goals with
                 confidence and financial efficiency.{" "}
               </p>
-              <div className="mt-4">
+              {/* <div className="mt-4">
                 <h6 className="mb-3">We Are Awarded By-</h6>
                 <img
                   src="/awards-01.svg"
@@ -105,7 +105,7 @@ const OurStory = () => {
                   className="me-4 img-fluid"
                 />
                 <img src="/awards-02.svg" alt="awards" className="img-fluid" />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
