@@ -7,6 +7,11 @@ import Circle from "@components/common/Circle";
 
 
 const JmoThree = () => {
+  const handleScroll = (e) => {
+    e.preventDefault(); 
+    const section = document.getElementById("digi-contact");
+    section.scrollIntoView({ behavior: "smooth" }); 
+  };
   return (
     <>
       <section className="why-choose-us " style={{marginTop:"100px"}}>
@@ -41,8 +46,8 @@ const JmoThree = () => {
                 </p>
 
                 <a
-                  href="about-us"
-                  className="read-more-link text-decoration-none"
+                  className="read-more-link text-decoration-none tracking-wider"
+                  href="#digi-contact"  onClick={handleScroll}
                 >
                   Know More About Us{" "}
                   <span className="far ms-2 mb-1">
@@ -164,8 +169,9 @@ const JmoThree = () => {
                 </ul>
 
                 <a
-                  href="about-us"
-                  className="read-more-link text-decoration-none d-block mt-4"
+                  href="#digi-contact"
+                  className="read-more-link text-decoration-none d-block mt-4 tracking-wider"
+                  onClick={handleScroll}
                 >
                   Know More About Us{" "}
                   <span className="far ms-2 mb-1">
