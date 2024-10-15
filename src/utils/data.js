@@ -924,15 +924,15 @@ const ourTeam = [
   {
     name: "S R Venkatramanan",
     title: "Senior Advisor",
-    image: "/team/team-2.jpg",
+    image: "/team/Venkatraman.jpg",
   },
-  {
-    name: "Riaz Ebrahim Mohamed",
-    title: "Cyber Security Expert",
-    // image: "/coreteam/coreteam.jpg",
-    image: "/team/team-2.jpg",
+  // {
+  //   name: "Riaz Ebrahim Mohamed",
+  //   title: "Cyber Security Expert",
+  //   // image: "/coreteam/coreteam.jpg",
+  //   image: "/team/team-2.jpg",
     
-  },
+  // },
   {
     name: "Thiru Kumaran",
     title: "Advisor",
