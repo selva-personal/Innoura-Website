@@ -7,9 +7,13 @@ import SectionTitle from "../common/SectionTitle";
 // import { service_list } from "@utils/data";
 import { FaCheckCircle } from "react-icons/fa";
 import styles from "./style.module.css"
+import { useRouter } from 'next/router';
 
-const TabOne = ({ setService, service }) => {
-  console.log(service, "Performance Engineering");
+
+const TabOne = ({ setService }) => {
+  const router = useRouter();
+  const { service } = router.query; 
+
   return (
     <section className="feature-tab-section ptb-120 bg-light">
       <div className="container">
@@ -33,6 +37,7 @@ const TabOne = ({ setService, service }) => {
               id="nav-tab"
               role="tablist"
             >
+
               <li className="nav-item">
                 <Link href="#!">
                   <div
@@ -43,19 +48,19 @@ const TabOne = ({ setService, service }) => {
                     role="tab"
                     aria-selected="false"
                     onClick={() => {
-                      setService("Performance Engineering");
+                      setService("PerformanceEngineering");
                     }}
                     style={{
                       backgroundColor:
-                        service === "Performance Engineering"
+                        service === "PerformanceEngineering"
                           ? "#175cff"
                           : "hsla(0, 0%, 85%, .25)",
                       color:
-                        service === "Performance Engineering"
+                        service === "PerformanceEngineering"
                           ? "white"
                           : "#575757",
                       border:
-                        service === "Performance Engineering"
+                        service === "PerformanceEngineering"
                           ? "2px solid hsla(0, 0%, 85%, .2)"
                           : "#175cff",
                           
@@ -75,17 +80,17 @@ const TabOne = ({ setService, service }) => {
                     role="tab"
                     aria-selected="false"
                     onClick={() => {
-                      setService("Performance Testing");
+                      setService("PerformanceTesting");
                     }}
                     style={{
                       backgroundColor:
-                        service === "Performance Testing"
+                        service === "PerformanceTesting"
                           ? "#175cff"
                           : "hsla(0, 0%, 85%, .25)",
                       color:
-                        service === "Performance Testing" ? "white" : "#575757",
+                        service === "PerformanceTesting" ? "white" : "#575757",
                       border:
-                        service === "Performance Testing"
+                        service === "PerformanceTesting"
                           ? "2px solid hsla(0, 0%, 85%, .2)"
                           : "#175cff",
                     }}
@@ -104,17 +109,17 @@ const TabOne = ({ setService, service }) => {
                     role="tab"
                     aria-selected="false"
                     onClick={() => {
-                      setService("Chaos Engineering");
+                      setService("ChaosEngineering");
                     }}
                     style={{
                       backgroundColor:
-                        service === "Chaos Engineering"
+                        service === "ChaosEngineering"
                           ? "#175cff"
                           : "hsla(0, 0%, 85%, .25)",
                       color:
-                        service === "Chaos Engineering" ? "white" : "#575757",
+                        service === "ChaosEngineering" ? "white" : "#575757",
                       border:
-                        service === "Chaos Engineering"
+                        service === "ChaosEngineering"
                           ? "2px solid hsla(0, 0%, 85%, .2)"
                           : "#175cff",
                     }}
@@ -133,16 +138,16 @@ const TabOne = ({ setService, service }) => {
                     role="tab"
                     aria-selected="false"
                     onClick={() => {
-                      setService("Cyber Security");
+                      setService("CyberSecurity");
                     }}
                     style={{
                       backgroundColor:
-                        service === "Cyber Security"
+                        service === "CyberSecurity"
                           ? "#175cff"
                           : "hsla(0, 0%, 85%, .25)",
-                      color: service === "Cyber Security" ? "white" : "#575757",
+                      color: service === "CyberSecurity" ? "white" : "#575757",
                       border:
-                        service === "Cyber Security"
+                        service === "CyberSecurity"
                           ? "2px solid hsla(0, 0%, 85%, .2)"
                           : "#175cff",
                     }}

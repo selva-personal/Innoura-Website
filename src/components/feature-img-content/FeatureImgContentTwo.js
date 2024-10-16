@@ -66,6 +66,8 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
             </div>
           </div> */}
           <div className="col-lg-6 col-md-12 order-0 order-lg-1">
+          <h4 className="h5 text-primary mt-5">Our Values</h4>
+          <h2>The Core Values that Drive Everything</h2>
             <ul
               className="work-process-list list-unstyled"
               style={{ height: "646px", overflowX: "auto" }}

@@ -29,7 +29,7 @@ export default function DigiSerives() {
               <p>
               Performance Engineering involves methodically designing, developing, and fine-tuning systems to meet specific performance benchmarks.
               </p>
-              <Link href="/services" >
+              <Link  href={{ pathname: '/services', query: { service: 'PerformanceEngineering' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -47,7 +47,7 @@ export default function DigiSerives() {
               <p>
               Performance Testing evaluates system responsiveness, scalability, reliability under varied conditions, including heavy loads, network changes.
               </p>
-              <Link href="/services" >
+              <Link href={{ pathname: '/services', query: { service: 'PerformanceTesting' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -65,7 +65,7 @@ export default function DigiSerives() {
               <p>
               Chaos Engineering deliberately induces system failures to reveal weaknesses and enhance resilience through intentional testing.
               </p>
-              <Link href="/services" >
+              <Link href={{ pathname: '/services', query: { service: 'ChaosEngineering' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -83,7 +83,7 @@ export default function DigiSerives() {
               <p>
               Cyber Security is to protect digital systems, networks, and data from unauthorized access, cyber attacks, and other malicious activities.
               </p>
-              <Link href="/services" >
+              <Link href={{ pathname: '/services', query: { service: 'CyberSecurity' } }}  >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}

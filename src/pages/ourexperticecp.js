@@ -22,7 +22,7 @@ const OurContProfiling = () => {
                 transform data into actionable insights for unparalleled
                 application performance.
               </p>
-              <a href="contact-us" className="btn btn-primary mt-40">
+              <a href="about-us" className="btn btn-primary mt-40">
                 Know More
               </a>
             </div>
