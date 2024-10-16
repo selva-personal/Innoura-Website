@@ -29,12 +29,12 @@ const WhatContProfiling = () => {
               
               Continuous Profiling refines app performance by uncovering inefficiencies, supporting quick, informed decisions, with Innoura&apos;s expertise 
               </p>
-              <div className="action-btns mt-5 align-items-center flex d-sm-flex d-lg-flex d-md-flex">
+              {/* <div className="action-btns mt-5 align-items-center flex d-sm-flex d-lg-flex d-md-flex">
                 <Link href="/contact-us" >
                   <div className="btn btn-primary me-3">Request For Demo</div>
                 </Link>
               
-              </div>
+              </div> */}
             
             </div>
           </div>

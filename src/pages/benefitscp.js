@@ -2,6 +2,11 @@ import React from "react";
 import Link from "next/link";
 
 export default function BenifitsContProfiling() {
+  const handleScroll = (e) => {
+    e.preventDefault(); 
+    const section = document.getElementById("digi-contact");
+    section.scrollIntoView({ behavior: "smooth" }); 
+  };
   return (
     <section className="game-services ptb-100">
       <div className="game-service-bg pt-60 pb-60">
@@ -15,7 +20,7 @@ export default function BenifitsContProfiling() {
                 <p className="m-0 text-off-white">
                 Innoura&apos;s continuous profiling anticipates issues, optimizing applications for smoother performance and happier users, reducing costs.
                 </p>
-                <Link href="/contact-us">
+                <Link href="#digi-contact" className='tracking-wider' onClick={handleScroll} >
                   <div className="game-btn-mdm mt-4 text-white">
                 Talk to an Expert
                   </div>
