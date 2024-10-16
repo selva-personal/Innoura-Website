@@ -128,7 +128,7 @@ export default function DigiWhyChoose() {
             </div>
           </div>
           <div className="col-lg-6 col-md-12">
-            <div className="digi-why-right pt-4">
+            <div className="digi-why-right pt-4 mt-5">
               <div>
                 <span className="span-arrow">Why Choose Us</span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
