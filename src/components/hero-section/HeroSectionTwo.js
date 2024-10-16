@@ -2,6 +2,11 @@ import React from 'react';
 import Link from 'next/link';
 
 const HeroSectionTwo = () => {
+  const handleScroll = (e) => {
+    e.preventDefault(); 
+    const section = document.getElementById("meet-team-contact");
+    section.scrollIntoView({ behavior: "smooth" }); 
+  };
   return (
     <section
       className="about-header-section ptb-120 position-relative overflow-hidden bg-dark"
@@ -25,7 +30,7 @@ const HeroSectionTwo = () => {
                   {/* <Link href="/career">
                     <div className="btn btn-primary mt-4 me-3">Open Positions</div>
                   </Link> */}
-                  <Link href="/about-us">
+                  <Link href="#meet-team-contact" className='tracking-wider' onClick={handleScroll} >
                     <div className="btn btn-soft-primary mt-4">Meet Our Team</div>
                   </Link>
                 </div>
