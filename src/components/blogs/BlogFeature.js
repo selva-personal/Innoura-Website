@@ -170,7 +170,7 @@ const BlogFeature = () => {
                         />
                       </div> */}
                       <div className="avatar-info">
-                        <h6 className="mb-0 avatar-name">{blog.author} </h6>
+                        <h6 className="mb-0 avatar-name" style={{cursor:"initialThe Core Values that Drive Everything"}}>{blog.author} </h6>
                         <span className="small fw-medium text-muted">
                           {blog.data}
                         </span>

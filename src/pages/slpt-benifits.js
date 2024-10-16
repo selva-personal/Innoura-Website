@@ -23,16 +23,15 @@ export default function SlptBenifitsSeconds() {
         <div className="row justify-content-center" >
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/bottlenect-features_3.png" alt="icon"  style={{width:"28%", marginBottom:"25px"}}/>
+            <img src="/slpt/bottleNeck.png" alt="icon"  style={{width:"28%", marginBottom:"25px"}}/>
               <h3 className="h5">Identify Bottlenecks</h3>
               <p>
-              Testing performance and load locates system weaknesses, enabling optimization and boosting reliability for improved performance        </p>
-             
+              Testing performance and load locates system weaknesses, enabling optimization and boosting reliability for improved performance.</p>
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/stability.png" alt="icon"  style={{width:"27%"}}/>
+            <img src="/slpt/stability_2.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Validate Stability</h3>
               <p>
               Testing confirms system stability under stress, minimizing crash or downtime risks by assessing performance under different conditions
@@ -42,7 +41,7 @@ export default function SlptBenifitsSeconds() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/scalability.png" alt="icon"  style={{width:"27%"}}/>
+            <img src="/slpt/four-arrows.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5"> Enhance Scalability</h3>
               <p>
               Through simulating real-world conditions, testing ensures systems can manage higher user loads without performance degradation        </p>
@@ -52,38 +51,32 @@ export default function SlptBenifitsSeconds() {
         
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/improvement.png" alt="icon"  style={{width:"27%"}}/>
+            <img src="/slpt/userExp.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Improve User Experience</h3>
               <p>
               By optimizing performance, testing ensures faster response times and smoother interactions, leading to a better user experience
               </p>
-             
             </div>
           </div>
         </div>
         <div className="row justify-content-center" style={{marginTop:"40px"}}>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/cost_Efficiency.png" alt="icon"  style={{width:"34%", marginBottom:"7px",borderRadius:"20px"}}/>
+            <img src="/slpt/costEff.png" alt="icon"  style={{width:"34%", marginBottom:"7px",borderRadius:"20px"}}/>
               <h3 className="h5">Cost Efficiency</h3>
               <p>
-              Pay for testing as needed, avoiding upfront infrastructure and personnel costs, making it cost-effective      </p>
-             
+              Pay for testing as needed, avoiding upfront infrastructure and personnel costs, making it cost-effective</p>
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/adaptation_2.png" alt="icon"  style={{width:"27%"}}/>
+            <img src="/slpt/rotation.png" alt="icon"  style={{width:"27%"}}/>
               <h3 className="h5">Quick Adaptation</h3>
               <p>
               Quickly assess and optimize systems for market changes like product launches or shifts in consumer behavior
               </p>
-              
             </div>
           </div>
-      
-        
-         
         </div>
       </div>
     </section>

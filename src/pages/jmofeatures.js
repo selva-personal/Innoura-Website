@@ -59,10 +59,11 @@ const JmoThree = () => {
             <div className="col-lg-6 col-12">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
                 <img
+                style={{borderRadius:"20px"}}
                   width={636}
                   height={464}
                   // layout="responsive"
-                  src="/screen/widget-11.png"
+                  src="/screen/automatedGc.png"
                   className="img-fluid"
                   alt="feature-image"
                 />
@@ -183,10 +184,11 @@ const JmoThree = () => {
             <div className="col-lg-6 col-12 order-lg-0">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
                 <img
+                style={{borderRadius:"20px"}}
                   width={636}
                   height={492}
                   // layout="responsive"
-                  src="/jmo/widget-12.png"
+                  src="/jmo/robustJMO.png"
                   className="img-fluid"
                   alt="feature-image"
                 />

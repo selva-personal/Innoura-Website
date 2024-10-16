@@ -103,16 +103,16 @@ const SlptDescription = ({ bgDark }) => {
               )} */}
               <div className="hero-img-wrap position-relative">
                 <div className="hero-screen-wrap">
-                  <div className="phone-screen">
+                  {/* <div className="phone-screen">
                     <img
                       src="/slpt/phone-screen.png"
                       alt="hero"
                       className="position-relative img-fluid"
                     />
-                  </div>
+                  </div> */}
                   <div className="mac-screen">
                     <img
-                      src="/slpt/mac-screen.png"
+                      src="/slpt/slpt.png"
                       alt="hero "
                       className="position-relative img-fluid rounded-custom"
                     />

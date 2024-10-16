@@ -10,7 +10,7 @@ export default function ContinuousProfilingThree() {
           subtitle=""
           title={
             <span>
-              Check Our {" "}
+              Check Our{" "}
               <span style={{ color: "#fd035a" }}>Continuous Profiling</span>
             </span>
           }
@@ -38,32 +38,12 @@ export default function ContinuousProfilingThree() {
           </div>
           <div className="col-lg-7">
             <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">
-              <div className="payment-feature-mockup position-relative">
-                <img
-                  src="/payment-mock.png"
-                  className="img-fluid"
-                  alt="Mocup"
-                />
-              </div>
-              <div className="payment-feture-shape">
-                <img
-                  src="/payment-ft-2.png"
-                  className="shape-one shadow-lg"
-                  alt="Tax"
-                />
-                <img
-                  src="/payment-ft.png"
-                  className="shape-two shadow-lg"
-                  alt="Tax"
-                />
-                <img src="/p-dot.png" className="shape-three" alt="dot" />
-                <img src="/payment-ft.png" className="shape-four" alt="shape" />
-                <img
-                  src="/pink-circle.png"
-                  className="shape-five"
-                  alt="shape"
-                />
-              </div>
+              <img
+              style={{borderRadius:"20px"}}
+                src="/continous-profiling.png"
+                className="img-fluid"
+                alt="Mocup"
+              />
             </div>
           </div>
         </div>

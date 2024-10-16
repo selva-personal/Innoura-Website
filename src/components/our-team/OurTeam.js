@@ -1,5 +1,4 @@
 import React from 'react';
-
 // import Link from 'next/link';
 // import { FaFacebookF, FaGithub, FaLinkedinIn, FaTwitter } from 'react-icons/fa';
 import { ourTeam } from '../../utils/data';
@@ -8,7 +7,7 @@ const OurTeam = () => {
   return (
     <section id="our-team" className="team-section ptb-120">
       <div className="container">
-        <div className="row justify-content-center tracking-wider" id="meet-team-contact" >
+        <div className="row justify-content-center tracking-wider" id="meet-team-contact">
           <div className="col-lg-6 col-md-12">
             <div className="section-heading text-center">
               <h5 className="h6 text-primary">Our Team</h5>
@@ -16,16 +15,16 @@ const OurTeam = () => {
               <p>
                 Intrinsicly strategize cutting-edge before interoperable
                 applications incubate extensive expertise through integrated
-                intellectual capital.{' '}
+                intellectual capital.
               </p>
             </div>
           </div>
         </div>
         <div className="row">
           {ourTeam.map((team, i) => (
-            <div key={i + 1} className="col-lg-3 col-md-3">
+            <div key={i + 1} className="col-lg-4 col-md-4">
               <div className="team-single-wrap mb-5">
-                <div className="team-img rounded-custom">
+                <div className="team-img rounded-custom d-flex align-items-center justify-content-center" style={{ height: '320px' }}>
                   <img width={300} height={320} src={team.image} alt="team" />
                   {/* <ul className="list-unstyled team-social-list d-flex flex-column mb-0">
                     <li className="list-inline-item">
