@@ -123,8 +123,14 @@
   opacity: 0.6;
 }
 .work-process-list li:hover .process-icon-2 i {
-  color: var(--bs-primary);
-  opacity: 1;
+  // color: var(--bs-primary);
+  // opacity: 1;
+}
+.work-process-list .process-icon-2 i {
+  border: none;
+  border-radius: 14px;
+  background-color: #e86666;
+  color: #fd035a;
 }
 .promo-card-info h3 i {
   font-size: 38px;
