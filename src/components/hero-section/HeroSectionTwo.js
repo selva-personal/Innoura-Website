@@ -22,9 +22,9 @@ const HeroSectionTwo = () => {
                     Dynamically disintermediate technically sound technologies
                     with compelling quality vectors error-free communities.{' '}
                   </p>
-                  <Link href="/career">
+                  {/* <Link href="/career">
                     <div className="btn btn-primary mt-4 me-3">Open Positions</div>
-                  </Link>
+                  </Link> */}
                   <Link href="/about-us">
                     <div className="btn btn-soft-primary mt-4">Meet Our Team</div>
                   </Link>
