@@ -23,7 +23,7 @@ const OurTeam = () => {
         </div>
         <div className="row">
           {ourTeam.map((team, i) => (
-            <div key={i + 1} className="col-lg-3 col-md-6">
+            <div key={i + 1} className="col-lg-3 col-md-3">
               <div className="team-single-wrap mb-5">
                 <div className="team-img rounded-custom">
                   <img width={300} height={320} src={team.image} alt="team" />
