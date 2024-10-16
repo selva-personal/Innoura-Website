@@ -22,8 +22,7 @@ const SlptFeatureSecond = () => {
                 centerAlign
               /> */}
                  <h1 style={{textAlign:"center"}}>Our Special <span className="" style={{color:"#2465ff"}}>Features</span></h1>
-              <p style={{textAlign:"center"}}>Our Performance Testing Services, available on-demand and pay-as-you-go, adapt to your environment swiftly and are hosted indefinitely on the Assurity Cloud Platform. Run scalable tests across various apps for comprehensive validation
-                centerAlign</p>
+              <p style={{textAlign:"center"}}>Our Performance Testing Services, available on-demand and pay-as-you-go, adapt to your environment swiftly and are hosted indefinitely on the Assurity Cloud Platform. Run scalable tests across various apps for comprehensive validation.</p>
             </div>
           </div>
           <div className="row align-items-center">
