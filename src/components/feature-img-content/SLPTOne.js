@@ -4,18 +4,18 @@ import React from "react";
 
 export default function SLPTOne() {
   return (
-    <section className="payment-feature-img pt-200">
+    <section className="payment-feature-img pt-80">
       <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
         <SectionTitle
           subtitle=""
           title={
             <span>
-              Check Our <span style={{ color: "#fd035a" }}>SLPT services</span>
+              Explore Our  <span style={{ color: "#fd035a" }}>Advanced Solutions</span>
             </span>
           }
         />
       </div>
-      <br />
+     
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-5">

@@ -22,21 +22,21 @@ export default function SlptFeature() {
                 <div className="row mb--150">
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/slpt/implementation.png" alt="icon" style={{width:"20%"}} />
+                            <img src="/slpt/implementation.png" alt="icon" style={{width:"14%"}} />
                             <h6 className="mt-3">Implement</h6>
                             <p className="mb-0">Eliminate licensing and infrastructure setup hassles with SLPT adoption</p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/slpt/update.png" alt="icon" style={{width:"20%"}} />
+                            <img src="/slpt/update.png" alt="icon" style={{width:"14%"}} />
                             <h6 className="mt-3">Upgrade</h6>
                             <p className="mb-0">Stay current with evolving performance testing methodologies and technologies</p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/slpt/migrate.png" alt="icon" style={{width:"20%"}} />
+                            <img src="/slpt/migrate.png" alt="icon" style={{width:"14%"}} />
                             <h6 className="mt-3">Migrate</h6>
                             <p className="mb-0">Minimize downtime during migration with expert guidance from Assurity</p>
                         </div>
