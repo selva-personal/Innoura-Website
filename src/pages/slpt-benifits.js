@@ -41,8 +41,8 @@ export default function SlptBenifitsSeconds() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <img src="/slpt/four-arrows.png" alt="icon"  style={{width:"19%"}}/>
-              <h3 className="h5"> Enhance Scalability</h3>
+            <img src="/slpt/four-arrows.png" alt="icon"  style={{width:"16%"}}/>
+              <h3 className="h5 mt-2"> Enhance Scalability</h3>
               <p>
               Through simulating real-world conditions, testing ensures systems can manage higher user loads without performance degradation        </p>
              
@@ -76,6 +76,7 @@ export default function SlptBenifitsSeconds() {
               Quickly assess and optimize systems for market changes like product launches or shifts in consumer behavior
               </p>
             </div>
+            
           </div>
         </div>
       </div>

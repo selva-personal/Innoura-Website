@@ -49,7 +49,7 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none tracking-wider"
                   href="#digi-contact"  onClick={handleScroll}
                 >
-                  Know More About Us{" "}
+                  Know More {" "}
                   <span className="far ms-2 mb-1">
                     <FiArrowRight />
                   </span>
@@ -80,7 +80,7 @@ const JmoThree = () => {
           <div className="row justify-content-between align-items-center">
             <div className="col-lg-5 col-12 order-lg-1">
               <div className="feature-img-content">
-                <div className="icon-box rounded-custom bg-dark shadow-sm d-inline-block">
+                <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fal text-white">
                    <img src="/jmo/robust-jmo.svg" alt="icon"/>
                   </span>
@@ -174,7 +174,7 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none d-block mt-4 tracking-wider"
                   onClick={handleScroll}
                 >
-                  Know More About Us{" "}
+                  Know More {" "}
                   <span className="far ms-2 mb-1">
                     <FiArrowRight />
                   </span>

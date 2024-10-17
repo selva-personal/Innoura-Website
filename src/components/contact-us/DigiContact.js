@@ -103,7 +103,10 @@ export default function DigiContact() {
   };
 
   return (
-    <section id="digi-contact"  className="digi-contact pt-60 pb-120 tracking-wider" >
+    <section
+      id="digi-contact"
+      className="digi-contact pt-60 pb-120 tracking-wider"
+    >
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-6 col-md-12">
@@ -178,7 +181,7 @@ export default function DigiContact() {
                   <div className="col-lg-6">
                     <div className="mb-3">
                       <input
-                        type="text"
+                        type="email"
                         name="email"
                         className="form-control"
                         placeholder="Email Address"
@@ -193,7 +196,7 @@ export default function DigiContact() {
                   <div className="col-lg-6">
                     <div className="mb-3">
                       <input
-                        type="text"
+                        type="number"
                         name="phone_number"
                         className="form-control"
                         placeholder="Phone Number"
@@ -232,6 +235,7 @@ export default function DigiContact() {
                   <div className="col-lg-12">
                     <div className="mb-3">
                       <textarea
+                        style={{ resize: "none" }}
                         name="message"
                         rows="5"
                         className="form-control"
