@@ -22,10 +22,11 @@ const OurContProfiling = () => {
                 transform data into actionable insights for unparalleled
                 application performance.
               </p>
-              <a href="about-us" className="btn btn-primary mt-40">
+              <a href="about-us" className="btn btn-primary mt-3">
                 Know More
               </a>
             </div>
+            <br />
           </div>
           <div className="col-xl-6">
             <div className="mk-sass-dashboard mt-4 mt-xl-0">

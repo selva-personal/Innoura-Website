@@ -51,7 +51,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
 
                 <form className="newsletter-form position-relative d-block d-lg-flex d-md-flex">
                   <input
-                    type="text"
+                    type="email"
                     className="input-newsletter form-control me-2"
                     placeholder="Enter your email"
                     name="email"

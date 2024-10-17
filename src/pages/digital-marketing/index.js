@@ -21,7 +21,7 @@ const DigitalMarketing = () => {
       <CustomerBrand />
       <DigiSerives />
       <NewsLetterTwo />
-      <section style={{background:"#8d938d"}}>
+      <section style={{background:"#f8f9fa"}}>
       <SLPTOne />
       <JMOTwo />
       <ContinuousProfilingThree />
