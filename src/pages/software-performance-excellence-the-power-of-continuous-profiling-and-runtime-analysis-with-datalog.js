@@ -16,7 +16,7 @@ const SoftwarePerformanceExcellence = () => {
         <div className="container">
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg" alt="image"  style={{width:"100%"}}/>
+              <img src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg" alt="software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"  style={{width:"100%"}}/>
               <div className="blog-details-wrap">
                 <p style={{ textAlign: "justify" }}>
                   {
@@ -124,12 +124,12 @@ const SoftwarePerformanceExcellence = () => {
 
                       </p>
                       <p style={{ textAlign: "justify" }}>
-                        <b>Intelligent Alerting: </b> Datadog's alerting
+                        <b>Intelligent Alerting: </b> {`Datadog's alerting
                         capabilities enable organizations to installation custom
                         indicators primarily based on predefined thresholds,
                         allowing them to proactively discover and cope with
                         overall performance problems before they effect
-                        quit-users.
+                        quit-users.`}
                       </p>
                     </div>
                     <div style={{ display: "flex" }}>
@@ -165,11 +165,11 @@ const SoftwarePerformanceExcellence = () => {
 
                       </p>
                       <p style={{ textAlign: "justify" }}>
-                        <b>Trace Analytics: </b> Datadog's trace analytics
+                        <b>Trace Analytics: </b>{` Datadog's trace analytics
                         abilties permit businesses to trace requests across
                         disbursed structures, allowing them to perceive overall
                         performance bottlenecks and optimize software overall
-                        performance.
+                        performance.`}
                       </p>
                     </div>
                   </div>
@@ -270,8 +270,7 @@ const SoftwarePerformanceExcellence = () => {
                 <div className="blog-details-info mt-5">
                 
                     <p style={{ textAlign: "justify" }}>
-                    Continuous profiling, coupled with sturdy runtime evaluation equipment like Datadog, is a vital aspect of modern software program development practices. By presenting corporations with deep insights into application performance, non-stop profiling permits them to optimize, refine, and innovate with confidence. With the capacity to pick out and deal with overall performance issues proactively, organizations can make sure that their applications supply the foremost person experience, scalability, and reliability that users demand in modern digital age. Embracing continuous profiling with Datadog isn't always just about enhancing software performance—it's about unlocking the whole capacity of your packages and riding enterprise fulfillment in a competitor marketplace.
-
+                    {`Continuous profiling, coupled with sturdy runtime evaluation equipment like Datadog, is a vital aspect of modern software program development practices. By presenting corporations with deep insights into application performance, non-stop profiling permits them to optimize, refine, and innovate with confidence. With the capacity to pick out and deal with overall performance issues proactively, organizations can make sure that their applications supply the foremost person experience, scalability, and reliability that users demand in modern digital age. Embracing continuous profiling with Datadog isn't always just about enhancing software performance—it's about unlocking the whole capacity of your packages and riding enterprise fulfillment in a competitor marketplace.`}
                     </p>
                 </div>
               </div>

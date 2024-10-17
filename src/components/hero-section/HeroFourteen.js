@@ -48,7 +48,7 @@ export default function HeroFourteen() {
           </div>
           <div className="col-lg-7 cool-md-6">
             <div className="digi-hero-img text-center position-relative mt-5">
-              <img src="/digi-h-girl.jpg" className="img-fluid" alt="girl" />
+              <img src="/innoura.jpg" className="img-fluid" alt="innoura" />
               <ul className="list-unstyled d-none d-xl-block">
                 <li>
                   <img

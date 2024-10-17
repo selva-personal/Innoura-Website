@@ -103,9 +103,9 @@ export default function DigiWhyChoose() {
             <div className="digi-why-left">
            
                    <img
-                    src="home-choose/work_with_us.jpg"
+                    src="home-choose/why-choose-us.jpg"
                     className={`shadow img-fluid ${style.imgRadius}`}
-                    alt="shape"
+                    alt="why-choose-us"
                   />
               {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
               <ul className="list-unstyled d-none d-md-block">
@@ -119,9 +119,9 @@ export default function DigiWhyChoose() {
                 </li>
                 <li>
                 <img
-                    src="/home-choose/image2.png" 
+                    src="/home-choose/home.png" 
                     className="img-fluid"
-                    alt="shape"
+                    alt="home"
                   />
                   </li>
               </ul>

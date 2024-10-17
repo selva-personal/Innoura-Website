@@ -4,13 +4,13 @@ import React from "react";
 // import { FaRegCheckCircle } from "react-icons/fa";
 // import HeroTitle from "../components/common/HeroTitle";
 
-const JmoDescription2= () => {
+const JmoDescription2 = () => {
   return (
     <section
       className="hero-section ptb-120 text-white bg-dark"
-    //   style={{
-    //     background: "url('/hero-dot-bg.png')no-repeat center right",
-    //   }}
+      //   style={{
+      //     background: "url('/hero-dot-bg.png')no-repeat center right",
+      //   }}
     >
       <div className="container">
         <div className="row justify-content-center text-center text-lg-start align-items-center">
@@ -21,9 +21,11 @@ const JmoDescription2= () => {
                 desc="Proactively coordinate quality quality vectors vis-a-vis
                   supply chains. Quickly engage client-centric web services."
               /> */}
-               <h1 className="display-4 fw-bold mk-title textcolorlanding" >
-                Advanced Memory Management Using {" "}
-                <span className="" style={{color:"#2465ff"}}>AI-GC Analyzer</span>
+              <h1 className="display-4 fw-bold mk-title textcolorlanding">
+                Advanced Memory Management Using{" "}
+                <span className="" style={{ color: "#2465ff" }}>
+                  AI-GC Analyzer
+                </span>
               </h1>
               <p className="mb-4  textcolorlanding">
                 Optimize JMO performance effortlessly with AI-driven insights
@@ -66,9 +68,9 @@ const JmoDescription2= () => {
           <div className="col-lg-6 col-md-8">
             <div
               className="hero-img-wrap position-relative app-screen-bg mt-5"
-            //   style={{
-            //     backgroundImage: "url(/shape/shape-bg-3.svg)",
-            //   }}
+              //   style={{
+              //     backgroundImage: "url(/shape/shape-bg-3.svg)",
+              //   }}
             >
               {/* <ul className="position-absolute animate-element parallax-element shape-service">
                 <li className="layer" data-depth="0.03">
@@ -95,10 +97,14 @@ const JmoDescription2= () => {
               </ul> */}
 
               <img
-                src="jmo/jmo-dashboard.jpeg"
-                alt="hero"
+                src="jmo/java-memory-optimizer.jpeg"
+                alt="java-memory-optimizer"
                 className="img-fluid position-relative z-5"
-                style={{borderRadius:"20px", boxShadow: "rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px"}}
+                style={{
+                  borderRadius: "20px",
+                  boxShadow:
+                    "rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px",
+                }}
               />
             </div>
           </div>
