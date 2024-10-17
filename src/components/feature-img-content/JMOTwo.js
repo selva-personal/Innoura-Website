@@ -1,11 +1,11 @@
-import SectionTitle from "@components/common/SectionTitle";
+// import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
 import React from "react";
 
 export default function JMOTwo() {
   return (
     <section className="payment-feature-img pt-200">
-      <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
+      {/* <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
         <SectionTitle
           subtitle="" 
           title={
@@ -16,7 +16,7 @@ export default function JMOTwo() {
           }
         />
       </div>
-      <br />
+      <br /> */}
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-7">
