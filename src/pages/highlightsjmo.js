@@ -104,9 +104,9 @@ const HighlightsJmo = () => {
               </div>
               <div className="row d-flex align-items-center">
                 <div className="col-md-6 col-lg-3">
-                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
-                    <div className="process-icon border border-light  rounded-custom p-3 ">
-                      <span className="h2 mb-0  fw-bold text-light">1</span>
+                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor" >
+                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
+                      <span className="h2 mb-0  fw-bold text-light" >1</span>
                     </div>
                     <h3 className="h5">Activate GC Logging</h3>
                     <p>
@@ -123,7 +123,7 @@ const HighlightsJmo = () => {
                 ></div>
                 <div className="col-md-6 col-lg-3">
                   <div className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
-                    <div className="process-icon border border-light  rounded-custom p-3">
+                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
                       <span className="h2 mb-0 text-light fw-bold">2</span>
                     </div>
                     <h3 className="h5">Transfer GC Logs to GCeasy</h3>
@@ -136,7 +136,7 @@ const HighlightsJmo = () => {
                 <div className="dots-line first "></div>
                 <div className="col-md-6 col-lg-3">
                   <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 mb-md-0 hovercolor">
-                    <div className="process-icon border border-light  rounded-custom p-3">
+                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
                       <span className="h2 mb-0 text-light fw-bold">3</span>
                     </div>
                     <h3 className="h5">Employ JMO</h3>
