@@ -51,7 +51,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2">
-                            <img src="/cont-profile/Costefficiency.png" alt="icon" style={{width:"70%"}} />
+                            <img src="/cont-profile/cost-efficiency.png" alt="cost-efficiency" style={{width:"70%"}} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                           Cost Efficiency
