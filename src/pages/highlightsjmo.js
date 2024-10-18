@@ -7,7 +7,11 @@ const HighlightsJmo = () => {
         <div className="row justify-content-center">
           <div className="col-lg-7">
             <div className="mk-title text-center">
-              <span className="fw-bold mk-subtitle">Why Choose Us</span>
+              {/* <span className="fw-bold mk-subtitle">Why Choose Us</span> */}
+              <div className="">
+                <span className="span-arrow" style={{color:"#ff3951", fontWeight:"600",fontSize:"20px"}}>Why Choose Us</span>
+                <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
+              </div>
               <h2 className="mt-3 mb-0 mk-heading">
                 Boosting App Performance by{" "}
                 <span className="text-pink">Automated Memory Management</span>
@@ -57,11 +61,11 @@ const HighlightsJmo = () => {
               </div>
             </div>
           </div>
-          <img
+          {/* <img
             src="/shape/mk-wave.png"
             alt="wave"
             className="position-absolute mk-wave"
-          />
+          /> */}
         </div>
       </div>
 
@@ -104,9 +108,12 @@ const HighlightsJmo = () => {
               </div>
               <div className="row d-flex align-items-center">
                 <div className="col-md-6 col-lg-3">
-                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor" >
-                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
-                      <span className="h2 mb-0  fw-bold text-light" >1</span>
+                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
+                    <div
+                      className="process-icon rounded-custom p-3"
+                      style={{ border: "1px solid rgb(138 138 138)" }}
+                    >
+                      <span className="h2 mb-0  fw-bold text-light">1</span>
                     </div>
                     <h3 className="h5">Activate GC Logging</h3>
                     <p>
@@ -123,7 +130,10 @@ const HighlightsJmo = () => {
                 ></div>
                 <div className="col-md-6 col-lg-3">
                   <div className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
-                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
+                    <div
+                      className="process-icon rounded-custom p-3"
+                      style={{ border: "1px solid rgb(138 138 138)" }}
+                    >
                       <span className="h2 mb-0 text-light fw-bold">2</span>
                     </div>
                     <h3 className="h5">Transfer GC Logs to GCeasy</h3>
@@ -136,7 +146,10 @@ const HighlightsJmo = () => {
                 <div className="dots-line first "></div>
                 <div className="col-md-6 col-lg-3">
                   <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 mb-md-0 hovercolor">
-                    <div className="process-icon rounded-custom p-3" style={{border:"1px solid rgb(138 138 138)"}}>
+                    <div
+                      className="process-icon rounded-custom p-3"
+                      style={{ border: "1px solid rgb(138 138 138)" }}
+                    >
                       <span className="h2 mb-0 text-light fw-bold">3</span>
                     </div>
                     <h3 className="h5">Employ JMO</h3>

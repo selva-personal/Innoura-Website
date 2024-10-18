@@ -95,71 +95,71 @@ const Matrix = ({ hasBg }) => {
     };
     
   return (
-  
-      <section className={`promo-section ${hasBg ? "bg-light" : ""}`}>
-        <div className="container" style={{marginBottom:"30px"}}>
-          <div className="row justify-content-center">
-            {/* <div className="col-md-10 col-lg-6">
-              <SectionTitle
-                title="Everything We Do it With Love"
-                description=" Progressively deploy market positioning catalysts for change
-                  and technically sound authoritatively e-enable
-                  resource-leveling infrastructures."
-                centerAlign
-              />
-            </div> */}
-          </div>
-          <div className="row" ref={counterRef}>
-            <div className="col-md-3 " ref={counterRef} >
-              <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
-                <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4" style={{color:"#69AA9D"}}>{count}+</h3>
-                  <h2 className="h5">Completed Projects</h2>
-                  <p className="mb-0">
-                    Rapidiously embrace distinctive best practices after B2B
-                    syndicate.{" "}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-md-3 " ref={counterRef}>
-              <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
-                <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4" style={{color:"#E96A3E"}}>{count1}k</h3>
-                  <h2 className="h5">Happy Client</h2>
-                  <p className="mb-0">
-                    Energistically impact synergistic convergence for
-                    leadership.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-md-3 " ref={counterRef}>
-              <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
-                <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4" style={{color:"#0B91F4"}}>{count2}%</h3>
-                  <h2 className="h5">24/7 Support</h2>
-                  <p className="mb-0">
-                    Synergistically revolutionize leadership whereas platform.{" "}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="col-md-3 " ref={counterRef}>
-              <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
-                <div className="promo-card-info">
-                  <h3 className="display-5 fw-medium mb-4" style={{color:"#782CEC"}}>{count3}%</h3>
-                  <h2 className="h5">24/7 Support</h2>
-                  <p className="mb-0">
-                    Synergistically revolutionize leadership whereas platform.{" "}
-                  </p>
-                </div>
-              </div>
-            </div>
+  <></>
+      // <section className={`promo-section ${hasBg ? "bg-light" : ""}`}>
+      //   <div className="container" style={{marginBottom:"30px"}}>
+      //     <div className="row justify-content-center">
+      //       {/* <div className="col-md-10 col-lg-6">
+      //         <SectionTitle
+      //           title="Everything We Do it With Love"
+      //           description=" Progressively deploy market positioning catalysts for change
+      //             and technically sound authoritatively e-enable
+      //             resource-leveling infrastructures."
+      //           centerAlign
+      //         />
+      //       </div> */}
+      //     </div>
+      //     <div className="row" ref={counterRef}>
+      //       <div className="col-md-3 " ref={counterRef} >
+      //         <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
+      //           <div className="promo-card-info">
+      //             <h3 className="display-5 fw-medium mb-4" style={{color:"#69AA9D"}}>{count}+</h3>
+      //             <h2 className="h5">Completed Projects</h2>
+      //             <p className="mb-0">
+      //               Rapidiously embrace distinctive best practices after B2B
+      //               syndicate.{" "}
+      //             </p>
+      //           </div>
+      //         </div>
+      //       </div>
+      //       <div className="col-md-3 " ref={counterRef}>
+      //         <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-4">
+      //           <div className="promo-card-info">
+      //             <h3 className="display-5 fw-medium mb-4" style={{color:"#E96A3E"}}>{count1}k</h3>
+      //             <h2 className="h5">Happy Client</h2>
+      //             <p className="mb-0">
+      //               Energistically impact synergistic convergence for
+      //               leadership.
+      //             </p>
+      //           </div>
+      //         </div>
+      //       </div>
+      //       <div className="col-md-3 " ref={counterRef}>
+      //         <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
+      //           <div className="promo-card-info">
+      //             <h3 className="display-5 fw-medium mb-4" style={{color:"#0B91F4"}}>{count2}%</h3>
+      //             <h2 className="h5">24/7 Support</h2>
+      //             <p className="mb-0">
+      //               Synergistically revolutionize leadership whereas platform.{" "}
+      //             </p>
+      //           </div>
+      //         </div>
+      //       </div>
+      //       <div className="col-md-3 " ref={counterRef}>
+      //         <div className="promo-card-wrap promo-border-hover border border-2 bg-white rounded-custom p-5 mb-4 mb-lg-0 mb-md-0">
+      //           <div className="promo-card-info">
+      //             <h3 className="display-5 fw-medium mb-4" style={{color:"#782CEC"}}>{count3}%</h3>
+      //             <h2 className="h5">24/7 Support</h2>
+      //             <p className="mb-0">
+      //               Synergistically revolutionize leadership whereas platform.{" "}
+      //             </p>
+      //           </div>
+      //         </div>
+      //       </div>
            
-          </div>
-        </div>
-      </section>
+      //     </div>
+      //   </div>
+      // </section>
  
   );
 };

@@ -21,7 +21,7 @@ export default function BenifitsContProfiling() {
                 Innoura&apos;s continuous profiling anticipates issues, optimizing applications for smoother performance and happier users, reducing costs.
                 </p>
                 <Link href="#digi-contact" className='tracking-wider' onClick={handleScroll} >
-                  <div className="game-btn-mdm mt-4 text-white">
+                  <div className="btn rounded-pill bg-orange me-3 mt-5">
                 Talk to an Expert
                   </div>
                 </Link>

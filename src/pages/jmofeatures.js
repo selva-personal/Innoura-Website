@@ -49,7 +49,7 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none tracking-wider"
                   href="#digi-contact"  onClick={handleScroll}
                 >
-                  Know More {" "}
+                  Inquire Now {" "}
                   <span className="far ms-2 mb-1">
                     <FiArrowRight />
                   </span>
@@ -174,7 +174,7 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none d-block mt-4 tracking-wider"
                   onClick={handleScroll}
                 >
-                  Know More {" "}
+                  Inquire Now {" "}
                   <span className="far ms-2 mb-1">
                     <FiArrowRight />
                   </span>

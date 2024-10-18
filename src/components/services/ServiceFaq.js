@@ -51,7 +51,7 @@ export default function ServiceFAQ() {
     //     </div>
     //   </div>
     // </section>
-    <section className="cyber-faq pt-120 pb-60">
+    <section className="cyber-faq pt-90 pb-60">
       {/* <div className="container">
         <div className="row justify-content-center">
           <div className="col-md-12 col-lg-6">
