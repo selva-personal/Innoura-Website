@@ -171,7 +171,7 @@ const BlogFeature = () => {
                       </div> */}
                       <div className="avatar-info">
                         <h6 className="mb-0 avatar-name" style={{cursor:"initial"}}>{blog.author} </h6>
-                        <span className="small fw-medium text-muted">
+                        <span className="small fw-medium text-muted" style={{cursor:"initial"}}>
                           {blog.data}
                         </span>
                       </div>

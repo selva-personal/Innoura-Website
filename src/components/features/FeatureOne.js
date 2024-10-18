@@ -9,7 +9,7 @@ import { BsCodeSlash, BsShieldCheck } from "react-icons/bs";
 const FeatureOne = () => {
   return (
   
-      <section className="feature-promo ptb-120 bg-light">
+      <section className="feature-promo ptb-100 bg-light">
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-lg-6 col-md-10">

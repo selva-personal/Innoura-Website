@@ -33,7 +33,7 @@ export default function SLPTOne() {
                 quality.
               </p>
               <Link href="/shift-left-perf-testing">
-                <div className="btn-gradient-sqr">Get Started</div>
+                <div className="btn rounded-pill bg-orange me-3">Get Started</div>
               </Link>
             </div>
           </div>

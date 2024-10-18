@@ -126,7 +126,7 @@ export default function ServiceFAQ() {
           </div>
         </div>
       </div> */}
-      <section className="faq-section ptb-120 bg-light">
+      <section className="faq-section ptb-100 bg-light">
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-md-10 col-lg-6">

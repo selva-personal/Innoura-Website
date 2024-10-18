@@ -14,9 +14,11 @@ export default function DigiSerives() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h2>
-
-                <span className="" style={{color:"#2465ff"}}> Services</span>
-                {" "}We offer
+                <span className="" style={{ color: "#2465ff" }}>
+                  {" "}
+                  Services
+                </span>{" "}
+                We offer
               </h2>
             </div>
           </div>
@@ -27,9 +29,11 @@ export default function DigiSerives() {
               <img src="/icons/d-1.svg" alt="icon" />
               <h3 className="h5">Performance Engineering</h3>
               <p>
-              Performance Engineering involves methodically designing, developing, and fine-tuning systems to meet specific performance benchmarks.
+                Performance Engineering involves methodically designing,
+                developing, and fine-tuning systems to meet specific performance
+                benchmarks.
               </p>
-              <Link  href={{ pathname: '/services', query: { service: 'PerformanceEngineering' } }} >
+              {/* <Link  href={{ pathname: '/services', query: { service: 'PerformanceEngineering' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -37,7 +41,7 @@ export default function DigiSerives() {
                     <FiArrowRight />
                   </i>
                 </div>
-              </Link>
+              </Link> */}
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
@@ -45,9 +49,11 @@ export default function DigiSerives() {
               <img src="/icons/d-2.svg" alt="icon" />
               <h3 className="h5">Performance Testing</h3>
               <p>
-              Performance Testing evaluates system responsiveness, scalability, reliability under varied conditions, including heavy loads, network changes.
+                Performance Testing evaluates system responsiveness,
+                scalability, reliability under varied conditions, including
+                heavy loads, network changes.
               </p>
-              <Link href={{ pathname: '/services', query: { service: 'PerformanceTesting' } }} >
+              {/* <Link href={{ pathname: '/services', query: { service: 'PerformanceTesting' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -55,7 +61,7 @@ export default function DigiSerives() {
                     <FiArrowRight />
                   </i>
                 </div>
-              </Link>
+              </Link> */}
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
@@ -63,9 +69,10 @@ export default function DigiSerives() {
               <img src="/icons/d-3.svg" alt="icon" />
               <h3 className="h5">Chaos Engineering</h3>
               <p>
-              Chaos Engineering deliberately induces system failures to reveal weaknesses and enhance resilience through intentional testing.
+                Chaos Engineering deliberately induces system failures to reveal
+                weaknesses and enhance resilience through intentional testing.
               </p>
-              <Link href={{ pathname: '/services', query: { service: 'ChaosEngineering' } }} >
+              {/* <Link href={{ pathname: '/services', query: { service: 'ChaosEngineering' } }} >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -73,7 +80,7 @@ export default function DigiSerives() {
                     <FiArrowRight />
                   </i>
                 </div>
-              </Link>
+              </Link> */}
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
@@ -81,9 +88,11 @@ export default function DigiSerives() {
               <img src="/icons/d-4.svg" alt="icon" />
               <h3 className="h5">Cyber Security</h3>
               <p>
-              Cyber Security is to protect digital systems, networks, and data from unauthorized access, cyber attacks, and other malicious activities.
+                Cyber Security is to protect digital systems, networks, and data
+                from unauthorized access, cyber attacks, and other malicious
+                activities.
               </p>
-              <Link href={{ pathname: '/services', query: { service: 'CyberSecurity' } }}  >
+              {/* <Link href={{ pathname: '/services', query: { service: 'CyberSecurity' } }}  >
                 <div className="read-more-link text-decoration-none">
                   {" "}
                   Explore More{" "}
@@ -91,9 +100,19 @@ export default function DigiSerives() {
                     <FiArrowRight />
                   </i>
                 </div>
-              </Link>
+              </Link> */}
             </div>
           </div>
+        </div>
+        <div className="" style={{ textAlign: "center" }}>
+          <Link href={{ pathname: "/services" }} className="">
+            <div className="btn btn-primary mt-4">
+              Explore More
+              <i>
+                <FiArrowRight />
+              </i>
+            </div>
+          </Link>
         </div>
       </div>
     </section>
