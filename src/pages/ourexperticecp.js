@@ -32,7 +32,7 @@ const OurContProfiling = () => {
             <div className="mk-sass-dashboard mt-4 mt-xl-0">
               <img
                 style={{borderRadius:"20px"}}
-                src="/marketing/partner-with-performance-managemendg-news pt-120 pb-60t-expert.jpeg"
+                src="/marketing/partner-with-performance-management-expert.jpeg"
                 alt="partner-with-performance-management-expert"
                 className="img-fluid"
               />

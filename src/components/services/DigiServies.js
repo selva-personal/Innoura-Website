@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
+import { TbSettingsShare } from "react-icons/tb";
 
 export default function DigiSerives() {
   return (
@@ -26,8 +27,12 @@ export default function DigiSerives() {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-1.svg" alt="icon" />
-              <h3 className="h5">Performance Engineering</h3>
+            <div className="process-icon-2">
+                  <i className="">
+                    <TbSettingsShare  style={{color:"red", fontSize:"52px"}}/>
+                  </i>
+            </div>
+              <h3 className="h5 mt-4">Performance Engineering</h3>
               <p>
                 Performance Engineering involves methodically designing,
                 developing, and fine-tuning systems to meet specific performance
@@ -46,8 +51,9 @@ export default function DigiSerives() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-2.svg" alt="icon" />
-              <h3 className="h5">Performance Testing</h3>
+              <img  src="/icons/chaos.png" alt="chaos" style={{width:"20%"}} />
+              <h3 className="h5 mt-2">Performance Testing</h3>
+              
               <p>
                 Performance Testing evaluates system responsiveness,
                 scalability, reliability under varied conditions, including

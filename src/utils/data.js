@@ -924,7 +924,7 @@ const ourTeam = [
   {
     name: "S R Venkatramanan",
     title: "Senior Advisor",
-    image: "/team/Venkatraman.jpg",
+    image: "/coreteam/team-2.png",
   },
   // {
   //   name: "Riaz Ebrahim Mohamed",
@@ -936,7 +936,7 @@ const ourTeam = [
   {
     name: "Thiru Kumaran",
     title: "Advisor",
-    image: "/coreteam/team-4.jpg",
+    image: "/coreteam/team-3.png",
   },
   // {
   //   name: "John Sullivan",
