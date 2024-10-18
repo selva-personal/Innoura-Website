@@ -39,7 +39,7 @@ const FeaturesContProfiling = () => {
             </div>
           </div>
           <div className="col-lg-5 col-md-6">
-            <div className="digi-nav-control">
+            <div className="digi-nav-control" style={{marginRight:"100px"}}>
               <span
                  className={`swiper-button-prev shadow-sm ${style.swiperButtonPrev} ${currentFeature === 1 ? style.disabled : ""}`}
                 onClick={handlePrevClick}

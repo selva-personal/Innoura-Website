@@ -1,19 +1,20 @@
-/* eslint-disable @next/next/no-img-element */
 import React, { useEffect, useRef, useState } from "react";
-
 import SectionTitle from "../components/common/SectionTitle";
 
 const WhyMatrixContProfiling = ({ bgWhite }) => {
   const [count, setCount] = useState(0);
-  const [count1, setCount1] = useState(0);
+  const [minCount1, setMinCount1] = useState(0); // Start from 0 and increment to 40
+  const [maxCount1, setMaxCount1] = useState(0); // Start from 0 and increment to 50
   const [count2, setCount2] = useState(0);
 
-  const targetCount = 150;
-  const targetCount1 = 100;
+  const targetCount = 3;
+  const targetMinCount1 = 40; // Target 40% for the minimum value
+  const targetMaxCount1 = 50; // Target 50% for the maximum value
   const targetCount2 = 90;
 
   const increment = Math.ceil(targetCount / 100); // Adjust the increment value as needed
-  const increment1 = Math.ceil(targetCount1 / 100);
+  const incrementMin1 = Math.ceil(targetMinCount1 / 100); // Increment for minCount1
+  const incrementMax1 = Math.ceil(targetMaxCount1 / 100); // Increment for maxCount1
   const increment2 = Math.ceil(targetCount2 / 100);
 
   const counterRef = useRef(null);
@@ -56,16 +57,17 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
         clearInterval(interval);
       }
     }, 20);
+
+    // Increment both minCount1 and maxCount1 until they reach 40% and 50% respectively
     const interval1 = setInterval(() => {
-      if (count1 < targetCount1) {
-        setCount1((prevCount) => {
-          const nextCount = prevCount + increment1;
-          return nextCount > targetCount1 ? targetCount1 : nextCount;
-        });
+      if (minCount1 < targetMinCount1 || maxCount1 < targetMaxCount1) {
+        setMinCount1((prevMin) => Math.min(prevMin + incrementMin1, targetMinCount1)); // Increment minCount1 to 40
+        setMaxCount1((prevMax) => Math.min(prevMax + incrementMax1, targetMaxCount1)); // Increment maxCount1 to 50
       } else {
         clearInterval(interval1);
       }
     }, 20);
+
     const interval2 = setInterval(() => {
       if (count2 < targetCount2) {
         setCount2((prevCount) => {
@@ -80,15 +82,13 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
 
   return (
     <section
-      className={`promo-section ptb-120 ${
-        bgWhite ? "bg-white" : "bg-light"
-      }`}
+      className={`promo-section ptb-120 ${bgWhite ? "bg-white" : "bg-light"}`}
     >
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-md-10 col-lg-6">
             <SectionTitle
-              title="Our Customers Get Results"
+             title={<span>Our Customers Get <span style={{color:"#fd035a"}}>Results</span></span>}
               description="Progressively deploy market positioning catalysts for change and technically sound. Authoritatively with backward-compatible e-services."
               centerAlign
             />
@@ -102,7 +102,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
             <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
               <div className="promo-card-info mb-4">
                 <h3 className="display-5 fw-bold mb-4 text-white">
-                  {count}x
+                  {count}X {" "} +
                 </h3>
                 <h4>Response Time Improvement</h4>
                 <p className="text-white">
@@ -119,7 +119,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
             <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
               <div className="promo-card-info mb-4">
                 <h3 className="display-5 fw-bold mb-4 text-white">
-                  {count1}k
+                  {minCount1}% - {maxCount1}%
                 </h3>
                 <h4>Less CPU Utilization Optimization</h4>
                 <p className="text-white">

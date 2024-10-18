@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import { FiArrowRight } from "react-icons/fi";
 import { TbSettingsShare } from "react-icons/tb";
 
 export default function DigiSerives() {
@@ -112,11 +111,8 @@ export default function DigiSerives() {
         </div>
         <div className="" style={{ textAlign: "center" }}>
           <Link href={{ pathname: "/services" }} className="">
-            <div className="btn btn-primary mt-4">
+            <div className="btn rounded-pill bg-orange me-3 mt-4">
               Explore More
-              <i>
-                <FiArrowRight />
-              </i>
             </div>
           </Link>
         </div>
