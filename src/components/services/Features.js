@@ -6,7 +6,7 @@ export default function Features({service}) {
     return (
         <section
             className="ptb-60"
-            style={{ background: "url('/payment-step.jpg')no-repeat center center / cover" , marginBottom:'120px'}}
+            style={{ background: "url('/payment-step.jpg')no-repeat center center / cover" }}
         >
             <div className="container">
                 <div className="row justify-content-center">

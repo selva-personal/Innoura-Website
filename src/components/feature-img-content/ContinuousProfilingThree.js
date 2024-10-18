@@ -25,14 +25,14 @@ export default function ContinuousProfilingThree() {
                 Optimize applications with real-time performance data
               </h2>
               <p className="mb-4">
-                Enhance app performance with Innoura's Continuous Profiling,
+              {`  Enhance app performance with Innoura's Continuous Profiling,
                 which uncovers inefficiencies and supports quick, informed
                 decisions. Gain real-time insights into CPU, memory, and I/O
                 operations for optimized applications and improved user
-                satisfaction.
+                satisfaction.`}
               </p>
               <Link href="/continuous-profiling">
-                <div className="btn-gradient-sqr">Get Started</div>
+                <div className="btn rounded-pill bg-orange me-3">Get Started</div>
               </Link>
             </div>
           </div>

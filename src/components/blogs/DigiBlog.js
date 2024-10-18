@@ -5,7 +5,7 @@ import { FiArrowRight } from "react-icons/fi";
 
 export default function DigiBlog() {
   return (
-    <section className="dg-news pt-120 pb-60">
+    <section className="dg-news pt-60 pb-60">
       <div className="container">
         <div className="row justify-content-between align-items-end mb-5">
           {/* <div className="col-lg-6 col-md-6">

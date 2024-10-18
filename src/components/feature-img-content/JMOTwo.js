@@ -35,14 +35,14 @@ export default function JMOTwo() {
                 Advanced Memory Management Using AI-GC Analyzer
               </h2>
               <p className="mb-4">
-                Optimize Java application performance effortlessly with JMO's
+                {`Optimize Java application performance effortlessly with JMO's
                 AI-driven insights and tailored heap settings. Streamline GC
                 analysis, automate log reviews, and enhance memory management
                 for improved speed and developer productivity. Your ultimate
-                DevOps companion!
+                DevOps companion!`}
               </p>
               <Link href="/java-memory-optimizer">
-                <div className="btn-gradient-sqr">Get Started</div>
+                <div className="btn rounded-pill bg-orange me-3">Get Started</div>
               </Link>
             </div>
           </div>

@@ -15,7 +15,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
   return (
     <footer className="footer-section">
       <div
-        className={`footer-top ptb-120 ${
+        className={`footer-top ptb-100 ${
           footerLight ? "footer-light" : "bg-dark"
         } ${footerGradient ? "bg-gradient" : ""}  text-white`}
         style={style}

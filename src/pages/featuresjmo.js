@@ -5,7 +5,7 @@ import React from "react";
 
 const JmoFeatures = () => {
   return (
-    <section className="feature-section" style={{ marginBottom: "370px" }}>
+    <section className="feature-section">
       <div className="container-fluid">
         {/* <SectionTitle
                 classNam="text-center"

@@ -248,7 +248,7 @@ export default function DigiContact() {
                   <div className="col-lg-12">
                     <button
                       type="submit"
-                      className="btn rounded-pill bg-orange text-black"
+                      className="btn rounded-pill bg-orange me-3"
                       disabled={isSubmitting}
                     >
                       {isSubmitting ? "Submitting..." : "Send Message"}

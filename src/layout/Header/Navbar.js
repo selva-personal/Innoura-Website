@@ -199,7 +199,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             <Link href="contact-us">
               <div
                 className={
-                  insurance ? "ins-btn ins-primary-btn" : "btn btn-primary"
+                  insurance ? "ins-btn ins-primary-btn" : "btn rounded-pill bg-orange me-3"
                 }
               >
                 Contact Us

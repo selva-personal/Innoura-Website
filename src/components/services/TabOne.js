@@ -10,11 +10,11 @@ import styles from "./style.module.css"
 
 const TabOne = ({ setService, service }) => {
   return (
-    <section className="feature-tab-section ptb-120 bg-light">
+    <section className="feature-tab-section ptb-90 bg-light">
       <div className="container">
         <div className="row justify-content-center align-content-center">
           <div className="col-md-10 col-lg-6">
-            <div className={`${"text-center"}`}>
+            <div className={`${"text-center"} mt-5`}>
               <h2>
                 <span className="text-orange">Services</span> We Offer
               </h2>

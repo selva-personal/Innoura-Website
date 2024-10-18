@@ -41,11 +41,11 @@ const FaqFour = () => {
                   data-bs-parent="#accordionExample"
                 >
                   <div className="accordion-body">
-                    There are many variations of passages of Lorem Ipsum
+                    {`There are many variations of passages of Lorem Ipsum
                     available but the majority suffered is alteration in that
                     words which don't look even slightly believable. If you
                     are Lorem Ipsum you need to be sure there isn't anything
-                    ready too much embarrassing.
+                    ready too much embarrassing.`}
                   </div>
                 </div>
               </div>
@@ -68,11 +68,11 @@ const FaqFour = () => {
                   data-bs-parent="#accordionExample"
                 >
                   <div className="accordion-body">
-                    There are many variations of passages of Lorem Ipsum
+                    {`There are many variations of passages of Lorem Ipsum
                     available but the majority suffered is alteration in that
                     words which don't look even slightly believable. If you
                     are Lorem Ipsum you need to be sure there isn't anything
-                    ready too much embarrassing.
+                    ready too much embarrassing.`}
                   </div>
                 </div>
               </div>
@@ -95,11 +95,11 @@ const FaqFour = () => {
                   data-bs-parent="#accordionExample"
                 >
                   <div className="accordion-body">
-                    There are many variations of passages of Lorem Ipsum
+                  {`  There are many variations of passages of Lorem Ipsum
                     available but the majority suffered is alteration in that
                     words which don't look even slightly believable. If you
                     are Lorem Ipsum you need to be sure there isn't anything
-                    ready too much embarrassing.
+                    ready too much embarrassing.`}
                   </div>
                 </div>
               </div>
@@ -112,7 +112,7 @@ const FaqFour = () => {
                     data-bs-target="#collapse-4"
                     aria-expanded="false"
                   >
-                    What's The Difference Between IDS And IBS?
+                   {` What's The Difference Between IDS And IBS?`}
                   </button>
                 </h5>
                 <div
@@ -122,11 +122,11 @@ const FaqFour = () => {
                   data-bs-parent="#accordionExample"
                 >
                   <div className="accordion-body">
-                    There are many variations of passages of Lorem Ipsum
+                  {`There are many variations of passages of Lorem Ipsum
                     available but the majority suffered is alteration in that
                     words which don't look even slightly believable. If you
                     are Lorem Ipsum you need to be sure there isn't anything
-                    ready too much embarrassing.
+                    ready too much embarrassing.`}
                   </div>
                 </div>
               </div>

@@ -1,45 +1,47 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
 
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper";
+// import { Swiper, SwiperSlide } from "swiper/react";
+// import { Navigation } from "swiper";
 
-import Rating from "../common/Rating";
-import SectionTitle from "../common/SectionTitle";
-import { TestimonialData } from "../../utils/data";
+// import Rating from "../common/Rating";
+// import SectionTitle from "../common/SectionTitle";
+// import { TestimonialData } from "../../utils/data";
 
-const TestimonialTwo = ({ sectionBgClass, swiperBgClass }) => {
-  const swiperOption = {
-    slidesPerView: 2,
-    mousewheel: true,
-    spaceBetween: 30,
-    slidesPerGroup: 2,
-    loop: true,
-    navigation: {
-      nextEl: ".swiper-nav-control .swiper-button-next",
-      prevEl: ".swiper-nav-control .swiper-button-prev",
-    },
-    breakpoints: {
-      320: {
-        slidesPerView: 1,
-      },
-      640: {
-        slidesPerView: 1,
-      },
-      768: {
-        slidesPerView: 2,
-        spaceBetween: 20,
-      },
-      1024: {
-        slidesPerView: 2,
-        spaceBetween: 25,
-      },
-      1142: {
-        slidesPerView: 2,
-        spaceBetween: 30,
-      },
-    },
-  };
+// const TestimonialTwo = ({ sectionBgClass, swiperBgClass }) => {
+const TestimonialTwo = () => {
+
+  // const swiperOption = {
+  //   slidesPerView: 2,
+  //   mousewheel: true,
+  //   spaceBetween: 30,
+  //   slidesPerGroup: 2,
+  //   loop: true,
+  //   navigation: {
+  //     nextEl: ".swiper-nav-control .swiper-button-next",
+  //     prevEl: ".swiper-nav-control .swiper-button-prev",
+  //   },
+  //   breakpoints: {
+  //     320: {
+  //       slidesPerView: 1,
+  //     },
+  //     640: {
+  //       slidesPerView: 1,
+  //     },
+  //     768: {
+  //       slidesPerView: 2,
+  //       spaceBetween: 20,
+  //     },
+  //     1024: {
+  //       slidesPerView: 2,
+  //       spaceBetween: 25,
+  //     },
+  //     1142: {
+  //       slidesPerView: 2,
+  //       spaceBetween: 30,
+  //     },
+  //   },
+  // };
   return (
    <></>
       // <section
