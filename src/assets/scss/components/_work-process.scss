@@ -3,31 +3,47 @@
   position: relative;
   display: block;
   transition: $transition-base;
-  // color: white !important;
+  color: white !important;
 }
 .process-card-two {
   transition: $transition-base;
 }
-.hovercolor p{
+.process-card-two:hover .process-icon {
+  background-color: $white;
+  // color: $primary;
+}
+
+.process-card:hover .numClr {
   color: white !important;
-
-
 }
-.hovercolor:hover  p{
+
+.process-card:hover {
+  background: $white;
+  // color: gray !important;
+}
+.process-card:hover .process-icon {
+  background: $primary !important;
+}
+.process-card:hover .process-icon span,
+.process-card:hover .process-icon span i {
+  // color: $white !important;
+}
+.hovercolor p {
+  color: white !important;
+}
+.hovercolor:hover p {
   color: gray !important;
-
-
 }
-.featureicon{
+.featureicon {
   font-size: 20px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.iconspaceright{
+.iconspaceright {
   margin-right: 10px;
 }
-.lineboldicon{
+.lineboldicon {
   font-size: 20px;
   line-height: 26px;
   font-weight: bold;
@@ -49,21 +65,7 @@
   transition: $transition-base;
   margin: 0 auto 35px;
 }
-.process-card-two:hover .process-icon {
-  background-color: $white;
-  color: $primary;
-}
-.process-card:hover {
-  background: $white;
-  // color: gray !important;
-}
-.process-card:hover .process-icon {
-  background: $primary !important;
-}
-.process-card:hover .process-icon span,
-.process-card:hover .process-icon span i {
-  // color: $white !important;
-}
+
 .dots-line {
   position: relative;
   top: auto;
