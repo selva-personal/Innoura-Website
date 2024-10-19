@@ -1,15 +1,32 @@
-import React from "react";
-
+import React, { useState } from "react";
 const HighlightsJmo = () => {
+  const [hoveredCard, setHoveredCard] = useState(null);
+
+  const handleMouseEnter = (cardIndex) => {
+    setHoveredCard(cardIndex);
+  };
+
+  const handleMouseLeave = () => {
+    setHoveredCard(null);
+  };
+
   return (
     <section className="mk-about-section bg-white pt-60 pb-20">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-7">
             <div className="mk-title text-center">
-              {/* <span className="fw-bold mk-subtitle">Why Choose Us</span> */}
               <div className="">
-                <span className="span-arrow" style={{color:"#ff3951", fontWeight:"600",fontSize:"20px"}}>Why Choose Us</span>
+                <span
+                  className="span-arrow"
+                  style={{
+                    color: "#ff3951",
+                    fontWeight: "600",
+                    fontSize: "20px",
+                  }}
+                >
+                  Why Choose Us
+                </span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div>
               <h2 className="mt-3 mb-0 mk-heading">
@@ -61,11 +78,6 @@ const HighlightsJmo = () => {
               </div>
             </div>
           </div>
-          {/* <img
-            src="/shape/mk-wave.png"
-            alt="wave"
-            className="position-absolute mk-wave"
-          /> */}
         </div>
       </div>
 
@@ -74,13 +86,8 @@ const HighlightsJmo = () => {
         style={{ marginBottom: "100px", marginTop: "100px" }}
       >
         <div className="container-fluid">
-          {/* <SectionTitle
-                classNam="text-center"
-                title="With all the Features You Need"
-                description="Credibly grow premier ideas rather than bricks-and-clicks strategic theme areas distributed for stand-alone web-readiness."
-              /> */}
           <div
-            className="feature-container mx-xl-5 position-relative   rounded-custom"
+            className="feature-container mx-xl-5 position-relative rounded-custom"
             style={{
               backgroundColor: "#dbdeff",
               paddingTop: "20px",
@@ -107,55 +114,100 @@ const HighlightsJmo = () => {
                 </div>
               </div>
               <div className="row d-flex align-items-center">
-                <div className="col-md-6 col-lg-3">
-                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
+                {/* First card with hover logic */}
+                <div
+                  className="col-md-6 col-lg-3"
+                  onMouseEnter={() => handleMouseEnter(1)}
+                  onMouseLeave={handleMouseLeave}
+                >
+                  <div
+                    style={{
+                      background: hoveredCard === 1 || (hoveredCard === null && !hoveredCard) ? "white" : "none"
+                    }}
+                    className="process-card text-center px-4 py-lg-4 py-4 rounded-custom shadow-hover mt-5 mb-lg-0 hovercolor"
+                  >
                     <div
                       className="process-icon rounded-custom p-3"
-                      style={{ border: "1px solid rgb(138 138 138)" }}
+                      style={{
+                        border: "1px solid rgb(138 138 138)",
+                        background: "#E0F7FA",
+                      }}
                     >
-                      <span className="h2 mb-0  fw-bold text-light">1</span>
+                      <span
+                        className="h2 mb-0 fw-bold numClr"
+                        style={{ color: "black" }}
+                      >
+                        1
+                      </span>
                     </div>
-                    <h3 className="h5">Activate GC Logging</h3>
-                    <p>
+                    
+                    <h3 className="h3">Activate GC Logging</h3>
+                    <p className={``}>
+                     <span className="" style={{color:"black", fontSize:"15px"}}>
                       Activate GC logging by specifying the appropriate Java
                       memory arguments: For Java versions up to 8:
                       -XX:+PrintGCDetails -Xloggc:&lt;GC-log-file-path&gt; For
                       Java 9 and later: -Xlog:gc*:file=&lt;gc-log-file-path&gt;
+                      </span>
                     </p>
                   </div>
                 </div>
+
+                {/* Second card with hover logic */}
+                <div className="dots-line first" style={{ marginLeft: "-24px" }}></div>
                 <div
-                  className="dots-line first"
-                  style={{ marginLeft: "-24px" }}
-                ></div>
-                <div className="col-md-6 col-lg-3">
-                  <div className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor">
+                  className="col-md-6 col-lg-3"
+                  onMouseEnter={() => handleMouseEnter(2)}
+                  onMouseLeave={handleMouseLeave}
+                >
+                  <div
+                    style={{
+                      background: hoveredCard === 2 ? "white" : "none"
+                    }}
+                    className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor"
+                  >
                     <div
                       className="process-icon rounded-custom p-3"
-                      style={{ border: "1px solid rgb(138 138 138)" }}
+                      style={{ border: "1px solid rgb(138 138 138)",background:"#E0F7FA" }}
                     >
-                      <span className="h2 mb-0 text-light fw-bold">2</span>
+                      <span className="h2 mb-0 fw-bold numClr" style={{color:"black"}}>2</span>
                     </div>
-                    <h3 className="h5">Transfer GC Logs to GCeasy</h3>
+                    <h3 className="h3">Transfer GC Logs to GCeasy</h3>
                     <p className="" style={{ marginBottom: "67px" }}>
+                    <span className="" style={{color:"black"}}>
                       Transfer the generated GC logs to GCeasy and instantly
                       access top-tier GC reports.
+                      </span>
                     </p>
+                    
                   </div>
                 </div>
+
+                {/* Third card with hover logic */}
                 <div className="dots-line first "></div>
-                <div className="col-md-6 col-lg-3">
-                  <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 mb-md-0 hovercolor">
+                <div
+                  className="col-md-6 col-lg-3"
+                  onMouseEnter={() => handleMouseEnter(3)}
+                  onMouseLeave={handleMouseLeave}
+                >
+                  <div
+                    style={{
+                      background: hoveredCard === 3 ? "white" : "none"
+                    }}
+                    className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor"
+                  >
                     <div
                       className="process-icon rounded-custom p-3"
-                      style={{ border: "1px solid rgb(138 138 138)" }}
+                      style={{ border: "1px solid rgb(138 138 138)", background:"#E0F7FA" }}
                     >
-                      <span className="h2 mb-0 text-light fw-bold">3</span>
+                      <span className="h2 mb-0 fw-bold numClr" style={{color:"black"}}>3</span>
                     </div>
-                    <h3 className="h5">Employ JMO</h3>
-                    <p className="" style={{ marginBottom: "67px" }}>
-                      For proactive analysis of numerous JVMs&apos; GC logs,
+                    <h3 className="h3">Employ JMO</h3>
+                    <p className="mt-4" style={{ marginBottom: "67px",color:"gray !important" }}>
+                    <span className="" style={{color:"black"}}>
+                     For proactive analysis of numerous JVMs&apos; GC logs,
                       utilize our JMO tool.
+                      </span>
                     </p>
                   </div>
                 </div>
