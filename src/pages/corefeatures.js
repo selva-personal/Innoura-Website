@@ -1,6 +1,7 @@
 import React from "react";
 
 import SectionTitle from "../components/common/SectionTitle";
+import styles from "./style.module.css";
 
 const CoreFeatures = () => {
   return (
@@ -19,21 +20,23 @@ const CoreFeatures = () => {
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
             <div
-              className="single-feature-promo  p-3 text-center mt-4"
+              className={`single-feature-promo  p-3 text-center mt-4 ${styles.zoomImage}`}
               style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
                 boxShadow: "0 30px 70px 0 rgba(0,15,56,.1)",
               }}
             >
-              <div className="feature-icon icon-center1 pb-5 rounded-custom ">
+              <div className={`feature-icon icon-center1 pb-5 rounded-custom`}>
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
+                  className={`${styles.zoomImage}`}
                   src="/service/capacity-planninf-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
                 />
               </div>
+
               <div className="feature-info-wrap">
                 <h3 className="h5">Capacity Planning</h3>
                 <p>
@@ -45,7 +48,7 @@ const CoreFeatures = () => {
           </div>
           <div className="col-lg-4 col-md-6">
             <div
-              className="single-feature-promo  p-3 text-center mt-4"
+              className={`single-feature-promo  p-3 text-center mt-4 ${styles.zoomImage}`}
               style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
@@ -55,6 +58,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
+                  className={`${styles.zoomImage}`}
                   src="/service/load_testing.png"
                   alt="icons"
                   style={{ width: "70%" }}
@@ -71,7 +75,7 @@ const CoreFeatures = () => {
           </div>
           <div className="col-lg-4 col-md-6">
             <div
-              className="single-feature-promo  p-3 text-center mt-4"
+              className={`single-feature-promo  p-3 text-center mt-4 ${styles.zoomImage}`}
               style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
@@ -81,6 +85,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
+                  className={`${styles.zoomImage}`}
                   src="/service/performance-monitoring-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
@@ -99,7 +104,7 @@ const CoreFeatures = () => {
         <div className="row justify-content-center">
           <div className="col-lg-4 col-md-6">
             <div
-              className="single-feature-promo  p-3 text-center mt-4"
+              className={`single-feature-promo  p-3 text-center mt-4 ${styles.zoomImage}`}
               style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
@@ -109,6 +114,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
+                  className={`${styles.zoomImage}`}
                   src="/service/performance-optimization-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}
@@ -125,7 +131,7 @@ const CoreFeatures = () => {
           </div>
           <div className="col-lg-4 col-md-6">
             <div
-              className="single-feature-promo  p-3 text-center mt-4"
+              className={`single-feature-promo  p-3 text-center mt-4 ${styles.zoomImage}`}
               style={{
                 borderRadius: "6px",
                 backgroundColor: "#fff",
@@ -135,6 +141,7 @@ const CoreFeatures = () => {
               <div className="feature-icon icon-center1 pb-5 rounded-custom ">
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
+                  className={`${styles.zoomImage}`}
                   src="/service/scalability-solutions-features_2.png"
                   alt="icons"
                   style={{ width: "70%" }}

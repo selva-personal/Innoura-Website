@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import React from "react";
+import styles from "./style.module.css";
 
 
 // import SectionTitle from "../components/common/SectionTitle";
@@ -27,13 +28,14 @@ const SlptFeatureSecond = () => {
           </div>
           <div className="row align-items-center">
             <div className="col-lg-4 col-md-6">
-              <div className="position-relative">
+              <div className={`position-relative ${styles.zoomImage}`}>
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
                 <div className="    ">
                   <img
                     src="/slpt/mirror-test-features.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "18%" }}
+                    className={`${styles.zoomImage}`}
                   />
                 </div>
                   <h3 className="h5">Mirror Test</h3>
@@ -48,10 +50,11 @@ const SlptFeatureSecond = () => {
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
-              <div className="position-relative">
+            <div className={`position-relative ${styles.zoomImage}`}>
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0">
-                <div className="    ">
+                <div className="">
                   <img
+                   className={`${styles.zoomImage}`}
                     src="/slpt/APM-Integration-and-Server-side-Metrics.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "16%" }}
@@ -66,11 +69,11 @@ const SlptFeatureSecond = () => {
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
-              <div className="position-relative">
+            <div className={`position-relative ${styles.zoomImage}`}>
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
-                
-                  <div className="    ">
+                  <div className="">
                   <img
+                   className={`${styles.zoomImage}`}
                     src="/slpt/Test-Environment-Integration.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "16%" }}
@@ -91,10 +94,11 @@ const SlptFeatureSecond = () => {
           </div>
           <div className="row align-items-center justify-content-center" style={{marginTop:"60px"}}>
             <div className="col-lg-4 col-md-6">
-              <div className="position-relative">
+            <div className={`position-relative ${styles.zoomImage}`}>
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
                 <div className="    ">
                   <img
+                   className={`${styles.zoomImage}`}
                     src="/slpt/Test-Script-Generation-via-Postman.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "16%" }}
@@ -112,10 +116,11 @@ const SlptFeatureSecond = () => {
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
-              <div className="position-relative">
+            <div className={`position-relative ${styles.zoomImage}`}>
                 <div className="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
                 <div className="    ">
                   <img
+                   className={`${styles.zoomImage}`}
                     src="/slpt/On-Demand-Profiling-Integration.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "16%" }}

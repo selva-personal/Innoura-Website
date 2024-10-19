@@ -11,4 +11,18 @@
     color: #ccc;
   }
 
+  .zoomImage{
+    transition: transform 0.3s ease; 
+  }
+
+  .zoomImage:hover {
+    transform: scale(1.1);
+  }
+
+  .zoomIcon {
+    transition: transform 0.3s ease;
+  }
   
+  .cardIcon:hover .zoomIcon {
+    transform: scale(1.2); 
+  }

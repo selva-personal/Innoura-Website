@@ -33,9 +33,9 @@ export default function BenifitsContProfiling() {
                   <div className="col-lg-6">
                     <div className="row mb--200">
                       <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
-                            <img src="/cont-profile/Proactive-Performance-Management.png" alt="icon" style={{width:"70%"}} />
+                        <div className="game-service-wrapper mb-4" >
+                          <div className="game-service-icon mb-2" style={{backgroundColor:"#ff3951"}}>
+                            <img src="/cont-profile/Proactive-Performance-Management.png" alt="icon" style={{width:"70%", }} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                             Proactive Performance Management
@@ -50,7 +50,7 @@ export default function BenifitsContProfiling() {
                       </div>
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
+                          <div className="game-service-icon mb-2" style={{backgroundColor:"#3951ff"}}>
                             <img src="/cont-profile/cost-efficiency.png" alt="cost-efficiency" style={{width:"70%"}} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
@@ -67,7 +67,7 @@ export default function BenifitsContProfiling() {
                     <div className="row mt--200">
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
+                          <div className="game-service-icon mb-2" style={{backgroundColor:"#7139ff"}}>
                             <img src="/cont-profile/Enhanced-User-Experience.png" alt="icon"  style={{width:"70%"}}/>
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
@@ -80,7 +80,7 @@ export default function BenifitsContProfiling() {
                       </div>
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2">
+                          <div className="game-service-icon mb-2" style={{backgroundColor:"#fffe00b3"}}>
                             <img src="/cont-profile/innovative-tech.png" alt="icon" style={{width:"70%"}}/>
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">

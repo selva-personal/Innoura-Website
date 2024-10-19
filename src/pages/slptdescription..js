@@ -23,11 +23,16 @@ const SlptDescription = ({ bgDark }) => {
                 title="Advanced Solutions for Performance Testing"
                 desc="Improve app performance through thorough testing, enhancing user experience, and minimizing costs."
               /> */}
+               <h1 style={{fontSize:"71px", color:"#0fb1e8"}}>
+               Shift Left Perf Testing{" "}
+                <span style={{color:"#0fb1e8"}}>(SLPT)</span>
+              </h1>
+              <br />
                <div className="mk-title">
-              <h1 >
+              <h3 >
               Advanced Solutions for  {" "}
                 <span className="" style={{color:"#2465ff"}}> Continuous Performance Testing</span>
-              </h1>
+              </h3>
             </div>
             <div className="mk-hero-content">
               <p className="mb-4  ">
