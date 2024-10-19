@@ -65,7 +65,8 @@
 //Service
 .digi-service-single {
   img {
-    margin-bottom: 24px;
+    margin-bottom: 24px; 
+    transition: transform 0.3s ease; 
   }
   background-color: #fff;
   border-radius: 8px;
@@ -86,6 +87,10 @@
     background-color: #fff;
     border: 1px solid transparent;
     box-shadow: 14px 14px 56px rgba(33, 38, 106, 0.1);
+
+    img {
+      transform: scale(1.2); 
+    }
   }
 }
 //News Letter

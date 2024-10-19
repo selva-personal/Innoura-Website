@@ -1,5 +1,5 @@
 // import { service_faq } from "@utils/data";
-import Image from "next/image";
+// import Image from "next/image";
 
 import React from "react";
 
@@ -131,7 +131,10 @@ export default function ServiceFAQ() {
           <div className="row justify-content-center">
             <div className="col-md-10 col-lg-6">
               <div className="section-heading text-center">
-                <h4 className="h5 text-primary">FAQ</h4>
+                <br />
+                <div className="mt-5">
+                <h4 className="h5 text-primary mt-5">FAQ</h4>
+                </div>
                 <h2>Frequently Asked Questions</h2>
                 <p>
                   Conveniently mesh cooperative services via magnetic
@@ -201,10 +204,11 @@ export default function ServiceFAQ() {
             </div>
             <div className="col-lg-6">
               <div className="text-center mt-4 mt-lg-0 mt-md-0">
-                <Image
+                {/* Home FAQ */}
+                <img
                   width={636}
                   height={522}
-                  src="/faq.svg"
+                  src="/faq2.png"
                   alt="faq"
                   className="img-fluid"
                 />

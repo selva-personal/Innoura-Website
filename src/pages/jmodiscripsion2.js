@@ -21,12 +21,17 @@ const JmoDescription2 = () => {
                 desc="Proactively coordinate quality quality vectors vis-a-vis
                   supply chains. Quickly engage client-centric web services."
               /> */}
-              <h1 className="display-4 fw-bold mk-title textcolorlanding">
-                Advanced Memory Management Using{" "}
+               <h1 style={{fontSize:"71px", color:"#64cdac"}}>
+               Java Memory Optimizer   {" "}
+                <span className="" style={{color:"#64cdac"}}> (JMO)</span>
+              </h1>
+              <h3 className="mt-5">
+                Advanced Memory Management Using 
+                <br />{" "}
                 <span className="" style={{ color: "#2465ff" }}>
                   AI-GC Analyzer
                 </span>
-              </h1>
+              </h3>
               <p className="mb-4  textcolorlanding">
                 Optimize JMO performance effortlessly with AI-driven insights
                 and tailored heap settings recommendations.

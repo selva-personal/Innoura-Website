@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { TbSettingsShare } from "react-icons/tb";
+// import { TbSettingsShare } from "react-icons/tb";
 
 export default function DigiSerives() {
   return (
@@ -26,11 +26,11 @@ export default function DigiSerives() {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-            <div className="process-icon-2">
-                  <i className="">
-                    <TbSettingsShare  style={{color:"red", fontSize:"52px"}}/>
-                  </i>
-            </div>
+              <img
+                src="/icons/performanceEngineering.png"
+                alt="chaos"
+                style={{ width: "20%" }}
+              />
               <h3 className="h5 mt-4">Performance Engineering</h3>
               <p>
                 Performance Engineering involves methodically designing,
@@ -50,9 +50,13 @@ export default function DigiSerives() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img  src="/icons/chaos.png" alt="chaos" style={{width:"20%"}} />
+              <img
+                src="/icons/chaos.png"
+                alt="chaos"
+                style={{ width: "20%" }}
+              />
               <h3 className="h5 mt-2">Performance Testing</h3>
-              
+
               <p>
                 Performance Testing evaluates system responsiveness,
                 scalability, reliability under varied conditions, including
@@ -71,7 +75,10 @@ export default function DigiSerives() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-3.svg" alt="icon" />
+              <img
+                src="/icons/chaos_Engineering_1.png"
+                alt="chaos_Engineering_1"
+              />
               <h3 className="h5">Chaos Engineering</h3>
               <p>
                 Chaos Engineering deliberately induces system failures to reveal
@@ -90,7 +97,7 @@ export default function DigiSerives() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/d-4.svg" alt="icon" />
+              <img src="/icons/cyber_1.png" alt="cyber_1" />
               <h3 className="h5">Cyber Security</h3>
               <p>
                 Cyber Security is to protect digital systems, networks, and data
@@ -112,7 +119,7 @@ export default function DigiSerives() {
         <div className="" style={{ textAlign: "center" }}>
           <Link href={{ pathname: "/services" }} className="">
             <div className="btn rounded-pill bg-orange me-3 mt-4">
-              Explore More
+              Know More
             </div>
           </Link>
         </div>
