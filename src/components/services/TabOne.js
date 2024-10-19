@@ -1,12 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 
-import Link from "next/link";
+// import Link from "next/link";
 // import { FiArrowRight } from "react-icons/fi";
 
 import SectionTitle from "../common/SectionTitle";
 // import { service_list } from "@utils/data";
 import { FaCheckCircle } from "react-icons/fa";
-import styles from "./style.module.css"
+import styles from "./style.module.css";
 
 const TabOne = ({ setService, service }) => {
   return (
@@ -33,122 +33,126 @@ const TabOne = ({ setService, service }) => {
               role="tablist"
             >
               <li className="nav-item">
-                <Link href="#!">
-                  <div
-                    className="nav-link active "
-                    to="#tab-1"
-                    data-bs-toggle="tab"
-                    data-bs-target="#tab-1"
-                    role="tab"
-                    aria-selected="false"
-                    onClick={() => {
-                      setService("Performance Engineering");
-                    }}
-                    style={{
-                      backgroundColor:
-                        service === "Performance Engineering"
-                          ? "#175cff"
-                          : "hsla(0, 0%, 85%, .25)",
-                      color:
-                        service === "Performance Engineering"
-                          ? "white"
-                          : "#575757",
-                      border:
-                        service === "Performance Engineering"
-                          ? "2px solid hsla(0, 0%, 85%, .2)"
-                          : "#175cff",
-                          
-                    }}
-                  >
+                {/* <Link href="#!"> */}
+                <div
+                  className="nav-link active "
+                  to="#tab-1"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tab-1"
+                  role="tab"
+                  aria-selected="false"
+                  onClick={() => {
+                    setService("Performance Engineering");
+                  }}
+                  style={{
+                    backgroundColor:
+                      service === "Performance Engineering"
+                        ? "#175cff"
+                        : "hsla(0, 0%, 85%, .25)",
+                    color:
+                      service === "Performance Engineering"
+                        ? "white"
+                        : "#575757",
+                    border:
+                      service === "Performance Engineering"
+                        ? "2px solid hsla(0, 0%, 85%, .2)"
+                        : "#175cff",
+                  }}
+                >
+                  <span style={{ cursor: "pointer" }}>
                     Performance Engineering
-                  </div>
-                </Link>
+                  </span>
+                </div>
+                {/* </Link> */}
               </li>
               <li className="nav-item">
-                <Link href="#!">
-                  <div
-                    className="nav-link"
-                    to="#tab-2"
-                    data-bs-toggle="tab"
-                    data-bs-target="#tab-2"
-                    role="tab"
-                    aria-selected="false"
-                    onClick={() => {
-                      setService("Performance Testing");
-                    }}
-                    style={{
-                      backgroundColor:
-                        service === "Performance Testing"
-                          ? "#175cff"
-                          : "hsla(0, 0%, 85%, .25)",
-                      color:
-                        service === "Performance Testing" ? "white" : "#575757",
-                      border:
-                        service === "Performance Testing"
-                          ? "2px solid hsla(0, 0%, 85%, .2)"
-                          : "#175cff",
-                    }}
-                  >
+                {/* <Link href="#!"> */}
+                <div
+                  className="nav-link"
+                  to="#tab-2"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tab-2"
+                  role="tab"
+                  aria-selected="false"
+                  onClick={() => {
+                    setService("Performance Testing");
+                  }}
+                  style={{
+                    backgroundColor:
+                      service === "Performance Testing"
+                        ? "#175cff"
+                        : "hsla(0, 0%, 85%, .25)",
+                    color:
+                      service === "Performance Testing" ? "white" : "#575757",
+                    border:
+                      service === "Performance Testing"
+                        ? "2px solid hsla(0, 0%, 85%, .2)"
+                        : "#175cff",
+                  }}
+                >
+                  <span style={{ cursor: "pointer" }}>
+                    {" "}
                     Performance Testing
-                  </div>
-                </Link>
+                  </span>
+                </div>
+                {/* </Link> */}
               </li>
               <li className="nav-item">
-                <Link href="#!">
-                  <div
-                    className="nav-link"
-                    to="#tab-3"
-                    data-bs-toggle="tab"
-                    data-bs-target="#tab-3"
-                    role="tab"
-                    aria-selected="false"
-                    onClick={() => {
-                      setService("Chaos Engineering");
-                    }}
-                    style={{
-                      backgroundColor:
-                        service === "Chaos Engineering"
-                          ? "#175cff"
-                          : "hsla(0, 0%, 85%, .25)",
-                      color:
-                        service === "Chaos Engineering" ? "white" : "#575757",
-                      border:
-                        service === "Chaos Engineering"
-                          ? "2px solid hsla(0, 0%, 85%, .2)"
-                          : "#175cff",
-                    }}
-                  >
-                    Chaos Engineering
-                  </div>
-                </Link>
+                {/* <Link href="#!"> */}
+                <div
+                  className="nav-link"
+                  to="#tab-3"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tab-3"
+                  role="tab"
+                  aria-selected="false"
+                  onClick={() => {
+                    setService("Chaos Engineering");
+                  }}
+                  style={{
+                    backgroundColor:
+                      service === "Chaos Engineering"
+                        ? "#175cff"
+                        : "hsla(0, 0%, 85%, .25)",
+                    color:
+                      service === "Chaos Engineering" ? "white" : "#575757",
+                    border:
+                      service === "Chaos Engineering"
+                        ? "2px solid hsla(0, 0%, 85%, .2)"
+                        : "#175cff",
+                  }}
+                >
+                  <span style={{ cursor: "pointer" }}> Chaos Engineering </span>
+                </div>
+                {/* </Link> */}
               </li>
               <li className="nav-item">
-                <Link href="#!">
-                  <div
-                    className="nav-link"
-                    to="#tab-4"
-                    data-bs-toggle="tab"
-                    data-bs-target="#tab-4"
-                    role="tab"
-                    aria-selected="false"
-                    onClick={() => {
-                      setService("Cyber Security");
-                    }}
-                    style={{
-                      backgroundColor:
-                        service === "Cyber Security"
-                          ? "#175cff"
-                          : "hsla(0, 0%, 85%, .25)",
-                      color: service === "Cyber Security" ? "white" : "#575757",
-                      border:
-                        service === "Cyber Security"
-                          ? "2px solid hsla(0, 0%, 85%, .2)"
-                          : "#175cff",
-                    }}
-                  >
-                    Cyber Security
-                  </div>
-                </Link>
+                {/* <Link href="#!"> */}
+                <div
+                  className="nav-link"
+                  to="#tab-4"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tab-4"
+                  role="tab"
+                  aria-selected="false"
+                  onClick={() => {
+                    setService("Cyber Security");
+                  }}
+                  style={{
+                    backgroundColor:
+                      service === "Cyber Security"
+                        ? "#175cff"
+                        : "hsla(0, 0%, 85%, .25)",
+                    color: service === "Cyber Security" ? "white" : "#575757",
+                    border:
+                      service === "Cyber Security"
+                        ? "2px solid hsla(0, 0%, 85%, .2)"
+                        : "#175cff",
+                  }}
+                >
+                  <span style={{ cursor: "pointer" }}> Cyber Security </span>
+                </div>
+                {/* </Link> */}
               </li>
             </ul>
             <div className="tab-content" id="nav-tabContent">
@@ -225,7 +229,7 @@ const TabOne = ({ setService, service }) => {
               )}
 
               {service === "Performance Testing" && (
-                <div className="tab-pane fade pt-60 active show" >
+                <div className="tab-pane fade pt-60 active show">
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <img
@@ -293,7 +297,7 @@ const TabOne = ({ setService, service }) => {
                 </div>
               )}
               {service === "Chaos Engineering" && (
-                <div className="tab-pane fade pt-60 active show" >
+                <div className="tab-pane fade pt-60 active show">
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
@@ -360,7 +364,7 @@ const TabOne = ({ setService, service }) => {
                 </div>
               )}
               {service === "Cyber Security" && (
-                <div className="tab-pane fade pt-60 active show" >
+                <div className="tab-pane fade pt-60 active show">
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <img

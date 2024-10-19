@@ -1,9 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
-import React from 'react';
+import React from "react";
 
-import Link from 'next/link';
+import Link from "next/link";
 
-import { blogFeatureData } from '../../utils/data';
+import { blogFeatureData } from "../../utils/data";
 
 const BlogFeature = () => {
   return (
@@ -127,7 +127,7 @@ const BlogFeature = () => {
           {blogFeatureData.map((blog, i) => (
             <div key={i + 1} className="col-lg-4 col-md-6">
               <div className="single-article rounded-custom my-3">
-                <div >
+                <div>
                   <div className="article-img">
                     <img
                       width={414}
@@ -146,7 +146,7 @@ const BlogFeature = () => {
                       {blog.type}
                     </a>
                   </div> */}
-                  <Link href={`/${blog.path}`} >
+                  <Link href={`/${blog.path}`}>
                     <div>
                       <h2 className="h5 article-title limit-2-line-text">
                         {blog.header}
@@ -154,14 +154,17 @@ const BlogFeature = () => {
                     </div>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
-                
-         
-
-                 <div style={{display:"flex", width:"100%" , justifyContent:"space-between"}}>
-                  <div style={{ }}>
-                  <a href="#!">
-                    <div className="d-flex align-items-center pt-4">
-                      {/* <div className="avatar">
+                  <div
+                    style={{
+                      display: "flex",
+                      width: "100%",
+                      justifyContent: "space-between",
+                    }}
+                  >
+                    <div style={{}}>
+                      {/* <a href="#!"> */}
+                      <div className="d-flex align-items-center pt-4">
+                        {/* <div className="avatar">
                         <img
                           src={blog.profilePic}
                           alt="avatar"
@@ -169,24 +172,33 @@ const BlogFeature = () => {
                           className="img-fluid rounded-circle me-3"
                         />
                       </div> */}
-                      <div className="avatar-info">
-                        <h6 className="mb-0 avatar-name" style={{cursor:"initial"}}>{blog.author} </h6>
-                        <span className="small fw-medium text-muted" style={{cursor:"initial"}}>
-                          {blog.data}
-                        </span>
+                        <div className="avatar-info">
+                          <h6
+                            className="mb-0 avatar-name"
+                            style={{ cursor: "initial" }}
+                          >
+                            {blog.author}{" "}
+                          </h6>
+                          <span
+                            className="small fw-medium text-muted"
+                            style={{ cursor: "initial" }}
+                          >
+                            {blog.data}
+                          </span>
+                        </div>
                       </div>
+                      {/* </a> */}
                     </div>
-                  </a>
+                    <div style={{ paddingTop: "24px" }}>
+                      <h6
+                        className="mb-0 avatar-name"
+                        style={{ marginBottom: "0px", color: "#0b163f" }}
+                      >
+                        Reading Time
+                      </h6>
+                      <p style={{ marginBottom: "0px" }}>{blog.readingTime}</p>
+                    </div>
                   </div>
-                  <div style={{ paddingTop:"24px"}}>
-                  <h6 className="mb-0 avatar-name" style={{marginBottom:"0px", color:"#0b163f"}}>Reading Time</h6>
-                    <p style={{marginBottom:"0px"}}>{blog.readingTime}</p>
-
-
-
-
-                    </div>
-                 </div>
                 </div>
               </div>
             </div>

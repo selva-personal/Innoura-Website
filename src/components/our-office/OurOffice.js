@@ -2,7 +2,7 @@ import React from "react";
 
 const OurOffice = () => {
   return (
-    <section className="office-address-section ptb-120">
+    <section className="office-address-section">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-12">
@@ -103,6 +103,7 @@ const OurOffice = () => {
           </div> */}
         </div>
       </div>
+      <div className="pb-120"></div>
     </section>
   );
 };

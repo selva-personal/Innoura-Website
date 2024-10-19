@@ -5,23 +5,22 @@ import { FiArrowRight } from "react-icons/fi";
 // import {  FaFingerprint } from "react-icons/fa";
 import Circle from "@components/common/Circle";
 
-
 const JmoThree = () => {
   const handleScroll = (e) => {
-    e.preventDefault(); 
+    e.preventDefault();
     const section = document.getElementById("digi-contact");
-    section.scrollIntoView({ behavior: "smooth" }); 
+    section.scrollIntoView({ behavior: "smooth" });
   };
   return (
     <>
-      <section className="why-choose-us " style={{marginTop:"100px"}}>
+      <section className="why-choose-us " style={{ marginTop: "100px" }}>
         <div className="container">
           <div className="row justify-content-lg-between align-items-center">
             <div className="col-lg-5 col-12">
               <div className="why-choose-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fas text-white">
-                  <img src="/jmo/log-analy.svg" alt="icon"/>
+                    <img src="/jmo/log-analy.svg" alt="icon" />
                   </span>
                 </div>
                 <h2>Automated GC Log Analysis</h2>
@@ -47,19 +46,22 @@ const JmoThree = () => {
 
                 <a
                   className="read-more-link text-decoration-none tracking-wider"
-                  href="#digi-contact"  onClick={handleScroll}
+                  href="#digi-contact"
+                  onClick={handleScroll}
                 >
-                  Inquire Now {" "}
-                  <span className="far ms-2 mb-1">
-                    <FiArrowRight />
-                  </span>
+                  <div className="read-more-link text-decoration-none">
+                    Inquire Now
+                    <i>
+                      <FiArrowRight />
+                    </i>
+                  </div>
                 </a>
               </div>
             </div>
             <div className="col-lg-6 col-12">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
                 <img
-                style={{borderRadius:"20px"}}
+                  style={{ borderRadius: "20px" }}
                   width={636}
                   height={464}
                   // layout="responsive"
@@ -72,8 +74,6 @@ const JmoThree = () => {
           </div>
         </div>
       </section>
-     
-  
 
       <section className="image-feature pt-60 pb-120">
         <div className="container">
@@ -82,7 +82,7 @@ const JmoThree = () => {
               <div className="feature-img-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fal text-white">
-                   <img src="/jmo/robust-jmo.svg" alt="icon"/>
+                    <img src="/jmo/robust-jmo.svg" alt="icon" />
                   </span>
                 </div>
                 <h2>Robust JMO GC Log Analyzer</h2>
@@ -113,8 +113,19 @@ const JmoThree = () => {
                         <Circle />
                       </div>
 
+                      <div>Java versions from 1.2 to 22 are compatible.</div>
+                    </div>
+                  </li>
+                  <li>
+                    <div style={{ display: "flex" }}>
                       <div>
-                      Java versions from 1.2 to 22 are compatible.
+                        <Circle />
+                      </div>
+
+                      <div>
+                        {" "}
+                        JVM providers including Oracle, IBM, HP, Azul, and
+                        OpenJDK are supported.
                       </div>
                     </div>
                   </li>
@@ -126,7 +137,8 @@ const JmoThree = () => {
 
                       <div>
                         {" "}
-                        JVM providers including Oracle, IBM, HP, Azul, and OpenJDK are supported.
+                        Android GC logs, such as Dalvik GC Log and Android
+                        Runtime (ART) GC Log, are compatible.
                       </div>
                     </div>
                   </li>
@@ -136,10 +148,7 @@ const JmoThree = () => {
                         <Circle />
                       </div>
 
-                      <div>
-                        {" "}
-                        Android GC logs, such as Dalvik GC Log and Android Runtime (ART) GC Log, are compatible.
-                      </div>
+                      <div> Unified GC logging format is supported.</div>
                     </div>
                   </li>
                   <li>
@@ -148,25 +157,9 @@ const JmoThree = () => {
                         <Circle />
                       </div>
 
-                      <div>
-                        {" "}
-                        Unified GC logging format is supported.
-                      </div>
+                      <div> All types of memory settings are accommodated.</div>
                     </div>
                   </li>
-                  <li>
-                    <div style={{ display: "flex" }}>
-                      <div>
-                        <Circle />
-                      </div>
-
-                      <div>
-                        {" "}
-                        All types of memory settings are accommodated.
-                      </div>
-                    </div>
-                  </li>
-                  
                 </ul>
 
                 <a
@@ -174,17 +167,19 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none d-block mt-4 tracking-wider"
                   onClick={handleScroll}
                 >
-                  Inquire Now {" "}
-                  <span className="far ms-2 mb-1">
-                    <FiArrowRight />
-                  </span>
+                <div className="read-more-link text-decoration-none">
+                    Inquire Now
+                    <i>
+                      <FiArrowRight />
+                    </i>
+                  </div>
                 </a>
               </div>
             </div>
             <div className="col-lg-6 col-12 order-lg-0">
               <div className="feature-img-holder mt-4 mt-lg-0 mt-xl-0">
                 <img
-                style={{borderRadius:"20px"}}
+                  style={{ borderRadius: "20px" }}
                   width={636}
                   height={492}
                   // layout="responsive"
