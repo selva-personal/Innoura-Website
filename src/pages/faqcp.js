@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+// import Image from "next/image";
 
 const FaqCP = () => {
   return (
@@ -11,8 +11,7 @@ const FaqCP = () => {
               <h4 className="h5 text-primary">FAQ</h4>
               <h2>Frequently Asked Questions</h2>
               <p>
-                Conveniently mesh cooperative services via magnetic outsourcing.
-                Dynamically grow value whereas accurate e-commerce vectors.{" "}
+              Have questions? Our FAQ section provides clear answers to common inquiries, helping you understand our services and support better.{" "}
               </p>
             </div>
           </div>
@@ -59,10 +58,10 @@ const FaqCP = () => {
           </div>
           <div className="col-lg-6">
             <div className="text-center mt-4 mt-lg-0 mt-md-0">
-              <Image
+              <img
                 width={636}
                 height={522}
-                src="/faq.svg"
+                src="/faq2.png"
                 alt="faq"
                 className="img-fluid"
               />

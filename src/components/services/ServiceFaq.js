@@ -137,9 +137,7 @@ export default function ServiceFAQ() {
                 </div>
                 <h2>Frequently Asked Questions</h2>
                 <p>
-                  Conveniently mesh cooperative services via magnetic
-                  outsourcing. Dynamically grow value whereas accurate
-                  e-commerce vectors.{" "}
+                Have questions? Our FAQ section provides clear answers to common inquiries, helping you understand our services and support better.{" "}
                 </p>
               </div>
             </div>

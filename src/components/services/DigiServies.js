@@ -31,7 +31,7 @@ export default function DigiSerives() {
                 alt="chaos"
                 style={{ width: "20%" }}
               />
-              <h3 className="h5 mt-4">Performance Engineering</h3>
+              <h3 className="h5 mt-2">Performance Engineering</h3>
               <p>
                 Performance Engineering involves methodically designing,
                 developing, and fine-tuning systems to meet specific performance

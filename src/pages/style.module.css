@@ -26,3 +26,7 @@
   .cardIcon:hover .zoomIcon {
     transform: scale(1.2); 
   }
+
+  .blogHeader{
+    cursor: pointer;
+  }
