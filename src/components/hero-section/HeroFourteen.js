@@ -57,8 +57,8 @@ export default function HeroFourteen() {
                     className=""
                   />
                 </li>
-                <li>
-                  <img src="/digital-marketing/hero-shape-2.png" alt="shape" />
+                <li className="" style={{marginLeft:"98px", marginBottom:"183px"}}>
+                  <img src="/digital-marketing/hero-shape-2_2.png" alt="shape" style={{borderRadius:"15px"}}/>
                 </li>
                 <li>
                   <img src="/digital-marketing/hero-shape-3.png" alt="shape" />
