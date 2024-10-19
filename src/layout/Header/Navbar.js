@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 // import Image from "next/image";
 import Link from "next/link";
 import { HiMenu, HiOutlineX } from "react-icons/hi";
-import mobileLogo from "../../../public/logo/innoura_logo_2.png"
+import mobileLogo from "../../../public/logo/innouraLogo_1.png"
 
 import OffCanvasMenu from "./OffCanvasMenu";
 import { navHomeOne } from "../../utils/data";
@@ -44,8 +44,8 @@ const Navbar = ({ navDark, insurance, classOption }) => {
               {scroll > headerTop || !navDark ? (
                 <div style={{ width: "60%" }}>
                   <img
-                    src="/logo/innoura_logo_2.png"
-                    alt="logo"
+                    src="/logo/innouraLogo_1.png"
+                    alt="innouraLogo"
                     className="img-fluid logo-color"
                   />
                 </div>
@@ -222,7 +222,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                     width={121}
                     height={36}
                     src={mobileLogo.src}
-                    alt="logtftgygo"
+                    alt="InnouraLogo"
                     className="img-fluid ps-2"
                   />
                 </div>
