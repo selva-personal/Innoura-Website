@@ -5,7 +5,7 @@ import { ourTeam } from '../../utils/data';
 
 const OurTeam = () => {
   return (
-    <section id="our-team" className="team-section ptb-120">
+    <section id="our-team" className="team-section ptb-100">
       <div className="container">
         <div className="row justify-content-center tracking-wider" id="meet-team-contact">
           <div className="col-lg-6 col-md-12">

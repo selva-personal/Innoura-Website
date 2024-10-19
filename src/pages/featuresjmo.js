@@ -59,7 +59,7 @@ const JmoFeatures = () => {
                       <p>
                         Supply comprehensive aid for navigating the latest
                         iterations of Java, including optimizing strategies like
-                        the G1 garbage collector.{" "}
+                        the G1 garbage collector{" "}
                       </p>
                     </li>
                     <li className="py-3">
@@ -115,8 +115,7 @@ const JmoFeatures = () => {
                         </div>
                       </div>
                       <p>
-                      
-                      Java 9 introduced modifications to GC logging, and we demonstrate exceptional proficiency in adapting to and supporting its revised format.{" "}
+                      Java 9 introduced modifications to GC logging, and we demonstrate exceptional proficiency in adapting to and supporting its revised format{" "}
                       </p>
                     </li>
                     <li className="py-3">
