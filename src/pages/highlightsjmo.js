@@ -105,7 +105,7 @@ const HighlightsJmo = () => {
                   <div className="section-heading text-center">
                     <h4 className="h5 text-primary">Process</h4>
                     <h2>Implement Java GC Logs</h2>
-                    <p>
+                    <p style={{color:"black"}}>
                       Initiate GC logging effortlessly to analyze JVM memory
                       behavior and optimize garbage collection for improved
                       application performance{" "}

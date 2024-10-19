@@ -2,6 +2,7 @@ import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
 import React from "react";
 import { FiArrowRight } from "react-icons/fi";
+import styles from "./style.module.css";
 
 export default function DigiBlog() {
   return (
@@ -29,15 +30,20 @@ export default function DigiBlog() {
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-12 col-md-12">
-            <SectionTitle  subtitle=""  title={<span>Check Our Latest <span style={{ color: '#fd035a' }}>Blogs</span></span>}  />
+            <SectionTitle
+              subtitle=""
+              title={
+                <span>
+                  Check Our Latest{" "}
+                  <span style={{ color: "#fd035a" }}>Blogs</span>
+                </span>
+              }
+            />
           </div>
           <div className="col-lg-4 col-md-6">
-            
             <div className="digi-blog-single border p-3 rounded mb-4 mb-lg-4">
-              
               <div>
                 <div>
-                  
                   <div className="digi-blog-thumb">
                     <img
                       src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg"
@@ -51,10 +57,12 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2024
                     </span>
-                    <h4>
-                      Unveiling the Power of Performance Testing: Ensuring
-                      Software Excellence Through Stress Testing
-                    </h4>
+                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing">
+                      <h4 className={`${styles.hoverLink}`}>
+                        Unveiling the Power of Performance Testing: Ensuring
+                        Software Excellence Through Stress Testing
+                      </h4>
+                    </Link>
                     <p>
                       In software development, high-performance apps are
                       crucial. Stress testing uncovers weaknesses, enhancing
@@ -90,10 +98,12 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>24 Apr, 2024
                     </span>
-                    <h4>
-                      Comprehending GC Log Analyzer: An In-depth Exploration of
-                      Garbage Collection Log Analysis Tools
-                    </h4>
+                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools">
+                      <h4 className={`${styles.hoverLink}`}>
+                        Comprehending GC Log Analyzer: An In-depth Exploration
+                        of Garbage Collection Log Analysis Tools
+                      </h4>
+                    </Link>
                     <p>
                       Garbage collection (GC) is essential in managing memory
                       for Java applications. Analyzing logs helps optimize
@@ -130,10 +140,12 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>28 Apr, 2024
                     </span>
-                    <h4>
-                      Software Performance Excellence: The Power of Continuous
-                      Profiling and Runtime Analysis with Datadog
-                    </h4>
+                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog">
+                      <h4 className={`${styles.hoverLink}`}>
+                        Software Performance Excellence: The Power of Continuous
+                        Profiling and Runtime Analysis with Datadog
+                      </h4>
+                    </Link>
                     <p>
                       In software development, ensuring top performance is
                       essential. Continuous profiling provides insights.

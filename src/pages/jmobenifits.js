@@ -10,11 +10,11 @@ const JmoBenifits = () => {
     <section className="feature-promo  bg-light" style={{paddingTop:"30px"}}>
         <div className="container">
           <div className="row justify-content-center">
-            <div className="col-lg-6 col-md-10 devopsheading" >
+            <div className="col-lg-6 col-md-10 devopsheading mt-5" >
               <SectionTitle
                 classNam="text-center"
                 title="Definitive DevOps Toolbox Addition"
-                description="Streamline Java GC Analysis with JMO  Engineered by Developers– Your Ultimate DevOps Companion "
+                description={<span style={{fontSize:"15px"}}>Streamline Java GC Analysis with JMO  Engineered by Developers– Your Ultimate DevOps Companion</span>}
               />
             </div>
           </div>
@@ -29,8 +29,6 @@ const JmoBenifits = () => {
                   <h3  style={{fontWeight:"bold"}}>Rapid Memory Diagnosis</h3>
                   <p>
                   Simplify GC log analysis with JMO&apos;s innovative machine learning, which promptly identifies memory leaks, long pauses, and performance concerns.
-
-{" "}
                   </p>
                 </div>
               </div>
@@ -61,7 +59,9 @@ const JmoBenifits = () => {
                   </p>
                 </div>
               </div>
+              <br />
             </div>
+            <br />
           </div>
           
         </div>

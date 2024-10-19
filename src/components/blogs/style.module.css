@@ -1,0 +1,9 @@
+.hoverLink{
+    /* color: black;  */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.hoverLink:hover{
+    color: #175cff !important; 
+}

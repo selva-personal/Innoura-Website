@@ -1,14 +1,14 @@
 import React from "react";
 import Layout from "@layout/Layout";
-
 import PageHeader from "@components/common/PageHeader";
-
+import styles from "./style.module.css"
 
 const UnveilingThePowerOfPerformanceTesting = () => {
   return (
     <Layout title="Unveiling the Power of Performance Testing" desc="This is blog single page">
-     
-      <PageHeader title="Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing" />
+    
+      <PageHeader className={` ${styles.blogHeader}`} title="Unveiling the Power of Performance Testing: Ensuring Software Excellence Through Stress Testing" />
+    
       <section className="blog-details ptb-120">
         <div className="container">
           <div className="row justify-content-between ">

@@ -35,10 +35,10 @@ const SlptFeatureSecond = () => {
                     src="/slpt/mirror-test-features.png"
                     alt="icon"
                     style={{ fontSize: "10px", width: "18%" }}
-                    className={`${styles.zoomImage}`}
+                    className={`${styles.zoomImage} `}
                   />
                 </div>
-                  <h3 className="h5">Mirror Test</h3>
+                  <h3 className="h5 mt-2">Mirror Test</h3>
                   <p className="mb-0">
                   Compares application builds, evaluating performance metrics to detect differences between target and baseline versions.
                   </p>
@@ -78,8 +78,7 @@ const SlptFeatureSecond = () => {
                     alt="icon"
                     style={{ fontSize: "10px", width: "16%" }}
                   />
-                </div>
-                 
+                </div>    
                   <h3 className="h5">Test Environment Integration</h3>
                   <p className="mb-0">
                   Instant creation of test environments, eliminating user effort and enabling testing with provided application data.
