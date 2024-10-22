@@ -86,8 +86,8 @@ const CoreFeatures = () => {
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
                   className={`${styles.zoomImage}`}
-                  src="/service/performance-monitoring-features_2.png"
-                  alt="icons"
+                  src="/service/performance-monitoring.png"
+                  alt="performance-monitoring"
                   style={{ width: "70%" }}
                 />
               </div>
@@ -142,8 +142,8 @@ const CoreFeatures = () => {
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
                   className={`${styles.zoomImage}`}
-                  src="/service/scalability-solutions-features_2.png"
-                  alt="icons"
+                  src="/service/scalability-solutions.png"
+                  alt="scalability-solutions"
                   style={{ width: "70%" }}
                 />
               </div>

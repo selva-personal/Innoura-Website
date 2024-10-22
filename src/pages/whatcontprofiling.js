@@ -24,9 +24,8 @@ const WhatContProfiling = () => {
         <div className="row align-items-center">
           <div className="col-lg-6 col-md-10">
             <div className="hero-content-wrap mt-5 mt-lg-0 mt-xl-0">
-              <h1 className="" style={{fontSize:"71px", color:"#FF6439"
-              }}>
-              Continuous Profiling{" "}
+              <h1 className="" style={{ fontSize: "71px", color: "#FF6439" }}>
+                Continuous Profiling{" "}
               </h1>
               <h3 className="mt-5">
                 <span className="" style={{ color: "#2465ff" }}>
@@ -50,8 +49,8 @@ const WhatContProfiling = () => {
           <div className="col-lg-6 col-md-8 mt-5">
             <div className="hero-img position-relative circle-shape-images">
               <img
-                src="/cont-profile/continous-profiling.png"
-                alt="hero img"
+                src="/continous-profiling.png"
+                alt="continous-profiling"
                 className="img-fluid position-relative z-5"
                 style={{
                   borderRadius: "28px",

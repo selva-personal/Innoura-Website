@@ -22,7 +22,7 @@ export default function SlptFeature() {
                 <div className="row mb--150">
                     <div className="col-lg-4 col-md-6 col-sm-12">
                         <div className="single-payment-step p-4 mb-4 mb-lg-0">
-                            <img src="/slpt/implementation.png" alt="icon" style={{width:"14%"}} />
+                            <img src="/slpt/implement.png" alt="implement" style={{width:"14%"}} />
                             <h6 className="mt-3">Implement</h6>
                             <p className="mb-0">Eliminate licensing and infrastructure setup hassles with SLPT adoption</p>
                         </div>

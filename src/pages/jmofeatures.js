@@ -65,9 +65,9 @@ const JmoThree = () => {
                   width={636}
                   height={464}
                   // layout="responsive"
-                  src="/screen/automatedGc.png"
+                  src="/jmo/automated-gc-log-analysis.png"
                   className="img-fluid"
-                  alt="feature-image"
+                  alt="automated-gc-log-analysis.png"
                 />
               </div>
             </div>
@@ -183,9 +183,9 @@ const JmoThree = () => {
                   width={636}
                   height={492}
                   // layout="responsive"
-                  src="/jmo/robustJMO.png"
+                  src="/jmo/robust-jmo-gc-log-analyzer.png"
                   className="img-fluid"
-                  alt="feature-image"
+                  alt="robust-jmo-gc-log-analyzer"
                 />
               </div>
             </div>

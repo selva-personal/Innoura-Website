@@ -27,8 +27,8 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/icons/performanceEngineering.png"
-                alt="chaos"
+                src="/service/performance-engineering.png"
+                alt="performance-engineering"
                 style={{ width: "20%" }}
               />
               <h3 className="h5 mt-2">Performance Engineering</h3>
@@ -51,8 +51,8 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/icons/chaos.png"
-                alt="chaos"
+                src="/service/performance-testing.png"
+                alt="performance-testing"
                 style={{ width: "20%" }}
               />
               <h3 className="h5 mt-2">Performance Testing</h3>
@@ -76,8 +76,8 @@ export default function DigiSerives() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/icons/chaos_Engineering_1.png"
-                alt="chaos_Engineering_1"
+                src="/service/chaos-engineering.png"
+                alt="chaos-engineering"
               />
               <h3 className="h5">Chaos Engineering</h3>
               <p>
@@ -97,7 +97,7 @@ export default function DigiSerives() {
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
-              <img src="/icons/cyber_1.png" alt="cyber_1" />
+              <img src="/service/cyber-security.png" alt="cyber-security" />
               <h3 className="h5">Cyber Security</h3>
               <p>
                 Cyber Security is to protect digital systems, networks, and data

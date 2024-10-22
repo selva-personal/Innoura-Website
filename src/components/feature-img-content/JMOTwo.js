@@ -23,9 +23,9 @@ export default function JMOTwo() {
             <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">           
                 <img
                 style={{borderRadius:"20px"}}
-                  src="/jmo-dashboard.jpeg"
+                  src="/java-memory-optimizer.jpeg"
                   className="img-fluid"
-                  alt="JMO"
+                  alt="java-memory-optimizer"
                 />
             </div>
           </div>

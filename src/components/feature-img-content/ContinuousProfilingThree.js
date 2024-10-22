@@ -42,7 +42,7 @@ export default function ContinuousProfilingThree() {
               style={{borderRadius:"20px"}}
                 src="/continous-profiling.png"
                 className="img-fluid"
-                alt="Mocup"
+                alt="continous-profiling"
               />
             </div>
           </div>

@@ -55,8 +55,8 @@ const SlptFeatureSecond = () => {
                 <div className="">
                   <img
                    className={`${styles.zoomImage}`}
-                    src="/slpt/APM-Integration-and-Server-side-Metrics.png"
-                    alt="icon"
+                    src="/slpt/apm-integration-and-server-side-metrics.png"
+                    alt="apm-integration-and-server-side-metrics"
                     style={{ fontSize: "10px", width: "16%" }}
                   />
                 </div>
@@ -74,8 +74,8 @@ const SlptFeatureSecond = () => {
                   <div className="">
                   <img
                    className={`${styles.zoomImage}`}
-                    src="/slpt/Test-Environment-Integration.png"
-                    alt="icon"
+                    src="/slpt/test-environment-integration.png"
+                    alt="test-environment-integration"
                     style={{ fontSize: "10px", width: "16%" }}
                   />
                 </div>    
@@ -98,8 +98,8 @@ const SlptFeatureSecond = () => {
                 <div className="    ">
                   <img
                    className={`${styles.zoomImage}`}
-                    src="/slpt/Test-Script-Generation-via-Postman.png"
-                    alt="icon"
+                    src="/slpt/test-script-generation-via-postman.png"
+                    alt="test-script-generation-via-postman"
                     style={{ fontSize: "10px", width: "16%" }}
                   />
                 </div>
@@ -120,8 +120,8 @@ const SlptFeatureSecond = () => {
                 <div className="    ">
                   <img
                    className={`${styles.zoomImage}`}
-                    src="/slpt/On-Demand-Profiling-Integration.png"
-                    alt="icon"
+                    src="/slpt/on-demand-profiling-integration.png"
+                    alt="on-demand-profiling-integration"
                     style={{ fontSize: "10px", width: "16%" }}
                   />
                 </div>
