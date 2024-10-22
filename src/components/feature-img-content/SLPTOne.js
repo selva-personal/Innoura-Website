@@ -41,9 +41,9 @@ export default function SLPTOne() {
             <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">
               <img
                 style={{ borderRadius: "20px" }}
-                src="/slpt.png"
+                src="/shift-left-perf-testing.png"
                 className="img-fluid"
-                alt="Mocup"
+                alt="shift-left-perf-testing"
               />
             </div>
           </div>

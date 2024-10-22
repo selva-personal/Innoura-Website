@@ -61,7 +61,7 @@ const FaqCP = () => {
               <img
                 width={636}
                 height={522}
-                src="/faq2.png"
+                src="/faq.png"
                 alt="faq"
                 className="img-fluid"
               />

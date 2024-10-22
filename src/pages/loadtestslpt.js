@@ -35,7 +35,7 @@ const LoadTestSlpt = () => {
       label: "Seamless Testing Execution",
       subHeader: "Quickly set up large-scale performance tests",
       header: "Execution",
-      image: "/slpt/tab_img1.png",
+      image: "/slpt/seamless-testing-execution.png",
       features: [
         "User-friendly script setup",
         "Real-time control",
@@ -52,7 +52,7 @@ const LoadTestSlpt = () => {
       label: "Rapid Load Testing",
       subHeader: "Accelerate testing with parallel test execution",
       header: "Acceleration",
-      image: "/slpt/tab_img2.png",
+      image: "/slpt/rapid-load-testing.png",
       features: [
         "Global user simulation",
         "Cloud provider flexibility",
@@ -60,7 +60,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-        SLPT enables simulation of over two million virtual users worldwide. Select AWS, Google, or Azure as your cloud provider. Need testing within your network or cloud? No issue. Employ SLPT's Dockerized private agents to generate load behind your firewall. Installation is swift, facilitating continuous testing from development to production.
+        {`SLPT enables simulation of over two million virtual users worldwide. Select AWS, Google, or Azure as your cloud provider. Need testing within your network or cloud? No issue. Employ SLPT's Dockerized private agents to generate load behind your firewall. Installation is swift, facilitating continuous testing from development to production.`}
         </p>
       ),
     },
@@ -69,7 +69,7 @@ const LoadTestSlpt = () => {
       label: "Enhanced Mobile Integration",
       subHeader: "Improved Mobile Testing with SLPT",
       header: "Mobile Integration",
-      image: "/slpt/tab_img3.png",
+      image: "/slpt/enhanced-mobile-integration.png",
       features: [
         "Mobile integration excellence",
         "Scalable cloud testing",
@@ -77,7 +77,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-         SLPT's performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.
+         {`SLPT's performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.`}
         </p>
       ),
     },
@@ -86,7 +86,7 @@ const LoadTestSlpt = () => {
       label: "Automated HTTP Script",
       subHeader: "Scriptless Performance Testing with SLPT",
       header: "HTTP Scripting",
-      image: "/slpt/tab_img1.png",
+      image: "/slpt/automated-http-script.jpeg",
       features: [
         "Interactive scenario building",
         "Versatile HTTP methods",
@@ -103,7 +103,7 @@ const LoadTestSlpt = () => {
       label: "Dynamic Data Detection",
       subHeader: "Guarantee Accurate API Testing with SLPT's Auto Correlation Plugin",
       header: "Dynamic Data",
-      image: "/slpt/tab_img2.png",
+      image: "/slpt/dynamic-data-detection.jpeg",
       features: [
         "Dynamic parameter detection",
         "Automatic updates",
@@ -111,7 +111,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-     SLPT's Auto Correlation feature ensures precise API testing in dynamic environments. This plugin employs advanced algorithms to detect dynamic parameters, eliminating manual updates and saving significant time. Proposed changes are automatically applied, streamlining script preparation for execution. Additionally, users can save correlation rules as templates, enhancing testing efficiency and facilitating collaboration within teams through BlazeMeter's repository integration.
+     {`SLPT's Auto Correlation feature ensures precise API testing in dynamic environments. This plugin employs advanced algorithms to detect dynamic parameters, eliminating manual updates and saving significant time. Proposed changes are automatically applied, streamlining script preparation for execution. Additionally, users can save correlation rules as templates, enhancing testing efficiency and facilitating collaboration within teams through BlazeMeter's repository integration.`}
         </p>
       ),
     },
@@ -136,8 +136,8 @@ const LoadTestSlpt = () => {
                 <span style={{ color: "#2465ff" }}>Load Test</span>?
               </h2>
               <p style={{ marginBottom: "60px" }}>
-                Effortlessly upload, configure, and scale performance tests in
-                minutes with SLPT's intuitive UI and powerful features.
+               {` Effortlessly upload, configure, and scale performance tests in
+                minutes with SLPT's intuitive UI and powerful features.`}
               </p>
             </div>
           </div>
@@ -183,7 +183,7 @@ const LoadTestSlpt = () => {
                           <div className="text-center mb-5 mb-lg-0">
                             <img
                               src={item.image} // Use the new image property
-                              alt="Content Image"
+                              alt="Load Test Image"
                               className="img-fluid"
                               width={497}
                               height={570}

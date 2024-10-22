@@ -219,8 +219,8 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <img
-                        src="/screen/performanceEngi.png"
-                        alt="feature tab"
+                        src="/screen/performance-engineering.png"
+                        alt="performance-engineering"
                         className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
                       />
                     </div>

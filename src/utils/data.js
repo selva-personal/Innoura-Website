@@ -919,12 +919,12 @@ const ourTeam = [
   {
     name: "Prem Kumar",
     title: "Chairman/Co-Founder",
-    image: "/coreteam/team-1.jpg",
+    image: "/coreteam/premkumar.jpg",
   },
   {
     name: "S R Venkatramanan",
     title: "Senior Advisor",
-    image: "/coreteam/team-2.png",
+    image: "/coreteam/s-r-venkatramanan.png",
   },
   // {
   //   name: "Riaz Ebrahim Mohamed",
@@ -936,7 +936,7 @@ const ourTeam = [
   {
     name: "Thiru Kumaran",
     title: "Advisor",
-    image: "/coreteam/team-3.png",
+    image: "/coreteam/thiru-kumaran.png",
   },
   // {
   //   name: "John Sullivan",

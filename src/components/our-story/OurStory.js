@@ -58,8 +58,8 @@ const OurStory = () => {
             <div className="story-grid-wrapper position-relative">
               <div className="story-grid rounded-custom bg-dark overflow-hidden position-relative">
                 <img
-                  src="/color-shape/coreValue.png"
-                  alt="shape"
+                  src="/about/our-vision.png"
+                  alt="our-vision"
                   className="img-fluid position-absolute color-shape-3"
                 />
               </div>

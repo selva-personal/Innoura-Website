@@ -117,8 +117,8 @@ const SlptDescription = ({ bgDark }) => {
                   </div> */}
                   <div className="mac-screen">
                     <img
-                      src="/slpt/slpt.png"
-                      alt="hero "
+                      src="/shift-left-perf-testing.png"
+                      alt="shift-left-perf-testing"
                       className="position-relative img-fluid rounded-custom"
                     />
                   </div>

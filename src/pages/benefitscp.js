@@ -35,7 +35,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4" >
                           <div className="game-service-icon mb-2" style={{backgroundColor:"#ff3951"}}>
-                            <img src="/cont-profile/Proactive-Performance-Management.png" alt="icon" style={{width:"70%", }} />
+                            <img src="/cont-profile/proactive-performance-management.png" alt="proactive-performance-management" style={{width:"70%", }} />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                             Proactive Performance Management
@@ -68,7 +68,7 @@ export default function BenifitsContProfiling() {
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
                           <div className="game-service-icon mb-2" style={{backgroundColor:"#7139ff"}}>
-                            <img src="/cont-profile/Enhanced-User-Experience.png" alt="icon"  style={{width:"70%"}}/>
+                            <img src="/cont-profile/enhanced-user-experience.png" alt="enhanced-user-experience"  style={{width:"70%"}}/>
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                           Enhanced User Experience

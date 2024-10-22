@@ -102,7 +102,7 @@ const JmoDescription2 = () => {
               </ul> */}
 
               <img
-                src="jmo/java-memory-optimizer.jpeg"
+                src="/java-memory-optimizer.jpeg"
                 alt="java-memory-optimizer"
                 className="img-fluid position-relative z-5"
                 style={{

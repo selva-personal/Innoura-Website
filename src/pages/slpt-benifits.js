@@ -27,8 +27,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className={`digi-service-single mb-4 mb-xl-0 cardIcon`} >
               <img
-                src="/slpt/bottleNeck.png"
-                alt="icon"
+                src="/slpt/identify-bottlenecks.png"
+                alt="identify-bottlenecks"
                 className={`${styles.zoomIcon}`}
                 style={{ width: "20%", marginBottom: "25px" }}
               />
@@ -42,8 +42,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/slpt/stability_2.png"
-                alt="icon"
+                src="/slpt/validate-stability.png"
+                alt="validate-stability"
                 style={{ width: "20%" }}
               />
               <h3 className="h5">Validate Stability</h3>
@@ -57,8 +57,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/slpt/four-arrows.png"
-                alt="icon"
+                src="/slpt/enhance-scalability.png"
+                alt="enhance-scalability"
                 style={{ width: "16%" }}
               />
               <h3 className="h5 mt-2"> Enhance Scalability</h3>
@@ -73,8 +73,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/slpt/userExp.png"
-                alt="icon"
+                src="/slpt/improve-user-experience.png"
+                alt="improve-user-experience"
                 style={{ width: "20%" }}
               />
               <h3 className="h5">Improve User Experience</h3>
@@ -92,8 +92,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/slpt/costEff.png"
-                alt="icon"
+                src="/slpt/cost-efficiency.png"
+                alt="cost-efficiency"
                 style={{
                   width: "20%",
                   marginBottom: "25px",
@@ -110,8 +110,8 @@ export default function SlptBenifitsSeconds() {
           <div className="col-lg-6 col-md-6 col-xl-3">
             <div className="digi-service-single mb-4 mb-xl-0">
               <img
-                src="/slpt/rotation.png"
-                alt="icon"
+                src="/slpt/quick-adaptation.png"
+                alt="quick-adaptation"
                 style={{ width: "18%", marginBottom: "28px" }}
               />
               <h3 className="h5">Quick Adaptation</h3>
