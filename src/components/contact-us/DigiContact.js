@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import axios from "axios";
 import Swal from "sweetalert2";
+import PhoneInput from "react-phone-input-2";
+import "react-phone-input-2/lib/style.css";
 
 export default function DigiContact() {
   const [formData, setFormData] = useState({
@@ -25,6 +27,10 @@ export default function DigiContact() {
 
     // Real-time validation
     validateField(name, value);
+  };
+
+  const handlePhoneChange = (value) => {
+    setFormData({ ...formData, phone_number: value });
   };
 
   const validateField = (name, value) => {
@@ -141,10 +147,10 @@ export default function DigiContact() {
             </div>
           </div>
           <div className="col-lg-6 col-md-12">
-            <div className="digi-contact-form-bg position-relative">
-              <ul className="list-unstyled d-none d-xl-block m-0">
-                <li></li>
-                <li></li>
+            <div className="digi-contact-form-bg2 position-relative">
+              <ul className="list-unstyled d-none d-xl-block m-0 ulClass">
+                <li className="firstLi"></li>
+                <li className="lastLi"></li>
               </ul>
               <form onSubmit={handleSubmit}>
                 <div className="row">
@@ -195,13 +201,18 @@ export default function DigiContact() {
                   </div>
                   <div className="col-lg-6">
                     <div className="mb-3">
-                      <input
-                        type="number"
-                        name="phone_number"
-                        className="form-control"
-                        placeholder="Phone Number"
+                      <PhoneInput
+                        inputStyle={{
+                          height: "50px",
+                          width: "100%",
+                          border: "2px solid rgba(11, 22, 63, 0.12)",
+                        }}
+                        country={"us"}
                         value={formData.phone_number}
-                        onChange={handleChange}
+                        onChange={handlePhoneChange}
+                        inputClass="form-control"
+                        placeholder="Phone Number"
+                        enableSearch={true}
                       />
                     </div>
                   </div>
