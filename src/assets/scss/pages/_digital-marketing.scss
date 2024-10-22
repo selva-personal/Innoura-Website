@@ -160,6 +160,38 @@
     }
   }
 }
+
+.digi-contact-form-bg2 {
+  background: #ffffff;
+  padding: 48px 40px;
+  box-shadow: 14px 14px 56px rgba(33, 38, 106, 0.1);
+  border-radius: 10px;
+
+  ul {
+    li {
+      &.firstLi {
+        width: 90px;
+        height: 90px;
+        border: 15px solid #ff3951;
+        border-radius: 50%;
+        left: -6%;
+        position: absolute;
+        top: -8%;
+        z-index: -4;
+      }
+      &.lastLi {
+        width: 140px;
+        height: 140px;
+        background-color: #ffc226;
+        border-radius: 50%;
+        right: -60px;
+        position: absolute;
+        bottom: -60px;
+        z-index: -5;
+      }
+    }
+  }
+}
 //Blog
 .digi-blog-single {
   .digi-blog-thumb {
