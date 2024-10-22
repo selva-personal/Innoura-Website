@@ -1348,11 +1348,11 @@ export const faqQuestions = [
 const blogFeatureData = [
   {
     image:
-      "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
+      "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
     type: "Design",
 
     header:
-      "In software, high-performance apps are vital. Stress tests reveal and improve weaknesses.",
+      "Enhancing Application Efficiency Through Continuous Profiling Techniques.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -1360,7 +1360,7 @@ const blogFeatureData = [
     data: "March 20, 2024",
     class: "bg-warning-soft",
 
-    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
 
     readingTime: "2mins",
   },
@@ -1370,7 +1370,7 @@ const blogFeatureData = [
     type: "Customer",
 
     header:
-      "GC is crucial for memory management. Log analysis boosts performance.",
+      "Optimizing Java Performance Through Effective GC Log Analysis.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
 
     profilePic: "/testimonial/1.jpg",
@@ -1384,11 +1384,11 @@ const blogFeatureData = [
   },
   {
     image:
-      "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
+      "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
     type: "Development",
 
     header:
-      "Maximizing Software Performance with Datadog's Continuous Profiling",
+      "Performance Testing Techniques for High-Quality Software Solutions",
     info: "In software development, ensuring top performance is essential. Continuous profiling provides insights.",
 
     profilePic: "/testimonial/3.jpg",
@@ -1396,7 +1396,7 @@ const blogFeatureData = [
     data: "March 29, 2024",
     class: "bg-danger-soft",
 
-    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
 
     readingTime: "3mins",
   },
@@ -1406,7 +1406,7 @@ const blogFeatureData = [
     type: "Marketing",
 
     header:
-      "Evaluating Software Health: The Role of Performance Testing Techniques",
+      "Understanding Deep Profile Solutions for Better Performance",
 
     info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
 
@@ -1415,7 +1415,7 @@ const blogFeatureData = [
     data: "April 1, 2024",
     class: "bg-primary-soft",
 
-    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
 
     readingTime: "4mins",
   },
@@ -1425,7 +1425,7 @@ const blogFeatureData = [
     type: "UI/UX",
 
     header:
-      "  Maximizing Software Performance with Deep Profile Solutions and Profiling Analytics",
+      "The Importance of Performance Testing for Software Health",
 
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
@@ -1434,7 +1434,7 @@ const blogFeatureData = [
     data: "April 5, 2024",
     class: "bg-warning-soft",
 
-    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
 
     readingTime: "2mins",
   },
