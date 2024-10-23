@@ -206,7 +206,7 @@ const LoadTestSlpt = () => {
                                 </li>
                               ))}
                             </ul>
-                            <Link href="/about-us">
+                            <Link href="/about">
                               <div className="text-white link-with-icon text-decoration-none mt-4">
                                 Know More About Us
                                 <i>

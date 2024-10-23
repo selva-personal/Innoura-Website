@@ -123,7 +123,7 @@ const TechTab = () => {
                         </li>
                       </ul>
                       <Link
-                        href="/about-us" 
+                        href="/about" 
                         
                       >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
@@ -179,7 +179,7 @@ const TechTab = () => {
                         </li>
                       </ul>
                       <Link
-                        href="/about-us" 
+                        href="/about" 
                         
                       >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
@@ -235,7 +235,7 @@ const TechTab = () => {
                         </li>
                       </ul>
                       <Link
-                        href="/about-us" 
+                        href="/about" 
                         
                       >
                         <div className="text-white link-with-icon text-decoration-none mt-4">

@@ -25,7 +25,7 @@ const FeatureImg = () => {
                   manufactured products.
                 </p>
 
-                <Link href="/about-us" >
+                <Link href="/about" >
                   <div className="read-more-link text-decoration-none d-block mt-4">
                     Know More About Us{' '}
                     <i className="far fa-arrow-right ms-2"></i>

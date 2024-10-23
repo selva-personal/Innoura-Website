@@ -13,7 +13,7 @@ export default function GameReview() {
                     </div>
                     <div className="col-lg-8 col-md-4">
                         <div className="text-md-end">
-                            <Link href="/about-us" >
+                            <Link href="/about" >
                                 <div className="game-btn-mdm text-white">
                                     More Feedback
                                 </div>

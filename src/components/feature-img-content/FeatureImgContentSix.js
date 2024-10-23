@@ -70,7 +70,7 @@ const FeatureImgContentSix = () => {
                   </li>
                 </ul>
                 <div className="action-btns mt-5">
-                  <Link href="/about-us" >
+                  <Link href="/about" >
                     <div className="btn app-two-btn">Learn About More</div>
                   </Link>
                 </div>

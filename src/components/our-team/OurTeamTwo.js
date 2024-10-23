@@ -18,7 +18,7 @@ const OurTeamTwo = () => {
         </div>
         <div className="col-lg-7 col-md-4">
           <div className="team-btn text-lg-end">
-            <Link href="/about-us" >
+            <Link href="/about" >
               <div className="btn rounded-pill btn-primary">More Member</div>
             </Link>
           </div>
@@ -39,17 +39,17 @@ const OurTeamTwo = () => {
               <p className=" m-0 py-1">Crypto Director</p>
               <ul className="crypto-team-social list-unstyled list-inline">
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Linkedin
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Dribble
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Twitter
                   </Link>
                 </li>
@@ -71,17 +71,17 @@ const OurTeamTwo = () => {
               <p className=" m-0 py-1">Crypto Director</p>
               <ul className="crypto-team-social list-unstyled list-inline">
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Linkedin
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Dribble
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Twitter
                   </Link>
                 </li>
@@ -103,17 +103,17 @@ const OurTeamTwo = () => {
               <p className=" m-0 py-1">Crypto Director</p>
               <ul className="crypto-team-social list-unstyled list-inline">
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Linkedin
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Dribble
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Twitter
                   </Link>
                 </li>
@@ -135,17 +135,17 @@ const OurTeamTwo = () => {
               <p className="m-0 py-1">Crypto Director</p>
               <ul className="crypto-team-social list-unstyled list-inline">
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Linkedin
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Dribble
                   </Link>
                 </li>
                 <li className="list-inline-item">
-                  <Link href="/about-us" className="text-decoration-none">
+                  <Link href="/about" className="text-decoration-none">
                     Twitter
                   </Link>
                 </li>

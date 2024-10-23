@@ -175,7 +175,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
               </li>
 
               <li>
-                <Link href="/about-us">
+                <Link href="/about">
                   <div
                     className={
                       window.location.pathname.includes("about")

@@ -56,7 +56,7 @@ export default function PaymentFeature() {
                       Globally expedite stick Energisticall synergize emerging
                       generation go incubate bleeding-edge.
                     </p>
-                    <Link href="/about-us" >
+                    <Link href="/about" >
                       <div className="link-with-icon text-decoration-none">
                         Explore More{" "}
                         <i>
@@ -76,7 +76,7 @@ export default function PaymentFeature() {
                       Globally expedite stick Energisticall synergize emerging
                       generation go incubate bleeding-edge.
                     </p>
-                    <Link href="/about-us" >
+                    <Link href="/about" >
                       <div className="link-with-icon text-decoration-none">
                         Explore More{" "}
                         <i>

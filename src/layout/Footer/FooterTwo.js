@@ -61,7 +61,7 @@ const FooterTwo = () => {
                         </Link>
                       </li>
                       <li>
-                        <Link href="/about-us" >
+                        <Link href="/about" >
                           <div className="text-decoration-none">Incident Responder</div>
                         </Link>
                       </li>
@@ -104,7 +104,7 @@ const FooterTwo = () => {
                         </Link>
                       </li>
                       <li>
-                        <Link href="/about-us" >
+                        <Link href="/about" >
                         <div className="text-decoration-none">FAQ</div>
                           
                         </Link>

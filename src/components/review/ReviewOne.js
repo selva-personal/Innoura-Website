@@ -29,7 +29,7 @@ const ReviewOne = () => {
                   effective standards communities.
                 </p>
               </div>
-              <Link href="/about-us" >
+              <Link href="/about" >
                 <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>
@@ -53,7 +53,7 @@ const ReviewOne = () => {
                   professional methods of empowerment.
                 </p>
               </div>
-              <Link href="/about-us" >
+              <Link href="/about" >
                 <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>
@@ -77,7 +77,7 @@ const ReviewOne = () => {
                   effective standards communities.
                 </p>
               </div>
-              <Link href="/about-us" >
+              <Link href="/about" >
                 <div className="link-with-icon p-0 mt-auto text-decoration-none text-warning">
                   Read Reviews{" "}
                   <i>

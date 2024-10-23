@@ -180,7 +180,7 @@ Enhanced Mobile Integration</span>
                           <span>Multi-test parallelization</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -247,7 +247,7 @@ Enhanced Mobile Integration</span>
                           <span>Firewall load generation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -284,7 +284,7 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -352,7 +352,7 @@ Enhanced Mobile Integration</span>
                           <span>Authentic traffic simulation</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -389,7 +389,7 @@ Enhanced Mobile Integration</span>
                           <span>Event Mangement</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -459,7 +459,7 @@ Enhanced Mobile Integration</span>
                           <span>Efficient script management</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
@@ -528,7 +528,7 @@ Enhanced Mobile Integration</span>
                           <span>Template collaboration efficiency</span>
                         </li>
                       </ul>
-                      <Link href="/about-us" >
+                      <Link href="/about" >
                         <div className="text-white link-with-icon text-decoration-none mt-4">
                           Know More About Us
                           <i>
