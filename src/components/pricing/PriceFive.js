@@ -209,7 +209,7 @@ const PriceFive = () => {
             <div className="col-xl-4 col-md-6">
               <div className="mk-pricing-column bg-white">
                 <span className="icon-wrapper d-inline-flex align-items-center justify-content-center rounded warning-bg">
-                  <img src="/icons/mk-2.svg" alt="icon" className="img-fluid" />
+                  <img src="/icons/mk-2.png" alt="mk-2" className="img-fluid" />
                 </span>
                 <h6 className="mk-heading mb-2 mt-3">Starter Plan</h6>
                 <p className="mb-4">
@@ -354,7 +354,7 @@ const PriceFive = () => {
             <div className="col-xl-4 col-md-6">
               <div className="mk-pricing-column bg-white">
                 <span className="icon-wrapper d-inline-flex align-items-center justify-content-center rounded">
-                  <img src="/icons/mk-3.svg" alt="icon" className="img-fluid" />
+                  <img src="/icons/mk-3.png" alt="mk-3" className="img-fluid" />
                 </span>
                 <h6 className="mk-heading mb-2 mt-3">Starter Plan</h6>
                 <p className="mb-4">
