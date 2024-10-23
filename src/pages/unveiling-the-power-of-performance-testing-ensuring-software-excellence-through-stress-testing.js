@@ -13,7 +13,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
         <div className="container">
           <div className="row justify-content-between ">
             <div className="col-lg-12 pe-5 ">
-              <img src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg" alt="image" style={{width:"100%"}} />
+              <img src="/blog/performance-testing-techniques-for-high-quality-software-solutions.jpg" alt="image" style={{width:"100%"}} />
               <div className="blog-details-wrap mt-3">
                 <br />
                 <p style={{ textAlign: "justify" }}>

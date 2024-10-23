@@ -14,7 +14,7 @@ const Blog5 = (bgDark) => {
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
               <img
-                src="/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg"
+                src="/blog/the-importance-of-performance-testing-for-software-health.jpg"
                 alt="image"
                 style={{ width: "100%" }}
               />

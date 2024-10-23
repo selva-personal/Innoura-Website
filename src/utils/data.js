@@ -1348,11 +1348,11 @@ export const faqQuestions = [
 const blogFeatureData = [
   {
     image:
-      "/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg",
+      "/blog/enhancing-application-efficiency-through-continuous-profiling.jpg",
     type: "Design",
 
     header:
-      "Enhancing Application Efficiency Through Continuous Profiling Techniques.",
+      "Enhancing Application Efficiency Through Continuous Profiling.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -1366,7 +1366,7 @@ const blogFeatureData = [
   },
   {
     image:
-      "/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg",
+      "/blog/optimizing-java-performance-through-effective-gc-log-analysis.jpg",
     type: "Customer",
 
     header:
@@ -1384,7 +1384,7 @@ const blogFeatureData = [
   },
   {
     image:
-      "/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg",
+      "/blog/performance-testing-techniques-for-high-quality-software-solutions.jpg",
     type: "Development",
 
     header:
@@ -1402,7 +1402,7 @@ const blogFeatureData = [
   },
   {
     image:
-      "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
+      "/blog/understanding-deep-profile-solutions-for-better-performance.jpg",
     type: "Marketing",
 
     header:
@@ -1421,7 +1421,7 @@ const blogFeatureData = [
   },
   {
     image:
-      "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
+      "/blog/the-importance-of-performance-testing-for-software-health.jpg",
     type: "UI/UX",
 
     header:
@@ -1493,7 +1493,7 @@ const blogFeatureData1 = [
   },
   {
     image:
-      "/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg",
+      "/blog/understanding-deep-profile-solutions-for-better-performance.jpg",
     type: "Marketing",
 
     header:
@@ -1512,7 +1512,7 @@ const blogFeatureData1 = [
   },
   {
     image:
-      "/blog/evaluating-software-health-the-role-of-performance-testing-techniques.jpg",
+      "/blog/the-importance-of-performance-testing-for-software-health.jpg",
     type: "UI/UX",
 
     header:
