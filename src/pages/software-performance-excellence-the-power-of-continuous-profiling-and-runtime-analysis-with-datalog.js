@@ -16,7 +16,7 @@ const SoftwarePerformanceExcellence = () => {
         <div className="container">
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg" alt="software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"  style={{width:"100%"}}/>
+              <img src="/blog/enhancing-application-efficiency-through-continuous-profiling.jpg" alt="software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"  style={{width:"100%"}}/>
               <div className="blog-details-wrap">
                 <br />
                 <p style={{ textAlign: "justify" }}>

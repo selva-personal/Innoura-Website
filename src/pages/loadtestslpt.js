@@ -43,7 +43,11 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-          Utilize our user-friendly interface to upload and set up scripts, integrating popular open-source tools such as Apache JMeter™, Selenium, Gatling, Grinder, Locust, and more. Enjoy real-time control over parameters like threads, hits/sec, and arrival rates. Leverage our multi-test feature for faster, parallel test cycles and analysis.
+          Utilize our user-friendly interface to upload and set up scripts,
+          integrating popular open-source tools such as Apache JMeter™,
+          Selenium, Gatling, Grinder, Locust, and more. Enjoy real-time control
+          over parameters like threads, hits/sec, and arrival rates. Leverage
+          our multi-test feature for faster, parallel test cycles and analysis.
         </p>
       ),
     },
@@ -60,7 +64,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-        {`SLPT enables simulation of over two million virtual users worldwide. Select AWS, Google, or Azure as your cloud provider. Need testing within your network or cloud? No issue. Employ SLPT's Dockerized private agents to generate load behind your firewall. Installation is swift, facilitating continuous testing from development to production.`}
+          {`SLPT enables simulation of over two million virtual users worldwide. Select AWS, Google, or Azure as your cloud provider. Need testing within your network or cloud? No issue. Employ SLPT's Dockerized private agents to generate load behind your firewall. Installation is swift, facilitating continuous testing from development to production.`}
         </p>
       ),
     },
@@ -77,7 +81,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-         {`SLPT's performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.`}
+          {`SLPT's performance testing seamlessly integrates with mobile testing for comprehensive user experience evaluation. Coupled with Perfecto, it enables testing of both mobile UX and backend under cloud load, scaling up to two million virtual users. The solution replicates authentic mobile traffic patterns. Experience both products in action with a personalized demo.`}
         </p>
       ),
     },
@@ -94,14 +98,22 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-          Easily construct testing scenarios interactively, ranging from basic single-endpoint tests to intricate multi-step workflows. Choose between various HTTP methods like Get, Post, Put, and more. Apply assertions on different parameters such as Text, Response time, JSONPath, and Regex. Extract and store response data for subsequent requests. Set default addresses, global variables, and headers for multiple calls. Save and commit created scripts using SLPT after each test run.
+          Easily construct testing scenarios interactively, ranging from basic
+          single-endpoint tests to intricate multi-step workflows. Choose
+          between various HTTP methods like Get, Post, Put, and more. Apply
+          assertions on different parameters such as Text, Response time,
+          JSONPath, and Regex. Extract and store response data for subsequent
+          requests. Set default addresses, global variables, and headers for
+          multiple calls. Save and commit created scripts using SLPT after each
+          test run.
         </p>
       ),
     },
     {
       id: "load5",
       label: "Dynamic Data Detection",
-      subHeader: "Guarantee Accurate API Testing with SLPT's Auto Correlation Plugin",
+      subHeader:
+        "Guarantee Accurate API Testing with SLPT's Auto Correlation Plugin",
       header: "Dynamic Data",
       image: "/slpt/dynamic-data-detection.jpeg",
       features: [
@@ -111,7 +123,7 @@ const LoadTestSlpt = () => {
       ],
       description: (
         <p>
-     {`SLPT's Auto Correlation feature ensures precise API testing in dynamic environments. This plugin employs advanced algorithms to detect dynamic parameters, eliminating manual updates and saving significant time. Proposed changes are automatically applied, streamlining script preparation for execution. Additionally, users can save correlation rules as templates, enhancing testing efficiency and facilitating collaboration within teams through BlazeMeter's repository integration.`}
+          {`SLPT's Auto Correlation feature ensures precise API testing in dynamic environments. This plugin employs advanced algorithms to detect dynamic parameters, eliminating manual updates and saving significant time. Proposed changes are automatically applied, streamlining script preparation for execution. Additionally, users can save correlation rules as templates, enhancing testing efficiency and facilitating collaboration within teams through BlazeMeter's repository integration.`}
         </p>
       ),
     },
@@ -132,11 +144,10 @@ const LoadTestSlpt = () => {
           <div className="col-lg-6 col-md-6">
             <div className="text-center">
               <h2 style={{ marginTop: "40px" }}>
-                Why SLPT{" "}
-                <span style={{ color: "#2465ff" }}>Load Test</span>?
+                Why SLPT <span style={{ color: "#2465ff" }}>Load Test</span>?
               </h2>
               <p style={{ marginBottom: "60px" }}>
-               {` Effortlessly upload, configure, and scale performance tests in
+                {` Effortlessly upload, configure, and scale performance tests in
                 minutes with SLPT's intuitive UI and powerful features.`}
               </p>
             </div>
@@ -150,24 +161,41 @@ const LoadTestSlpt = () => {
               role="tablist"
             >
               {navItems.map((item) => (
-                <li key={item.id} className="nav-item" style={{ margin: "7px" }}>
-                  <Link href="#!" onClick={() => handleNavClick(item.id)}>
+                <li
+                  key={item.id}
+                  className="nav-item"
+                  style={{ margin: "7px" }}
+                >
+                  <span
+                    className=""
+                    style={{ cursor: "pointer" }}
+                    onClick={() => handleNavClick(item.id)}
+                  >
+                    {/* <Link href="#!" onClick={() => handleNavClick(item.id)}> */}
                     <div
-                      className={`nav-link ${activeId === item.id ? "active" : ""}`}
+                      className={`nav-link ${
+                        activeId === item.id ? "active" : ""
+                      }`}
                       style={{
                         backgroundColor:
-                          activeId === item.id ? "#175cff" : "hsla(0, 0%, 85%, .25)",
+                          activeId === item.id
+                            ? "#175cff"
+                            : "hsla(0, 0%, 85%, .25)",
                         color: activeId === item.id ? "white" : "#575757",
                         border:
-                          activeId === item.id ? "2px solid hsla(0, 0%, 85%, .2)" : "#175cff",
-                        transform: activeId === item.id ? "scale(1.3)" : "scale(1)",
+                          activeId === item.id
+                            ? "2px solid hsla(0, 0%, 85%, .2)"
+                            : "#175cff",
+                        transform:
+                          activeId === item.id ? "scale(1.3)" : "scale(1)",
                         margin: activeId === item.id ? "10px" : "3px",
                       }}
                       aria-selected={activeId === item.id}
                     >
                       {item.label}
                     </div>
-                  </Link>
+                    {/* </Link> */}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -175,9 +203,20 @@ const LoadTestSlpt = () => {
           <div className="col-lg-10">
             <div className="scrollhead">
               <div className="container">
-                <div className="row" style={{ display: "flex", flexDirection: "column", width: "100%" }}>
+                <div
+                  className="row"
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    width: "100%",
+                  }}
+                >
                   {navItems.map((item) => (
-                    <div key={item.id} className="tab-content-wrapper pt-60 scroll-item" id={item.id}>
+                    <div
+                      key={item.id}
+                      className="tab-content-wrapper pt-60 scroll-item"
+                      id={item.id}
+                    >
                       <div className="row align-items-center">
                         <div className="col-md-6">
                           <div className="text-center mb-5 mb-lg-0">
@@ -192,9 +231,9 @@ const LoadTestSlpt = () => {
                         </div>
                         <div className="col-md-6">
                           <div className="tab-right-content">
-                          <h2 className="headingfont2">{item.label}</h2>
+                            <h2 className="headingfont2">{item.label}</h2>
                             {/* <h1 className="headingfont">{item.header}</h1> */}
-                            <h3 className="headingfont3">{item.subHeader}</h3> 
+                            <h3 className="headingfont3">{item.subHeader}</h3>
                             {item.description}
                             <ul className="list-unstyled">
                               {item.features.map((feature, index) => (

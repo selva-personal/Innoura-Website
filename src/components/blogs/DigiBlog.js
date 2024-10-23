@@ -46,7 +46,7 @@ export default function DigiBlog() {
                 <div>
                   <div className="digi-blog-thumb">
                     <img
-                      src="/blog/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing.jpg"
+                      src="/blog/performance-testing-techniques-for-high-quality-software-solutions.jpg"
                       className="img-fluid w-100 rounded-top"
                       alt="Person"
                       style={{ height: "215px" }}
@@ -85,7 +85,7 @@ export default function DigiBlog() {
                 <div>
                   <div className="digi-blog-thumb">
                     <img
-                      src="/blog/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools.jpg"
+                      src="/blog/optimizing-java-performance-through-effective-gc-log-analysis.jpg"
                       className="img-fluid w-100 rounded-top"
                       alt="Person"
                       style={{ height: "214px" }}
@@ -124,7 +124,7 @@ export default function DigiBlog() {
                 <div>
                   <div className="digi-blog-thumb">
                     <img
-                      src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg"
+                      src="/blog/enhancing-application-efficiency-through-continuous-profiling.jpg"
                       className="img-fluid w-100 rounded-top"
                       alt="Person"
                       style={{ height: "214px" }}

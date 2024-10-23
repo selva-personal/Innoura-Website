@@ -15,7 +15,7 @@ const Blog4 = () => {
         <div className="container" style={{textAlign:"justify"}}>
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src="/blog/maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics.jpg" alt="image" style={{width:"100%"}} />
+              <img src="/blog/understanding-deep-profile-solutions-for-better-performance.jpg" alt="image" style={{width:"100%"}} />
               <div className="blog-details-wrap">
                 <br />
                 <p>
