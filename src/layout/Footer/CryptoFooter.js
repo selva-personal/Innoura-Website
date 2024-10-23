@@ -38,7 +38,7 @@ const CryptoFooter = () => {
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                        <div className="text-decoration-none fw-semibold text-white">About</div>
@@ -46,7 +46,7 @@ const CryptoFooter = () => {
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                        <div className="text-decoration-none fw-semibold text-white">Market</div>
@@ -54,7 +54,7 @@ const CryptoFooter = () => {
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                         <div className="text-decoration-none fw-semibold text-white">Trading</div>
@@ -62,7 +62,7 @@ const CryptoFooter = () => {
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                       <div className="text-decoration-none fw-semibold text-white">Team</div>

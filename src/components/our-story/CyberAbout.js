@@ -70,7 +70,7 @@ const CyberAbout = () => {
                       Enthusiastically unleash extensible.
                     </p>
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                       <div className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></div>
@@ -87,7 +87,7 @@ const CyberAbout = () => {
                     Dramatically deliver distributed e-business and one-to-one and idea-sharing objectively.
                     </p>
                     <Link
-                      href="/about-us"
+                      href="/about"
                       
                     >
                       <div className="text-decoration-none text-dark">Explore more <i><FaAngleRight/></i></div>

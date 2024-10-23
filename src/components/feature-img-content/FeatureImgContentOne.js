@@ -51,7 +51,7 @@ const FeatureImgContentOne = () => {
                   </li>
                 </ul>
                 <a
-                  href="about-us"
+                  href="about"
                   className="read-more-link text-decoration-none"
                 >
                   Know More About Us{" "}
@@ -99,7 +99,7 @@ const FeatureImgContentOne = () => {
                 </p>
 
                 <a
-                  href="about-us"
+                  href="about"
                   className="read-more-link text-decoration-none d-block mt-4"
                 >
                   Know More About Us{" "}

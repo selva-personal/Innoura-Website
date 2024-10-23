@@ -25,7 +25,7 @@ const HeroSectionSix = () => {
                 <Link href="/request-demo" >
                   <div className="btn btn-primary me-3">Request Demo</div>
                 </Link>
-                <Link href="/about-us" >
+                <Link href="/about" >
                   <div className="btn btn-outline-light">Learn More</div>
                 </Link>
               </div>

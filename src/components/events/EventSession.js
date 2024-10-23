@@ -125,7 +125,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -176,7 +176,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -227,7 +227,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -283,7 +283,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -334,7 +334,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -385,7 +385,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -441,7 +441,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -492,7 +492,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -543,7 +543,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -599,7 +599,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -650,7 +650,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>
@@ -701,7 +701,7 @@ export default function EventSession() {
                             opportunitiesObjectively based human capital
                             implement.
                           </p>
-                          <Link href="/about-us">
+                          <Link href="/about">
                             <a className="link-with-icon">
                               More Information
                               <i>

@@ -214,7 +214,7 @@ const footerPrimaryPages = [
   },
   {
     title: "About",
-    href: "/about-us",
+    href: "/about",
   },
   // {
   //   title: "Integrations",

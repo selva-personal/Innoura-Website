@@ -76,7 +76,7 @@ const WhyChoosUs = () => {
                   Showcasing success
                 </li>
               </ul>
-              <Link href="/about-us" >
+              <Link href="/about" >
               <div
                 className="link-with-icon text-decoration-none mt-3 btn btn-primary"
               >

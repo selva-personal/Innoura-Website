@@ -49,7 +49,7 @@ const CyberProduct = () => {
               </div>
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
-                  <Link href='/about-us' >
+                  <Link href='/about' >
                       <div className="text-decoration-none">   Combination Padlock</div>
                   </Link>
                 </h6>
@@ -82,7 +82,7 @@ const CyberProduct = () => {
               </div>
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
-                  <Link href='/about-us' >
+                  <Link href='/about' >
                     <div className="text-decoration-none">
                     Biometrics-Fingerprint
                     </div>
@@ -115,7 +115,7 @@ const CyberProduct = () => {
               </div>
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
-                  <Link href='/about-us' >
+                  <Link href='/about' >
                     <div className="text-decoration-none"> WeJupit Fingerprint Key</div>
                   </Link>
                 </h6>
@@ -146,7 +146,7 @@ const CyberProduct = () => {
               </div>
               <div className="bg-white text-center shadow-sm py-4 product-info">
                 <h6>
-                  <Link href='/about-us' >
+                  <Link href='/about' >
                    <div className="text-decoration-none"> Smart Fingerprint Lock</div>
                   </Link>
                 </h6>

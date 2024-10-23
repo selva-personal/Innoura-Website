@@ -71,7 +71,7 @@ const OffCanvasMenu = () => {
           </Link>
         </li>
         <li data-bs-dismiss="offcanvas" aria-label="Close">
-          <Link href="/about-us" >
+          <Link href="/about" >
             <div className="nav-link">About</div>
           </Link>
         </li>
