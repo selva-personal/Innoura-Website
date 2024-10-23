@@ -5,8 +5,14 @@ import ModalVideo from "react-modal-video";
 
 export default function HeroFourteen() {
   const [isOpen, setOpen] = useState(false);
+
+  const handleScroll = (e) => {
+    e.preventDefault();
+    const section = document.getElementById("digi-contact");
+    section.scrollIntoView({ behavior: "smooth" });
+  };
   return (
-    <section className="digi-hero " style={{paddingTop:"10px"}}>
+    <section className="digi-hero " style={{ paddingTop: "10px" }}>
       <ModalVideo
         channel="youtube"
         isOpen={isOpen}
@@ -22,17 +28,18 @@ export default function HeroFourteen() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h1 className="display-5 fw-bold mb-3">
-              We help in identifying your system <span className="text-pink">  Performance   Bottlenecks </span>
+                We help in identifying your system{" "}
+                <span className="text-pink"> Performance Bottlenecks </span>
                 {/* <span className="text-orange fw-bold"> Brilliants </span> */}
-               
               </h1>
               <p className="m-0">
-              Complete performance Engineering, Testing Solutions and Securtiy testing
+                Complete performance Engineering, Testing Solutions and Securtiy
+                testing
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
-                <Link href="/contact-us" >
+                <Link href="#digi-contact" onClick={handleScroll}>
                   <div className="btn rounded-pill bg-orange me-3">
-                  Let&apos;s Connect
+                    Let&apos;s Connect
                   </div>
                 </Link>
                 {/* <a
@@ -57,8 +64,15 @@ export default function HeroFourteen() {
                     className=""
                   />
                 </li>
-                <li className="" style={{marginLeft:"98px", marginBottom:"183px"}}>
-                  <img src="/digital-marketing/hero-shape-2_2.png" alt="shape" style={{borderRadius:"15px"}}/>
+                <li
+                  className=""
+                  style={{ marginLeft: "98px", marginBottom: "183px" }}
+                >
+                  <img
+                    src="/digital-marketing/hero-shape-2_2.png"
+                    alt="shape"
+                    style={{ borderRadius: "15px" }}
+                  />
                 </li>
                 <li>
                   <img src="/digital-marketing/hero-shape-3.png" alt="shape" />
