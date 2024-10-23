@@ -33,7 +33,7 @@ export default function HeroFourteen() {
                 {/* <span className="text-orange fw-bold"> Brilliants </span> */}
               </h1>
               <p className="m-0">
-                Complete performance Engineering, Testing Solutions and Securtiy
+                Complete performance Engineering, Testing Solutions and Security
                 testing
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
