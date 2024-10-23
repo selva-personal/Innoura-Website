@@ -11,13 +11,14 @@ const SoftwarePerformanceExcellence = () => {
       desc="This is blog single page"
     >
      
-      <PageHeader title="Software Performance Excellence: The Power of Continuous Profiling and Runtime Analysis with Datalog" />
+      <PageHeader title="Enhancing Application Efficiency Through Continuous Profiling" />
       <section className="blog-details ptb-120">
         <div className="container">
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
               <img src="/blog/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog.jpg" alt="software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog"  style={{width:"100%"}}/>
               <div className="blog-details-wrap">
+                <br />
                 <p style={{ textAlign: "justify" }}>
                   {
                     "In the ever-evolving landscape of software development, making sure top of the line overall performance of packages is not only a aim—it is a necessity. With customers disturbing seamless reviews across a myriad of gadgets and systems, groups are beneath colossal pressure to deliver software that no longer only capabilities perfectly but additionally plays effectively underneath various workloads. Enter non-stop profiling—a powerful method that provides developers with deep insights into their code's conduct and overall performance, and when coupled with runtime evaluation equipment like Datadog, it turns into a recreation-changer for organizations striving for excellence in software program performance."

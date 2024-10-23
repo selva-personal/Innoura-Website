@@ -5,6 +5,8 @@ import ModalVideo from "react-modal-video";
 
 export default function HeroFourteen() {
   const [isOpen, setOpen] = useState(false);
+
+  const handleScroll = (e) => { e.preventDefault(); const section = document.getElementById("digi-contact"); section.scrollIntoView({ behavior: "smooth" }); };
   return (
     <section className="digi-hero " style={{paddingTop:"10px"}}>
       <ModalVideo
@@ -30,7 +32,7 @@ export default function HeroFourteen() {
               Complete performance Engineering, Testing Solutions and Securtiy testing
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
-                <Link href="/contact-us" >
+                <Link href="#digi-contact" onClick={handleScroll}>
                   <div className="btn rounded-pill bg-orange me-3">
                   Let&apos;s Connect
                   </div>
