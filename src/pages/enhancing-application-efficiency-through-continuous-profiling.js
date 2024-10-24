@@ -28,7 +28,7 @@ const SoftwarePerformanceExcellence = () => {
 
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">{"Understanding Continuous Profiling"}</h1>
+                  <h2 className="h2">{"Understanding Continuous Profiling"}</h2>
 
                   <div className="mt-2">
                     <p style={{ textAlign: "justify" }}>
@@ -49,7 +49,7 @@ const SoftwarePerformanceExcellence = () => {
 
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">{"The Importance of Runtime Analysis"}</h1>
+                  <h2 className="h2">{"The Importance of Runtime Analysis"}</h2>
 
                   <div className="mt-2">
                     <p style={{ textAlign: "justify" }}>
@@ -71,11 +71,11 @@ const SoftwarePerformanceExcellence = () => {
 
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">
+                  <h2 className="h2">
                     {
                       "Leveraging Datadog for Continuous Profiling and Runtime Analysis"
                     }
-                  </h1>
+                  </h2>
                   <div className="mt-2">
                     <p style={{ textAlign: "justify" }}>
                       {

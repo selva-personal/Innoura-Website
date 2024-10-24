@@ -1,21 +1,24 @@
 import React from "react";
 import Layout from "@layout/Layout";
 
-
 import PageHeader from "@components/common/PageHeader";
-
 
 const Blog4 = () => {
   return (
     <Layout title="Blog Single" desc="This is blog single page">
-   
-      <PageHeader title="Understanding Deep Profile Solutions for Better Performance
-" />
+      <PageHeader
+        title="Understanding Deep Profile Solutions for Better Performance
+"
+      />
       <section className="blog-details ptb-120">
-        <div className="container" style={{textAlign:"justify"}}>
+        <div className="container" style={{ textAlign: "justify" }}>
           <div className="row justify-content-between">
             <div className="col-lg-12 pe-5">
-              <img src="/blog/understanding-deep-profile-solutions-for-better-performance.jpg" alt="understanding-deep-profile-solutions-for-better-performance" style={{width:"100%"}} />
+              <img
+                src="/blog/understanding-deep-profile-solutions-for-better-performance.jpg"
+                alt="understanding-deep-profile-solutions-for-better-performance"
+                style={{ width: "100%" }}
+              />
               <div className="blog-details-wrap">
                 <br />
                 <p>
@@ -24,7 +27,9 @@ const Blog4 = () => {
                   }
                 </p>
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">{"Understanding Deep Profile Solutions"}</h1>
+                  <h2 className="h2">
+                    {"Understanding Deep Profile Solutions"}
+                  </h2>
 
                   <div>
                     <p>
@@ -35,14 +40,12 @@ const Blog4 = () => {
                   </div>
                 </div>
               </div>
-             
-             
-              
-
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h2 className="h2  ">{"Benefits of Deep Profile Solutions"}</h2>
-                  <h3 className="h3 mt-2">{"1. Enhanced Performance Optimization"}</h3>
+                  <h2 className="h2">{"Benefits of Deep Profile Solutions"}</h2>
+                  <h3 className="h3 mt-2">
+                    {"1. Enhanced Performance Optimization"}
+                  </h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -74,7 +77,9 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"5. Data-Driven Decision Making"}</h3>
+                  <h3 className="h3 mt-2">
+                    {"5. Data-Driven Decision Making"}
+                  </h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -82,12 +87,13 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                 
                 </div>
               </div>
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h2 className="h2">{"Why Every Software Needs Deep Profile Solutions"}</h2>
+                  <h2 className="h2">
+                    {"Why Every Software Needs Deep Profile Solutions"}
+                  </h2>
 
                   <div className="mt-2">
                     <p>
@@ -96,7 +102,9 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"1. Performance is Key to User Satisfaction"}</h3>
+                  <h3 className="h3 mt-2">
+                    {"1. Performance is Key to User Satisfaction"}
+                  </h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -104,7 +112,9 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"2. Cost-Efficiency and Resource Optimization"}</h3>
+                  <h3 className="h3 mt-2">
+                    {"2. Cost-Efficiency and Resource Optimization"}
+                  </h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -120,7 +130,9 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                  <h3 className="h3 mt-2">{"4. Future-Proofing and Scalability"}</h3>
+                  <h3 className="h3 mt-2">
+                    {"4. Future-Proofing and Scalability"}
+                  </h3>
                   <div className="mt-2">
                     <p>
                       {
@@ -136,13 +148,8 @@ const Blog4 = () => {
                       }
                     </p>
                   </div>
-                 
                 </div>
               </div>
-             
-           
-            
-
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
                   <h2 className="h2">{"Conclusion"}</h2>
@@ -155,14 +162,10 @@ const Blog4 = () => {
                   </div>
                 </div>
               </div>
-
-              
             </div>
           </div>
         </div>
       </section>
-
-      
     </Layout>
   );
 };
