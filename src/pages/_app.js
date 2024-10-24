@@ -27,6 +27,15 @@ function MyApp({ Component, pageProps }) {
           name="viewport"
           content="minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no, viewport-fit=cover"
         />
+        <title>{`Boost Your System's Performance with Expert Testing Solutions`}</title>
+        <meta
+          name="description"
+          content="Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely."
+        />
+        <meta
+          name="google-site-verification"
+          content="8nVVERN0ffWSXXj-869qhVW1XSFn__jVmIp2cAJKL2Y"
+        />
       </Head>
       <Component {...pageProps} />
     </Fragment>
