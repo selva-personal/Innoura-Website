@@ -91,7 +91,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
 
               <div className="blog-details-wrap">
                 <div className="blog-details-info mt-5">
-                  <h1 className="h1">{"Pros of Performance Testing"}</h1>
+                  <h2 className="h2">{"Pros of Performance Testing"}</h2>
 
                   <div className="mt-4">
                     <h3 className="h3">{"Enhanced User Experience"}</h3>
