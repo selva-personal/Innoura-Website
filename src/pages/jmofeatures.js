@@ -20,7 +20,7 @@ const JmoThree = () => {
               <div className="why-choose-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fas text-white">
-                    <img src="/jmo/log-analy.svg" alt="icon" />
+                    <img src="/jmo/log-analy.png" alt="log-analy" />
                   </span>
                 </div>
                 <h2>Automated GC Log Analysis</h2>
@@ -82,7 +82,7 @@ const JmoThree = () => {
               <div className="feature-img-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fal text-white">
-                    <img src="/jmo/robust-jmo.svg" alt="icon" />
+                    <img src="/jmo/robust-jmo.png" alt="robust-jmo" />
                   </span>
                 </div>
                 <h2>Robust JMO GC Log Analyzer</h2>

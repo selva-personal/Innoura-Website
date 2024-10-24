@@ -36,11 +36,9 @@ const JmoFeatures = () => {
                   >
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
-                        <div className="feature-icon  pb-5 rounded-custom bg-primary  iconspaceright">
-                          
-                          <img src="/jmo/GC-Tuning-Insights.svg" alt="icon" style={{width:"46%" }}  />
-                      
-                        </div>
+                        <div className="feature-icon  pb-5 rounded-custom bg-primary  iconspaceright">                          
+                          <img src="/jmo/gc-luning-insights.png" alt="gc-luning-insights" style={{width:"46%" }}  />
+                       </div>
                         <div className="featureicon"> GC Tuning Insights </div>
                       </div>
                       <p>
@@ -52,7 +50,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
-                          <img src="/jmo/G1-Garbage-Support.svg" alt="icon" style={{width:"46%" }} />
+                          <img src="/jmo/g1-garbage-support.png" alt="g1-garbage-support" style={{width:"46%" }} />
                         </div>
                         <div className="featureicon"> G1 Garbage Support </div>
                       </div>
@@ -67,8 +65,8 @@ const JmoFeatures = () => {
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
                           <img
                           style={{width:"46%"}}
-                            src="/jmo/Kernel-Performance-Insights.svg"
-                            alt="icon"
+                            src="/jmo/kernel-performance-insights.png"
+                            alt="kernel-performance-insights"
                             className="fa-2x text-white"
                           />
                         </div>
@@ -85,7 +83,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-dark iconspaceright">
-                          <img src="/jmo/Java-Memory-Evaluation.svg" alt="icon" style={{width:"46%" }}  />
+                          <img src="/jmo/java-memory-evaluation.png" alt="java-memory-evaluation" style={{width:"46%" }}  />
                         </div>
                         <div className="featureicon">
                           Java Memory Evaluation{" "}
@@ -108,7 +106,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-dark iconspaceright">
-                          <img src="/jmo/Java-9-Logging-Compatibility.svg" alt="icon" style={{width:"46%" }} />
+                          <img src="/jmo/java-9-logging-compatibility.png" alt="java-9-logging-compatibility" style={{width:"46%" }} />
                         </div>
                         <div className="featureicon">
                           Java 9 Logging Compatibility{" "}
@@ -121,7 +119,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-primary iconspaceright">
-                          <img src="/jmo/Efficiency-Monitoring-Tool.svg" alt="icon" style={{width:"46%" }} />
+                          <img src="/jmo/efficiency-monitoring-tool.png" alt="efficiency-monitoring-tool" style={{width:"46%" }} />
                         </div>
                         <div className="featureicon">
                           Efficiency Monitoring Tool{" "}
@@ -135,7 +133,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-primary iconspaceright">
-                          <img src="/jmo/Instant-GC-Log-Review.svg" alt="icon" style={{width:"46%" }}  />
+                          <img src="/jmo/instant-gc-log-review.png" alt="instant-gc-log-review" style={{width:"46%" }}  />
                         </div>
                         <div className="featureicon">
                           {" "}
@@ -150,7 +148,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
-                          <img src="/jmo/Streamlined-GC-Logging.svg" alt="icon" style={{width:"46%" }}  />
+                          <img src="/jmo/streamlined-gc-logging.png" alt="streamlined-gc-logging" style={{width:"46%" }}  />
                         </div>
                         <div className="featureicon">
                           Streamlined GC Logging{" "}

@@ -41,7 +41,7 @@ const HighlightsJmo = () => {
             <div className="col-xl-4 col-lg-6">
               <div className="mk-sf-item bg-white">
                 <span className="icon-wrapper d-inline-flex align-items-center justify-content-center rounded">
-                  <img src="/icons/mk-1.svg" alt="icon" className="img-fluid" />
+                  <img src="/icons/mk-1.png" alt="mk-1" className="img-fluid" />
                 </span>
                 <h4 className="mk-heading mb-3 mt-4"> Memory Management</h4>
                 <p className="mb-0">
@@ -54,7 +54,7 @@ const HighlightsJmo = () => {
             <div className="col-xl-4 col-lg-6">
               <div className="mk-sf-item bg-white">
                 <span className="icon-wrapper d-inline-flex align-items-center justify-content-center rounded warning-bg">
-                  <img src="/icons/mk-2.svg" alt="icon" className="img-fluid" />
+                  <img src="/icons/mk-2.png" alt="mk" className="img-fluid" />
                 </span>
                 <h4 className="mk-heading mb-3 mt-4">
                   Performance Optimization
@@ -68,7 +68,7 @@ const HighlightsJmo = () => {
             <div className="col-xl-4 col-lg-6">
               <div className="mk-sf-item bg-white">
                 <span className="icon-wrapper d-inline-flex align-items-center justify-content-center rounded mk-primary">
-                  <img src="/icons/mk-3.svg" alt="icon" className="img-fluid" />
+                  <img src="/icons/mk-3.png" alt="mk-3" className="img-fluid" />
                 </span>
                 <h4 className="mk-heading mb-3 mt-4">Developer Productivity</h4>
                 <p className="mb-0">
