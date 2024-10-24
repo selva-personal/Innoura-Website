@@ -15,7 +15,7 @@ const Blog5 = (bgDark) => {
             <div className="col-lg-12 pe-5">
               <img
                 src="/blog/the-importance-of-performance-testing-for-software-health.jpg"
-                alt="image"
+                alt="the-importance-of-performance-testing-for-software-health"
                 style={{ width: "100%" }}
               />
               <div className="blog-details-wrap">

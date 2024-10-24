@@ -27,7 +27,7 @@ export default function SLPTOne() {
               </h2>
               <p className="mb-4">
                 Enhance app performance and user experience while minimizing
-                costs with our on-demand SLPT services. Hosted on the Assurity
+                costs with our on-demand SLPT services. Hosted on the
                 Cloud Platform, run scalable tests effortlessly with expert
                 guidance for seamless operations and improved application
                 quality.

@@ -57,7 +57,7 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>22 Feb, 2024
                     </span>
-                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing">
+                    <Link href="/performance-testing-techniques-for-high-quality-software-solutions">
                       <h4 className={`${styles.hoverLink}`}>
                       Performance Testing Techniques for High-Quality Software Solutions
                       </h4>
@@ -66,7 +66,7 @@ export default function DigiBlog() {
                     In software development, ensuring top performance is essential. Continuous profiling provides insights.
                     </p>
                     {/* move arrow */}
-                    <Link href="/unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing">
+                    <Link href="/performance-testing-techniques-for-high-quality-software-solutions">
                       <div className="read-more-link text-decoration-none">
                         Explore More{" "}
                         <i>
@@ -96,7 +96,7 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>24 Apr, 2024
                     </span>
-                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools">
+                    <Link href="/optimizing-java-performance-through-effective-gc-log-analysis">
                       <h4 className={`${styles.hoverLink}`}>
                       Optimizing Java Performance Through Effective GC Log Analysis
                       </h4>
@@ -104,7 +104,7 @@ export default function DigiBlog() {
                     <p>
                     Discover how memory reclamation in Java enhances application performance through effective log monitoring and analysis tools.
                     </p>
-                    <Link href="/comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools">
+                    <Link href="/optimizing-java-performance-through-effective-gc-log-analysis">
                       <div className="read-more-link text-decoration-none">
                         {" "}
                         Explore More{" "}
@@ -135,7 +135,7 @@ export default function DigiBlog() {
                     <span className="fs-sm text-muted fw-normal">
                       <i className="fal fa-calendar-minus me-2"></i>28 Apr, 2024
                     </span>
-                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog">
+                    <Link href="/enhancing-application-efficiency-through-continuous-profiling">
                       <h4 className={`${styles.hoverLink}`} >
                       Enhancing Application Efficiency Through Continuous Profiling
                       </h4>
@@ -143,7 +143,7 @@ export default function DigiBlog() {
                     <p>
                     In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
                     </p>
-                    <Link href="/software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog">
+                    <Link href="/enhancing-application-efficiency-through-continuous-profiling">
                       <div className="read-more-link text-decoration-none">
                         {" "}
                         Explore More{" "}

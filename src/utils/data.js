@@ -1360,7 +1360,7 @@ const blogFeatureData = [
     data: "March 20, 2024",
     class: "bg-warning-soft",
 
-    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+    path: "enhancing-application-efficiency-through-continuous-profiling",
 
     readingTime: "2mins",
   },
@@ -1378,7 +1378,7 @@ const blogFeatureData = [
     data: "March 24, 2024",
     class: "bg-primary-soft",
 
-    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
+    path: "optimizing-java-performance-through-effective-gc-log-analysis",
 
     readingTime: "3mins",
   },
@@ -1396,7 +1396,7 @@ const blogFeatureData = [
     data: "March 29, 2024",
     class: "bg-danger-soft",
 
-    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    path: "performance-testing-techniques-for-high-quality-software-solutions",
 
     readingTime: "3mins",
   },
@@ -1415,7 +1415,7 @@ const blogFeatureData = [
     data: "April 1, 2024",
     class: "bg-primary-soft",
 
-    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+    path: "understanding-deep-profile-solutions-for-better-performance",
 
     readingTime: "4mins",
   },
@@ -1434,7 +1434,7 @@ const blogFeatureData = [
     data: "April 5, 2024",
     class: "bg-warning-soft",
 
-    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+    path: "the-importance-of-performance-testing-for-software-health",
 
     readingTime: "2mins",
   },
@@ -1453,7 +1453,7 @@ const blogFeatureData1 = [
     data: "March 20, 2024",
     class: "bg-warning-soft",
 
-    path: "unveiling-the-power-of-performance-testing-ensuring-software-excellence-through-stress-testing",
+    path: "performance-testing-techniques-for-high-quality-software-solutions",
 
     readingTime: "2mins",
   },
@@ -1470,7 +1470,7 @@ const blogFeatureData1 = [
     data: "March 24, 2024",
     class: "bg-primary-soft",
 
-    path: "comprehending-gc-log-analyzer-an-in-depth-exploration-of-garbag-collection-log-analysis-tools",
+    path: "optimizing-java-performance-through-effective-gc-log-analysis",
 
     readingTime: "3mins",
   },
@@ -1487,7 +1487,7 @@ const blogFeatureData1 = [
     data: "March 29, 2024",
     class: "bg-danger-soft",
 
-    path: "software-performance-excellence-the-power-of-continuous-profiling-and-runtime-analysis-with-datalog",
+    path: "enhancing-application-efficiency-through-continuous-profiling",
 
     readingTime: "3mins",
   },
@@ -1506,7 +1506,7 @@ const blogFeatureData1 = [
     data: "April 1, 2024",
     class: "bg-primary-soft",
 
-    path: "evaluating-software-health-the-role-of-performance-testing-techniques",
+    path: "the-importance-of-performance-testing-for-software-health",
 
     readingTime: "4mins",
   },
@@ -1525,7 +1525,7 @@ const blogFeatureData1 = [
     data: "April 5, 2024",
     class: "bg-warning-soft",
 
-    path: "maximizing-software-performance-with-deep-profile-solutions-and-profiling-analytics",
+    path: "understanding-deep-profile-solutions-for-better-performance",
 
     readingTime: "2mins",
   },
