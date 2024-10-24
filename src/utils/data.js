@@ -4,7 +4,7 @@ import {
   BiDetail,
   BiRocket,
   BiPaperPlane,
-  BiHelpCircle,
+  // BiHelpCircle,
   BiLogIn,
   BiUser,
   BiError,
@@ -243,8 +243,8 @@ const footerPages = [
       </span>
     ),
     title: "3 Shenton Way,  ",
-    title2:" #09-07 Shenton House,",
-    title3:"Singapore - 068805",
+    title2: " #09-07 Shenton House,",
+    title3: "Singapore - 068805",
     href: "/contact-us",
   },
   {
@@ -557,11 +557,11 @@ const navCompanyLinks = [
 ];
 
 const navCompanyPage = [
-  {
-    title: "Help Center",
-    icon: <BiHelpCircle />,
-    href: "help-center",
-  },
+  // {
+  //   title: "Help Center",
+  //   icon: <BiHelpCircle />,
+  //   href: "help-center",
+  // },
   {
     title: "Help Details",
     icon: <BsHeadset />,
@@ -931,7 +931,7 @@ const ourTeam = [
   //   title: "Cyber Security Expert",
   //   // image: "/coreteam/coreteam.jpg",
   //   image: "/team/team-2.jpg",
-    
+
   // },
   {
     name: "Thiru Kumaran",
@@ -1351,8 +1351,7 @@ const blogFeatureData = [
       "/blog/enhancing-application-efficiency-through-continuous-profiling.jpg",
     type: "Design",
 
-    header:
-      "Enhancing Application Efficiency Through Continuous Profiling.",
+    header: "Enhancing Application Efficiency Through Continuous Profiling.",
     info: "In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.",
 
     profilePic: "/testimonial/6.jpg",
@@ -1369,8 +1368,7 @@ const blogFeatureData = [
       "/blog/optimizing-java-performance-through-effective-gc-log-analysis.jpg",
     type: "Customer",
 
-    header:
-      "Optimizing Java Performance Through Effective GC Log Analysis.",
+    header: "Optimizing Java Performance Through Effective GC Log Analysis.",
     info: "GC is vital in Java apps for memory management. Analyzing logs optimizes performance.",
 
     profilePic: "/testimonial/1.jpg",
@@ -1405,8 +1403,7 @@ const blogFeatureData = [
       "/blog/understanding-deep-profile-solutions-for-better-performance.jpg",
     type: "Marketing",
 
-    header:
-      "Understanding Deep Profile Solutions for Better Performance",
+    header: "Understanding Deep Profile Solutions for Better Performance",
 
     info: "In software development, understanding application behavior is crucial. Deep Profile Solutions offer insights.",
 
@@ -1424,8 +1421,7 @@ const blogFeatureData = [
       "/blog/the-importance-of-performance-testing-for-software-health.jpg",
     type: "UI/UX",
 
-    header:
-      "The Importance of Performance Testing for Software Health",
+    header: "The Importance of Performance Testing for Software Health",
 
     info: "In software development, app health impacts user experience and operations. Testing ensures reliability.",
 
