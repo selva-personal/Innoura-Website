@@ -32,6 +32,10 @@ function MyApp({ Component, pageProps }) {
           name="description"
           content="Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely."
         />
+        <meta
+          name="google-site-verification"
+          content="8nVVERN0ffWSXXj-869qhVW1XSFn__jVmIp2cAJKL2Y"
+        />
       </Head>
       <Component {...pageProps} />
     </Fragment>
