@@ -11,14 +11,16 @@ const CryptoFooter = () => {
           <div className="col-lg-6">
             <div className="crypto-footer-widget text-center">
               <div className="">
-                <Link href="/" >
-                  <div className="crypto-logo"><Image
-                    src="/logo/logo-white.png"
-                    className="mb-30"
-                    alt="logo"
-                    width={113}
-                    height={36}
-                  /></div>
+                <Link href="/">
+                  <div className="crypto-logo">
+                    <Image
+                      src="/logo/logo-white.png"
+                      className="mb-30"
+                      alt="logo"
+                      width={113}
+                      height={36}
+                    />
+                  </div>
                 </Link>
                 <p>
                   Bitcoin, first released as open-source software in is the
@@ -29,43 +31,38 @@ const CryptoFooter = () => {
               <nav className="crypto-footer-nav py-5">
                 <ul className="list-unstyled list-inline">
                   <li className="list-inline-item px-lg-4 px-3">
-                    <Link
-                      href="/"
-                      
-                    >
-                       <div className="text-decoration-none fw-semibold text-white">Home</div>
+                    <Link href="/">
+                      <div className="text-decoration-none fw-semibold text-white">
+                        Home
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
-                    <Link
-                      href="/about"
-                      
-                    >
-                       <div className="text-decoration-none fw-semibold text-white">About</div>
+                    <Link href="/about">
+                      <div className="text-decoration-none fw-semibold text-white">
+                        About
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
-                    <Link
-                      href="/about"
-                      
-                    >
-                       <div className="text-decoration-none fw-semibold text-white">Market</div>
+                    <Link href="/about">
+                      <div className="text-decoration-none fw-semibold text-white">
+                        Market
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
-                    <Link
-                      href="/about"
-                      
-                    >
-                        <div className="text-decoration-none fw-semibold text-white">Trading</div>
+                    <Link href="/about">
+                      <div className="text-decoration-none fw-semibold text-white">
+                        Trading
+                      </div>
                     </Link>
                   </li>
                   <li className="list-inline-item px-lg-4 px-3">
-                    <Link
-                      href="/about"
-                      
-                    >
-                      <div className="text-decoration-none fw-semibold text-white">Team</div>
+                    <Link href="/about">
+                      <div className="text-decoration-none fw-semibold text-white">
+                        Team
+                      </div>
                     </Link>
                   </li>
                 </ul>
@@ -76,22 +73,30 @@ const CryptoFooter = () => {
               <ul className="list-unstyled crypto-footer-social pb-120">
                 <li className="list-inline-item">
                   <a href="#/">
-                    <i><FaFacebookF/></i>
+                    <i>
+                      <FaFacebookF />
+                    </i>
                   </a>
                 </li>
                 <li className="list-inline-item">
                   <a href="#/">
-                    <i><FaTwitter/></i>
+                    <i>
+                      <FaTwitter />
+                    </i>
                   </a>
                 </li>
                 <li className="list-inline-item">
                   <a href="#/">
-                    <i><FaDribbble/></i>
+                    <i>
+                      <FaDribbble />
+                    </i>
                   </a>
                 </li>
                 <li className="list-inline-item">
                   <a href="#/">
-                    <i><FaBehance/></i>
+                    <i>
+                      <FaBehance />
+                    </i>
                   </a>
                 </li>
               </ul>
@@ -109,7 +114,7 @@ const CryptoFooter = () => {
                 </p>
               </div>
             </div>
-            <div className="col-lg-6 col-md-5">
+            {/* <div className="col-lg-6 col-md-5">
               <div className="crypto-footer-right text-center text-md-end">
                 <ul className="list-unstyled mt-3 mt-md-0">
                   <li className="list-inline-item pe-2">
@@ -124,7 +129,7 @@ const CryptoFooter = () => {
                   </li>
                 </ul>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
