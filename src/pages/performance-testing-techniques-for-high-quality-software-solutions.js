@@ -5,7 +5,7 @@ import styles from "./style.module.css"
 
 const UnveilingThePowerOfPerformanceTesting = () => {
   return (
-    <Layout title="Unveiling the Power of Performance Testing" desc="This is blog single page">
+    <Layout title="Performance Testing Techniques for High-Quality Software Solutions" desc="This is blog single page">
     
       <PageHeader className={` ${styles.blogHeader}`} title="Performance Testing Techniques for High-Quality Software Solutions" />
     
@@ -13,7 +13,7 @@ const UnveilingThePowerOfPerformanceTesting = () => {
         <div className="container">
           <div className="row justify-content-between ">
             <div className="col-lg-12 pe-5 ">
-              <img src="/blog/performance-testing-techniques-for-high-quality-software-solutions.jpg" alt="image" style={{width:"100%"}} />
+              <img src="/blog/performance-testing-techniques-for-high-quality-software-solutions.jpg" alt="performance-testing-techniques-for-high-quality-software-solutions" style={{width:"100%"}} />
               <div className="blog-details-wrap mt-3">
                 <br />
                 <p style={{ textAlign: "justify" }}>
