@@ -1,13 +1,17 @@
 import React from "react";
 import Head from "next/head";
+import { useRouter } from "next/router";
 import Navbar from "./Header/Navbar";
 import Footer from "./Footer/Footer";
 
 const Layout = ({ children, title, desc, hasClass, classOpt }) => {
-  const pageTitle = title
-    ? `Innoura Technologies | ${title} - Boost Your System's Performance with Expert Testing Solutions.`
-    : "Innoura Technologies | Boost Your System's Performance with Expert Testing Solutions.";
-  
+  const router = useRouter();
+  const isHomePage = router.pathname === "/";
+
+  const pageTitle = isHomePage
+    ? "Innoura Technologies | Boost Your System's Performance with Expert Testing Solutions."
+    : `Innoura Technologies | ${title}`;
+
   const pageDesc = desc || "Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely.";
 
   return (
