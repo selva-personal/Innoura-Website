@@ -1,7 +1,6 @@
 import React from "react";
 import Layout from "@layout/Layout";
 
-
 import SlptDescription from "@pages/slptdescription.";
 import SlptBenifits from "@pages/slptbenifits";
 import SlptFeature from "@pages/slptfeature";
@@ -14,20 +13,19 @@ import Matrix from "@pages/matrix";
 
 const SassCompanyTwoHome = () => {
   return (
-    <Layout>
-     
-    
-     <SlptDescription/>
-     <SlptBenifits/>
-     <SlptFeature/>
-     <Matrix/>
-     {/* <SlptLoadTest/> */}
-     <LoadTestSlpt  />
-     <SlptFeatureSecond/>
-     <SlptBenifitsSeconds/>
-     <DigiContact/>
-   
-   
+    <Layout
+      title="shift-left-perf-testing"
+      desc="Enhance your performance testing with on-demand services and a smooth shift to Shift Left Performance Testing. Test multiple apps seamlessly with our SLPT Suite"
+    >
+      <SlptDescription />
+      <SlptBenifits />
+      <SlptFeature />
+      <Matrix />
+      {/* <SlptLoadTest/> */}
+      <LoadTestSlpt />
+      <SlptFeatureSecond />
+      <SlptBenifitsSeconds />
+      <DigiContact />
     </Layout>
   );
 };

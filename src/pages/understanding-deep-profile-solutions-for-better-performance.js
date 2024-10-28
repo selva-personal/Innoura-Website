@@ -5,7 +5,10 @@ import PageHeader from "@components/common/PageHeader";
 
 const Blog4 = () => {
   return (
-    <Layout title="Blog Single" desc="This is blog single page">
+    <Layout
+      title="Understanding Deep Profile Solutions for Better Performance"
+      desc="Explore the benefits of Deep Profile Solutions in software development. Identify performance issues early and ensure your applications scale efficiently."
+    >
       <PageHeader
         title="Understanding Deep Profile Solutions for Better Performance
 "
