@@ -12,7 +12,10 @@ import FeaturesContProfiling from "@pages/featurescp";
 
 const ContinuousProfiling = () => {
   return (
-    <Layout>
+    <Layout
+      title="continuous-profiling"
+      desc="Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely."
+    >
       <WhatContProfiling />
       <WhyMatrixContProfiling />
       <FeaturesContProfiling />

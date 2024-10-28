@@ -11,8 +11,10 @@ import FeatureImgContentTwo from "@components/feature-img-content/FeatureImgCont
 
 const AboutUs = () => {
   return (
-    <Layout title="About Us" desc="this is about us page">
-     
+    <Layout
+      title="Innoura Technologies - Our Story & Values"
+      desc="Explore the story of Innoura Technologies. Our team is committed to innovation and quality, driving success through advanced technological solutions."
+    >
       <HeroSectionTwo />
       <OurStory />
       <FeatureImgContentTwo />
@@ -20,7 +22,6 @@ const AboutUs = () => {
       <TestimonialTwo swiperBgClass="bg-white" />
       <OurOffice />
       {/* <SupportOne className="true" /> */}
-    
     </Layout>
   );
 };
