@@ -10,9 +10,11 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
 
   const pageTitle = isHomePage
     ? "Innoura Technologies | Boost Your System's Performance with Expert Testing Solutions."
-    : `Innoura Technologies | ${title}`;
+    : `${title}`;
 
-  const pageDesc = desc || "Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely.";
+  const pageDesc =
+    desc ||
+    "Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely.";
 
   return (
     <div
