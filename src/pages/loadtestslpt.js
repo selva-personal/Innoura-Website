@@ -130,11 +130,13 @@ const LoadTestSlpt = () => {
   ];
 
   const handleNavClick = (id) => {
-    setActiveId(id);
     const target = document.getElementById(id);
     if (target) {
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+    setTimeout(() => {
+      setActiveId(id);
+    }, 100);
   };
 
   return (

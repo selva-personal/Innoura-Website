@@ -9,10 +9,7 @@ const Blog4 = () => {
       title="Understanding Deep Profile Solutions for Better Performance"
       desc="Explore the benefits of Deep Profile Solutions in software development. Identify performance issues early and ensure your applications scale efficiently."
     >
-      <PageHeader
-        title="Understanding Deep Profile Solutions for Better Performance
-"
-      />
+      <PageHeader title="Understanding Deep Profile Solutions for Better Performance" />
       <section className="blog-details ptb-120">
         <div className="container" style={{ textAlign: "justify" }}>
           <div className="row justify-content-between">

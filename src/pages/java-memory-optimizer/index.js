@@ -16,7 +16,7 @@ const JmoProduct = () => {
   return (
     <Layout
       title="Maximize Memory Efficiency with AI-GC Analyzer Tools"
-      desc="Discover how AI-GC Analyzer enhances memory management, optimizing performance and efficiency in your applications. Experience advanced solutions today!."
+      desc="Discover how AI-GC Analyzer enhances memory management, optimizing performance and efficiency in your applications. Experience advanced solutions today!"
     >
       {/* <PageHeader
         title="Our Latest News and Blogs"

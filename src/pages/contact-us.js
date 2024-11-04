@@ -9,7 +9,7 @@ import DigiContact from "@components/contact-us/DigiContact";
 
 const ContactUs = () => {
   return (
-    <Layout title="Contact Us" desc="This is contact us page">
+    <Layout title="Get in Touch - Contact Innoura Technologies" desc="We’d love to hear from you! Contact Innoura Technologies for all your questions and support needs. Our dedicated team is here for you.">
       <PageHeader
         title="Contact Us"
         desc="Get in Touch - Contact Innoura Technologies."
