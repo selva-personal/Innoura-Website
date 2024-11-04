@@ -13,8 +13,8 @@ import FeaturesContProfiling from "@pages/featurescp";
 const ContinuousProfiling = () => {
   return (
     <Layout
-      title="continuous-profiling"
-      desc="Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely."
+      title="Boost Performance with Continuous Profiling Techniques"
+      desc="Optimize your applications using continuous profiling to reveal inefficiencies. Make swift, informed decisions with the guidance of Innoura's experts."
     >
       <WhatContProfiling />
       <WhyMatrixContProfiling />
