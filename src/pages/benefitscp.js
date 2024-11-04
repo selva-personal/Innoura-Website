@@ -3,9 +3,12 @@ import Link from "next/link";
 
 export default function BenifitsContProfiling() {
   const handleScroll = (e) => {
-    e.preventDefault(); 
+    e.preventDefault();
     const section = document.getElementById("digi-contact");
-    section.scrollIntoView({ behavior: "smooth" }); 
+    const offset = 200;
+    const yOffset =
+      section.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: yOffset, behavior: "smooth" });
   };
   return (
     <section className="game-services ptb-100">
@@ -18,11 +21,17 @@ export default function BenifitsContProfiling() {
                   Why Choose Innoura for Continuous Profiling?
                 </h2>
                 <p className="m-0 text-off-white">
-                Innoura&apos;s continuous profiling anticipates issues, optimizing applications for smoother performance and happier users, reducing costs.
+                  Innoura&apos;s continuous profiling anticipates issues,
+                  optimizing applications for smoother performance and happier
+                  users, reducing costs.
                 </p>
-                <Link href="#digi-contact" className='tracking-wider' onClick={handleScroll} >
+                <Link
+                  href="#digi-contact"
+                  className="tracking-wider"
+                  onClick={handleScroll}
+                >
                   <div className="btn rounded-pill bg-orange me-3 mt-5">
-                Talk to an Expert
+                    Talk to an Expert
                   </div>
                 </Link>
               </div>
@@ -33,9 +42,16 @@ export default function BenifitsContProfiling() {
                   <div className="col-lg-6">
                     <div className="row mb--200">
                       <div className="col-lg-12 col-md-6">
-                        <div className="game-service-wrapper mb-4" >
-                          <div className="game-service-icon mb-2" style={{backgroundColor:"#ff3951"}}>
-                            <img src="/cont-profile/proactive-performance-management.png" alt="proactive-performance-management" style={{width:"70%", }} />
+                        <div className="game-service-wrapper mb-4">
+                          <div
+                            className="game-service-icon mb-2"
+                            style={{ backgroundColor: "#ff3951" }}
+                          >
+                            <img
+                              src="/cont-profile/proactive-performance-management.png"
+                              alt="proactive-performance-management"
+                              style={{ width: "70%" }}
+                            />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
                             Proactive Performance Management
@@ -50,14 +66,24 @@ export default function BenifitsContProfiling() {
                       </div>
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2" style={{backgroundColor:"#3951ff"}}>
-                            <img src="/cont-profile/cost-efficiency.png" alt="cost-efficiency" style={{width:"70%"}} />
+                          <div
+                            className="game-service-icon mb-2"
+                            style={{ backgroundColor: "#3951ff" }}
+                          >
+                            <img
+                              src="/cont-profile/cost-efficiency.png"
+                              alt="cost-efficiency"
+                              style={{ width: "70%" }}
+                            />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
-                          Cost Efficiency
+                            Cost Efficiency
                           </h4>
                           <p className="m-0 text-off-white">
-                          Reduce operational costs by pinpointing unnecessary resource consumption. Optimize your application to use less, saving on infrastructure costs without compromising performance
+                            Reduce operational costs by pinpointing unnecessary
+                            resource consumption. Optimize your application to
+                            use less, saving on infrastructure costs without
+                            compromising performance
                           </p>
                         </div>
                       </div>
@@ -67,27 +93,46 @@ export default function BenifitsContProfiling() {
                     <div className="row mt--200">
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2" style={{backgroundColor:"#7139ff"}}>
-                            <img src="/cont-profile/enhanced-user-experience.png" alt="enhanced-user-experience"  style={{width:"70%"}}/>
+                          <div
+                            className="game-service-icon mb-2"
+                            style={{ backgroundColor: "#7139ff" }}
+                          >
+                            <img
+                              src="/cont-profile/enhanced-user-experience.png"
+                              alt="enhanced-user-experience"
+                              style={{ width: "70%" }}
+                            />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
-                          Enhanced User Experience
+                            Enhanced User Experience
                           </h4>
                           <p className="m-0 text-off-white">
-                          Faster, more responsive applications mean happier users. By optimizing your application with our continuous profiling tools, improve response times and overall user satisfaction{" "}
+                            Faster, more responsive applications mean happier
+                            users. By optimizing your application with our
+                            continuous profiling tools, improve response times
+                            and overall user satisfaction{" "}
                           </p>
                         </div>
                       </div>
                       <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4">
-                          <div className="game-service-icon mb-2" style={{backgroundColor:"#fffe00b3"}}>
-                            <img src="/cont-profile/innovative-tech.png" alt="icon" style={{width:"70%"}}/>
+                          <div
+                            className="game-service-icon mb-2"
+                            style={{ backgroundColor: "#fffe00b3" }}
+                          >
+                            <img
+                              src="/cont-profile/innovative-tech.png"
+                              alt="icon"
+                              style={{ width: "70%" }}
+                            />
                           </div>
                           <h4 className="h5 text-white fw-medium m-0 py-3">
-                          Innovative Technology
+                            Innovative Technology
                           </h4>
                           <p className="m-0 text-off-white">
-                          At Innoura, we utilize the latest in profiling technologies and methodologies, ensuring you have the most advanced tools at your disposal{" "}
+                            At Innoura, we utilize the latest in profiling
+                            technologies and methodologies, ensuring you have
+                            the most advanced tools at your disposal{" "}
                           </p>
                         </div>
                       </div>
