@@ -15,8 +15,8 @@ import JmoDescription2 from "@pages/jmodiscripsion2";
 const JmoProduct = () => {
   return (
     <Layout
-      title="java-memory-optimizer"
-      desc="Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely."
+      title="Maximize Memory Efficiency with AI-GC Analyzer Tools"
+      desc="Discover how AI-GC Analyzer enhances memory management, optimizing performance and efficiency in your applications. Experience advanced solutions today!."
     >
       {/* <PageHeader
         title="Our Latest News and Blogs"

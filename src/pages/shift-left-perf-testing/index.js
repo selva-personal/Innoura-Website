@@ -14,7 +14,7 @@ import Matrix from "@pages/matrix";
 const SassCompanyTwoHome = () => {
   return (
     <Layout
-      title="shift-left-perf-testing"
+      title="Revolutionize Your Performance Testing with SLPT Suite"
       desc="Enhance your performance testing with on-demand services and a smooth shift to Shift Left Performance Testing. Test multiple apps seamlessly with our SLPT Suite"
     >
       <SlptDescription />
