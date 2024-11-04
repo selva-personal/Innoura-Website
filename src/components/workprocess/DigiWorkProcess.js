@@ -4,12 +4,15 @@ import React from "react";
 
 export default function DigiWorkProcess() {
   // const handleScroll = (e) => {
-  //   e.preventDefault(); 
+  //   e.preventDefault();
   //   const section = document.getElementById("digi-contact");
-  //   section.scrollIntoView({ behavior: "smooth" }); 
+  //   const offset = 200;
+  //   const yOffset =
+  //     section.getBoundingClientRect().top + window.pageYOffset - offset;
+  //   window.scrollTo({ top: yOffset, behavior: "smooth" });
   // };
   return (
-   <></>
+    <></>
     // <section className="digi-how-works ptb-120">
     //   <div className="container">
     //     <div className="row align-items-center">
@@ -31,7 +34,7 @@ export default function DigiWorkProcess() {
     //           <Link href="#digi-contact" passHref>
     //           <div
     //             className={`btn rounded-pill bg-orange mt-3 tracking-wider ${styles.requestQuoteBtn}`}
-    //             onClick={handleScroll} 
+    //             onClick={handleScroll}
     //           >
     //               Request a Quote
     //             </div>

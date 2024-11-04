@@ -9,7 +9,10 @@ const JmoThree = () => {
   const handleScroll = (e) => {
     e.preventDefault();
     const section = document.getElementById("digi-contact");
-    section.scrollIntoView({ behavior: "smooth" });
+    const offset = 200;
+    const yOffset =
+      section.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: yOffset, behavior: "smooth" });
   };
   return (
     <>
@@ -167,7 +170,7 @@ const JmoThree = () => {
                   className="read-more-link text-decoration-none d-block mt-4 tracking-wider"
                   onClick={handleScroll}
                 >
-                <div className="read-more-link text-decoration-none">
+                  <div className="read-more-link text-decoration-none">
                     Inquire Now
                     <i>
                       <FiArrowRight />

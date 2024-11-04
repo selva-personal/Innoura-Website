@@ -1,11 +1,14 @@
-import React from 'react';
-import Link from 'next/link';
+import React from "react";
+import Link from "next/link";
 
 const HeroSectionTwo = () => {
   const handleScroll = (e) => {
-    e.preventDefault(); 
+    e.preventDefault();
     const section = document.getElementById("meet-team-contact");
-    section.scrollIntoView({ behavior: "smooth" }); 
+    const offset = 200;
+    const yOffset =
+      section.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: yOffset, behavior: "smooth" });
   };
   return (
     <section
@@ -25,20 +28,38 @@ const HeroSectionTwo = () => {
                   </h1>
                   <p className="lead">
                     Dynamically disintermediate technically sound technologies
-                    with compelling quality vectors error-free communities.{' '}
+                    with compelling quality vectors error-free communities.{" "}
                   </p>
                   {/* <Link href="/career">
                     <div className="btn btn-primary mt-4 me-3">Open Positions</div>
                   </Link> */}
-                  <Link href="#meet-team-contact" className='tracking-wider' onClick={handleScroll} >
-                    <div className="btn btn-soft-primary mt-4">Meet Our Team</div>
+                  <Link
+                    href="#meet-team-contact"
+                    className="tracking-wider"
+                    onClick={handleScroll}
+                  >
+                    <div className="btn btn-soft-primary mt-4">
+                      Meet Our Team
+                    </div>
                   </Link>
                 </div>
-                <img src="/about/about-img-1.jpg" alt="about" className="img-fluid about-img-first mt-5 rounded-custom shadow"/>
+                <img
+                  src="/about/about-img-1.jpg"
+                  alt="about"
+                  className="img-fluid about-img-first mt-5 rounded-custom shadow"
+                />
               </div>
               <div className="about-content-right">
-              <img src="/about/about-img-2.jpg" alt="about" className="img-fluid mb-5 rounded-custom shadow"/>
-              <img src="/about/about-img-3.jpg" alt="about" className="rounded-custom about-img-last shadow"/>
+                <img
+                  src="/about/about-img-2.jpg"
+                  alt="about"
+                  className="img-fluid mb-5 rounded-custom shadow"
+                />
+                <img
+                  src="/about/about-img-3.jpg"
+                  alt="about"
+                  className="rounded-custom about-img-last shadow"
+                />
               </div>
             </div>
           </div>

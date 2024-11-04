@@ -9,7 +9,10 @@ export default function HeroFourteen() {
   const handleScroll = (e) => {
     e.preventDefault();
     const section = document.getElementById("digi-contact");
-    section.scrollIntoView({ behavior: "smooth" });
+    const offset = 200;
+    const yOffset =
+      section.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: yOffset, behavior: "smooth" });
   };
   return (
     <section className="digi-hero " style={{ paddingTop: "10px" }}>
@@ -55,7 +58,12 @@ export default function HeroFourteen() {
           </div>
           <div className="col-lg-7 cool-md-6">
             <div className="digi-hero-img text-center position-relative mt-5">
-              <img src="/Hero-Image.png" className="img-fluid" alt="Hero-Image.png" style={{borderRadius:"20px"}} />
+              <img
+                src="/Hero-Image.png"
+                className="img-fluid"
+                alt="Hero-Image.png"
+                style={{ borderRadius: "20px" }}
+              />
               <ul className="list-unstyled d-none d-xl-block">
                 <li>
                   <img
