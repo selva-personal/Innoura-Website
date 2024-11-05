@@ -76,7 +76,7 @@ export default function DigiContact() {
       setIsSubmitting(true);
       try {
         const response = await axios.post(
-          "https://encipherhealth.com/api/sendMessage",
+          "https://innoura.com/api/sendMessage",
           formData
         );
         console.log("Response:", response.data);
