@@ -1,17 +1,59 @@
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
-
+import Swal from "sweetalert2";
 import {
   footerPrimaryPages,
   footerPages,
   footerTemplate,
 } from "../../utils/data";
 
-
 const Footer = ({ footerLight, style, footerGradient }) => {
+  const [email, setEmail] = useState("");
+
+  const handleSubscribe = async (e) => {
+    e.preventDefault();
+    if (!email) {
+      Swal.fire("Please enter a valid email address.");
+      return;
+    }
+
+    try {
+      const response = await fetch("https://innoura.com/api/getEmail", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ email }),
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        Swal.fire({
+          icon: "success",
+          title: "Subscribed!",
+          text: "Thank you for subscribing.",
+        });
+        setEmail("");
+      } else {
+        Swal.fire({
+          icon: "error",
+          title: "Oops!",
+          text: result.message || "Something went wrong. Please try again.",
+        });
+      }
+    } catch (error) {
+      Swal.fire({
+        icon: "error",
+        title: "Network Error",
+        text: "Could not connect to the server. Please try again later.",
+      });
+    }
+  };
+
   return (
     <footer className="footer-section">
       <div
@@ -25,31 +67,34 @@ const Footer = ({ footerLight, style, footerGradient }) => {
             <div className="col-md-8 col-lg-4 mb-md-4 mb-lg-0">
               <div className="footer-single-col">
                 {/* <div className="footer-single-col mb-4"> */}
-                  {footerLight ? (
-                    <Image
-                      width={113}
-                      height={36}
-                      src="/innoura-logo.png"
-                      alt="logo"
-                      className="img-fluid logo-white"
-                    />
-                  ) : (
-                    <img
-                      width={141}
-                      height={64}
-                      src="/logo/Innoura-logo-white.svg"
-                      alt="logo"
-                      style={{marginBottom:"20px"}}
-                      // className="img-fluid logo-color"
-                    />
-                  )}
+                {footerLight ? (
+                  <Image
+                    width={113}
+                    height={36}
+                    src="/innoura-logo.png"
+                    alt="logo"
+                    className="img-fluid logo-white"
+                  />
+                ) : (
+                  <img
+                    width={141}
+                    height={64}
+                    src="/logo/Innoura-logo-white.svg"
+                    alt="logo"
+                    style={{ marginBottom: "20px" }}
+                    // className="img-fluid logo-color"
+                  />
+                )}
                 {/* </div> */}
                 <p>
                   Our latest news, articles, and resources, we will sent to your
                   inbox weekly.
                 </p>
 
-                <form className="newsletter-form position-relative d-block d-lg-flex d-md-flex">
+                <form
+                  className="newsletter-form position-relative d-block d-lg-flex d-md-flex"
+                  onSubmit={handleSubscribe}
+                >
                   <input
                     type="email"
                     className="input-newsletter form-control me-2"
@@ -57,6 +102,8 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     name="email"
                     required
                     autoComplete="off"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
                   />
                   <input
                     type="submit"
@@ -79,7 +126,7 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerPrimaryPages.map((primaryPage, i) => (
                         <li key={i + 1}>
-                          <Link href={primaryPage.href} >
+                          <Link href={primaryPage.href}>
                             <div className="text-decoration-none">
                               {" "}
                               {primaryPage.title}
@@ -96,18 +143,30 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerPages.map((page, i) => (
                         <li key={i + 1}>
-                          <div >
+                          <div>
                             <div className="text-decoration-none">
                               {" "}
-                              <div style={{ display: "flex", gap: "5px", lineHeight:"25px", marginBottom:"10px" }}>
+                              <div
+                                style={{
+                                  display: "flex",
+                                  gap: "5px",
+                                  lineHeight: "25px",
+                                  marginBottom: "10px",
+                                }}
+                              >
                                 <div className="">{page.icon}</div>
-                                <div className="" style={{display:"flex", flexDirection:"column"}}>
-                                  
+                                <div
+                                  className=""
+                                  style={{
+                                    display: "flex",
+                                    flexDirection: "column",
+                                  }}
+                                >
                                   {page.title}
-                                  {page.title2}<br></br>
+                                  {page.title2}
+                                  <br></br>
                                   {page.title3}
-
-                                  </div>
+                                </div>
                               </div>
                             </div>
                           </div>
@@ -117,19 +176,15 @@ const Footer = ({ footerLight, style, footerGradient }) => {
                   </div>
                 </div>
                 <div className="col-md-4 col-lg-4 mt-4 mt-md-0 mt-lg-0">
-                  <div
-                    className="footer-single-col"
-                    style={{  width: "100%" }}
-                  >
+                  <div className="footer-single-col" style={{ width: "100%" }}>
                     <h3>Our Locations</h3>
                     <ul className="list-unstyled footer-nav-list mb-lg-0">
                       {footerTemplate.map((template, i) => (
                         <li key={i + 1}>
-                          <Link href={template.href} >
+                          <Link href={template.href}>
                             <div className="text-decoration-none">
                               {template.title}
                               {template.image}
-                           
                             </div>
                           </Link>
                         </li>
@@ -153,7 +208,8 @@ const Footer = ({ footerLight, style, footerGradient }) => {
             <div className="col-md-7 col-lg-7">
               <div className="copyright-text">
                 <p className="mb-lg-0 mb-md-0">
-                  © {new Date().getFullYear()} Innoura Technologies Pvt Ltd. All rights reserved.
+                  © {new Date().getFullYear()} Innoura Technologies Pvt Ltd. All
+                  rights reserved.
                   <a
                     href="https://themetags.com/"
                     className="text-decoration-none"
@@ -165,21 +221,21 @@ const Footer = ({ footerLight, style, footerGradient }) => {
               <div className="footer-single-col text-start text-lg-end text-md-end">
                 <ul className="list-unstyled list-inline footer-social-list mb-0">
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.facebook.com/profile.php?id=61555696344471" >
+                    <Link href="https://www.facebook.com/profile.php?id=61555696344471">
                       <div>
                         <FaFacebook />
                       </div>
                     </Link>
                   </li>
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.instagram.com/" >
+                    <Link href="https://www.instagram.com/">
                       <div>
                         <FaInstagram />
                       </div>
                     </Link>
                   </li>
                   <li className="list-inline-item fad fa-2x ">
-                    <Link href="https://www.linkedin.com/company/innoura-technologies/" >
+                    <Link href="https://www.linkedin.com/company/innoura-technologies/">
                       <div>
                         <FaLinkedin />
                       </div>
