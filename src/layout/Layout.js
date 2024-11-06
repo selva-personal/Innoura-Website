@@ -8,9 +8,7 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
   const router = useRouter();
   const isHomePage = router.pathname === "/";
 
-  const pageTitle = isHomePage
-    ? "Innoura Technologies."
-    : `${title}`;
+  const pageTitle = isHomePage ? "Innoura Technologies" : `${title}`;
 
   const pageDesc =
     desc ||
