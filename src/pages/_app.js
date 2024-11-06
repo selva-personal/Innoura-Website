@@ -35,6 +35,22 @@ function MyApp({ Component, pageProps }) {
           name="google-site-verification"
           content="8nVVERN0ffWSXXj-869qhVW1XSFn__jVmIp2cAJKL2Y"
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org/",
+              "@type": "WebSite",
+              name: "Innoura Technologies",
+              url: "https://innoura.com/",
+              potentialAction: {
+                "@type": "SearchAction",
+                target: "{search_term_string}",
+                "query-input": "required name=search_term_string",
+              },
+            }),
+          }}
+        />
       </Head>
       <Component {...pageProps} />
     </Fragment>
