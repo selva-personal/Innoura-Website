@@ -44,17 +44,19 @@ const Navbar = ({ navDark, insurance, classOption }) => {
               {scroll > headerTop || !navDark ? (
                 <div style={{ width: "60%" }}>
                   <img
-                    src="/logo/innouraLogo_1.png"
+                  style={{width:"142px", height:"55px"}}
+                    src="/logo/innouraLogo.png"
                     alt="innouraLogo"
-                    className="img-fluid logo-color"
+                    className="logo-color"
                   />
                 </div>
               ) : (
                 <div style={{ width: "60%" }}>
                   <img
-                    src="/logo/logo-white.png"
+                    style={{width:"142px", height:"55px"}}
+                    src="/logo/innouraLogo.png"
                     alt="logo"
-                    className="img-fluid logo-white"
+                    className="logo-white"
                   />
                 </div>
               )}

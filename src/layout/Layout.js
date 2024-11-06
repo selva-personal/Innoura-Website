@@ -9,7 +9,7 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
   const isHomePage = router.pathname === "/";
 
   const pageTitle = isHomePage
-    ? "Boost Your System's Performance with Expert Testing Solutions."
+    ? "Innoura Technologies."
     : `${title}`;
 
   const pageDesc =
