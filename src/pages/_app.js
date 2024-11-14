@@ -22,6 +22,7 @@ function MyApp({ Component, pageProps }) {
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossOrigin="anonymous"
       ></Script>
+
       <Head>
         <meta
           name="viewport"
@@ -39,13 +40,13 @@ function MyApp({ Component, pageProps }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
-              "@context": "https://schema.org/",
+              "@context": "https://schema.org",
               "@type": "WebSite",
               name: "Innoura Technologies",
               url: "https://innoura.com/",
               potentialAction: {
                 "@type": "SearchAction",
-                target: "{search_term_string}",
+                target: "https://innoura.com/search/{search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             }),
