@@ -32,128 +32,33 @@ const TabOne = ({ setService, service }) => {
               id="nav-tab"
               role="tablist"
             >
-              <li className="nav-item">
-                {/* <Link href="#!"> */}
-                <div
-                  className="nav-link active "
-                  to="#tab-1"
-                  data-bs-toggle="tab"
-                  data-bs-target="#tab-1"
-                  role="tab"
-                  aria-selected="false"
-                  onClick={() => {
-                    setService("Performance Engineering");
-                  }}
-                  style={{
-                    backgroundColor:
-                      service === "Performance Engineering"
-                        ? "#175cff"
-                        : "hsla(0, 0%, 85%, .25)",
-                    color:
-                      service === "Performance Engineering"
-                        ? "white"
-                        : "#575757",
-                    border:
-                      service === "Performance Engineering"
-                        ? "2px solid hsla(0, 0%, 85%, .2)"
-                        : "#175cff",
-                  }}
-                >
-                  <span style={{ cursor: "pointer" }}>
-                    Performance Engineering
-                  </span>
-                </div>
-                {/* </Link> */}
-              </li>
-              <li className="nav-item">
-                {/* <Link href="#!"> */}
-                <div
-                  className="nav-link"
-                  to="#tab-2"
-                  data-bs-toggle="tab"
-                  data-bs-target="#tab-2"
-                  role="tab"
-                  aria-selected="false"
-                  onClick={() => {
-                    setService("Performance Testing");
-                  }}
-                  style={{
-                    backgroundColor:
-                      service === "Performance Testing"
-                        ? "#175cff"
-                        : "hsla(0, 0%, 85%, .25)",
-                    color:
-                      service === "Performance Testing" ? "white" : "#575757",
-                    border:
-                      service === "Performance Testing"
-                        ? "2px solid hsla(0, 0%, 85%, .2)"
-                        : "#175cff",
-                  }}
-                >
-                  <span style={{ cursor: "pointer" }}>
-                    {" "}
-                    Performance Testing
-                  </span>
-                </div>
-                {/* </Link> */}
-              </li>
-              <li className="nav-item">
-                {/* <Link href="#!"> */}
-                <div
-                  className="nav-link"
-                  to="#tab-3"
-                  data-bs-toggle="tab"
-                  data-bs-target="#tab-3"
-                  role="tab"
-                  aria-selected="false"
-                  onClick={() => {
-                    setService("Chaos Engineering");
-                  }}
-                  style={{
-                    backgroundColor:
-                      service === "Chaos Engineering"
-                        ? "#175cff"
-                        : "hsla(0, 0%, 85%, .25)",
-                    color:
-                      service === "Chaos Engineering" ? "white" : "#575757",
-                    border:
-                      service === "Chaos Engineering"
-                        ? "2px solid hsla(0, 0%, 85%, .2)"
-                        : "#175cff",
-                  }}
-                >
-                  <span style={{ cursor: "pointer" }}> Chaos Engineering </span>
-                </div>
-                {/* </Link> */}
-              </li>
-              <li className="nav-item">
-                {/* <Link href="#!"> */}
-                <div
-                  className="nav-link"
-                  to="#tab-4"
-                  data-bs-toggle="tab"
-                  data-bs-target="#tab-4"
-                  role="tab"
-                  aria-selected="false"
-                  onClick={() => {
-                    setService("Cyber Security");
-                  }}
-                  style={{
-                    backgroundColor:
-                      service === "Cyber Security"
-                        ? "#175cff"
-                        : "hsla(0, 0%, 85%, .25)",
-                    color: service === "Cyber Security" ? "white" : "#575757",
-                    border:
-                      service === "Cyber Security"
-                        ? "2px solid hsla(0, 0%, 85%, .2)"
-                        : "#175cff",
-                  }}
-                >
-                  <span style={{ cursor: "pointer" }}> Cyber Security </span>
-                </div>
-                {/* </Link> */}
-              </li>
+              {[
+                "Performance Engineering",
+                "Performance Testing",
+                "Chaos Engineering",
+                "Cyber Security",
+                "TestFlexi",
+              ].map((item) => (
+                <li className="nav-item" key={item}>
+                  <div
+                    className={`nav-link ${service === item ? "active" : ""}`}
+                    role="tab"
+                    onClick={() => setService(item)}
+                    style={{
+                      backgroundColor:
+                        service === item ? "#175cff" : "hsla(0, 0%, 85%, .25)",
+                      color: service === item ? "white" : "#575757",
+                      border:
+                        service === item
+                          ? "2px solid hsla(0, 0%, 85%, .2)"
+                          : "#175cff",
+                      cursor: "pointer",
+                    }}
+                  >
+                    {item}
+                  </div>
+                </li>
+              ))}
             </ul>
             <div className="tab-content" id="nav-tabContent">
               {service === "Performance Engineering" && (
@@ -426,6 +331,72 @@ const TabOne = ({ setService, service }) => {
                           </ul>
                         </div>
                       </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+              {service === "TestFlexi" && (
+                <div
+                  className="tab-pane fade pt-60 active show"
+                  id="tab-1"
+                  role="tabpanel"
+                >
+                  <div className="row justify-content-center align-items-center justify-content-around">
+                    <div className="col-lg-5">
+                      <div className="feature-tab-info">
+                        <h3>TestFlexi</h3>
+                        <p>
+                        Testflexi accelerates development by enabling on-demand, dynamic staging environments, improving collaboration, and boosting deployment speed, ultimately increasing revenue.
+                        </p>
+                        <p>
+                        Traditional static staging environments hinder efficiency, while Testflexi provides scalable, isolated environments tailored to modern CI/CD workflows.
+                        </p>
+                      </div>
+                      <div className="col-lg-12 col-md-12 order-0 order-lg-1">
+                        <div className="why-choose-content">
+                          <ul className="list-unstyled d-flex flex-wrap list-two-col">
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              On-demand creation
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Isolated testing
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Scalable infrastructure
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Faster feedback
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Cost-effective environments
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Team collaboration
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Automatic teardown
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Seamless integration
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="col-lg-5">
+                      <img
+                        src="/screen/testflexi-website.png"
+                        alt="testflexi-website"
+                        className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
+                      />
                     </div>
                   </div>
                 </div>

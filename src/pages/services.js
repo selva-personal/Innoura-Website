@@ -9,6 +9,7 @@ import Features from "@components/services/Features";
 import DigiContact from "@components/contact-us/DigiContact";
 import CoreFeatures from "./corefeatures";
 import PageHeader from "@components/common/PageHeader";
+// import ServiceTypes from "@components/services/ServiceTypes";
 
 const Services = () => {
   const [service, setService] = useState("Performance Engineering");
