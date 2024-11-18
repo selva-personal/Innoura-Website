@@ -14,7 +14,7 @@ export default function SlptBenifitsSeconds() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h2>
-                <span className="" style={{ color: "#2465ff" }}>
+                <span className="" style={{ color: "#fd035a" }}>
                   {" "}
                   Benefits
                 </span>{" "}
