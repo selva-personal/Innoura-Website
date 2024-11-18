@@ -14,11 +14,11 @@ export default function DigiSerives() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h2>
-                <span className="" style={{ color: "#2465ff" }}>
+                <span className="" style={{ color: "#fd035a" }}>
                   {" "}
                   Services
                 </span>{" "}
-                We offer
+                 We offer
               </h2>
             </div>
           </div>
