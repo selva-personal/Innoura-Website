@@ -21,9 +21,9 @@ export default function ContinuousProfilingThree() {
         <div className="row align-items-center">
           <div className="col-lg-5">
             <div className="payment-feature-img-left mb-5 mb-lg-0">
-              <h2 className="mb-4">
+              <h3 className="mb-4 fs-2">
                 Optimize applications with real-time performance data
-              </h2>
+              </h3>
               <p className="mb-4">
               {`  Enhance app performance with Innoura's Continuous Profiling,
                 which uncovers inefficiencies and supports quick, informed
