@@ -31,9 +31,9 @@ export default function JMOTwo() {
           </div>
           <div className="col-lg-5">
             <div className="payment-feature-img-left mb-5 mb-lg-0">
-              <h2 className="mb-4">
+              <h3 className="mb-4 fs-2">
                 Advanced Memory Management Using AI-GC Analyzer
-              </h2>
+              </h3>
               <p className="mb-4">
                 {`Optimize Java application performance effortlessly with JMO's
                 AI-driven insights and tailored heap settings. Streamline GC

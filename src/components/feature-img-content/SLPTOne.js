@@ -21,10 +21,9 @@ export default function SLPTOne() {
           <div className="col-lg-5">
             <div className="payment-feature-img-left mb-5 mb-lg-0">
               {/*  */}
-
-              <h2 className="mb-4">
+              <h3 className="mb-4 fs-2" style={{}}>
                 Advanced Solutions for Continuous Performance Testing
-              </h2>
+              </h3>
               <p className="mb-4">
                 Enhance app performance and user experience while minimizing
                 costs with our on-demand SLPT services. Hosted on the
