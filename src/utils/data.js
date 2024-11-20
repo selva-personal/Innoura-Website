@@ -685,45 +685,41 @@ const testimonialOne = [
 //pricing data
 const pricingData = [
   {
-    title: "Stater",
+    title: "Reduced Production Issues",
     price: "$25",
     time: "/month",
+    desc: "Achieve a 30-50% reduction in production incidents, enhancing system reliability.",
     bgColor: "bg-white",
     textColor: "text-primary",
     btnColor: "btn-outline-primary",
     shape: "left--40 bottom--40",
     listItem: [
       {
-        li: "1 Team",
+        li: "Reduced Production Issues",
       },
       {
-        li: "1 Installed Agent",
+        li: "Enhanced Quality Assurance",
       },
       {
-        li: "Real-Time Feedback",
+        li: "Increased Developer Productivity",
       },
       {
-        li: "Video Dedicated Support",
+        li: "Cost Savings Achieved",
       },
       {
-        li: "Attacked Targets Per Month",
+        li: "Faster Time-to-Market",
       },
       {
-        li: "Team Collaboration Tools",
-      },
-      {
-        li: "Automated Updated Features",
-      },
-      {
-        li: "24/7 Life time Support",
+        li: "Improved Stakeholder Engagement",
       },
     ],
   },
 
   {
-    title: "Advanced",
+    title: "Enhanced Quality Assurance",
     price: "$45",
     time: "/month",
+    desc : "Experience a 25- 40% decrease in postrelease defects, minimizing the need for hotfixes.",
     bgColor: "bg-gradient",
     textColor: "text-warning",
     btnColor: "btn-primary",
@@ -757,16 +753,119 @@ const pricingData = [
   },
 
   {
-    title: "Premium",
+    title: "Increased Developer Productivity",
     price: "$75",
     time: "/month",
+    desc:"Enhance development efficiency by 20-30%, resulting in swifter rollout of essential features and updates.",
     bgColor: "bg-white",
     textColor: "text-primary",
     btnColor: "btn-outline-primary",
     shape: "right--40 top--40",
     listItem: [
       {
-        li: "6 Team",
+        li: "Increased Developer Productivity",
+      },
+      {
+        li: "8 Installed Agent",
+      },
+      {
+        li: "Real-Time Feedback",
+      },
+      {
+        li: "Video Dedicated Support",
+      },
+      {
+        li: "40 Attacked Targets Per Month",
+      },
+      {
+        li: "Team Collaboration Tools",
+      },
+      {
+        li: "Automated Updated Features",
+      },
+      {
+        li: "24/7 Life time Support",
+      },
+    ],
+  },
+  {
+    title: "Maximize Savings with Flexibility",
+    price: "$25",
+    time: "/month",
+    desc:"Save up to 40% on infrastructure costs by transitioning to dynamic, ephemeral environments.",
+    bgColor: "bg-white",
+    textColor: "text-primary",
+    btnColor: "btn-outline-primary",
+    shape: "left--40 bottom--40",
+    listItem: [
+      {
+        li: "Maximize Savings with Flexibility",
+      },
+      {
+        li: "Enhanced Quality Assurance",
+      },
+      {
+        li: "Increased Developer Productivity",
+      },
+      {
+        li: "Cost Savings Achieved",
+      },
+      {
+        li: "Faster Time-to-Market",
+      },
+      {
+        li: "Improved Stakeholder Engagement",
+      },
+    ],
+  },
+  {
+    title: "Accelerate Time To Market Efficiently",
+    price: "$45",
+    time: "/month",
+    desc:"Implement efficient staging techniques to achieve a time-to-market that is 30-50% faster overall.",
+    bgColor: "bg-gradient",
+    textColor: "text-warning",
+    btnColor: "btn-primary",
+
+    listItem: [
+      {
+        li: "5 Team",
+      },
+      {
+        li: "3 Installed Agent",
+      },
+      {
+        li: "Real-Time Feedback",
+      },
+      {
+        li: "Video Dedicated Support",
+      },
+      {
+        li: "24 Attacked Targets Per Month",
+      },
+      {
+        li: "Team Collaboration Tools",
+      },
+      {
+        li: "Automated Updated Features",
+      },
+      {
+        li: "24/7 Life time Support",
+      },
+    ],
+  },
+  {
+    title: "Improved Stakeholder Engagement",
+    price: "$75",
+    time: "/month",
+    desc:"Enhance collaboration and communication for successful stakeholder engagement solutions.",
+    bgColor: "bg-white",
+    textColor: "text-primary",
+    btnColor: "btn-outline-primary",
+    shape: "right--40 top--40",
+    listItem: [
+      {
+        li: "Improved Stakeholder Engagement",
       },
       {
         li: "8 Installed Agent",
