@@ -9,6 +9,7 @@ import Features from "@components/services/Features";
 import DigiContact from "@components/contact-us/DigiContact";
 import CoreFeatures from "./corefeatures";
 import PageHeader from "@components/common/PageHeader";
+import PricingOne from "@components/pricing/PricingOne";
 // import ServiceTypes from "@components/services/ServiceTypes";
 
 const Services = () => {
@@ -50,7 +51,9 @@ const Services = () => {
         </a>
       </div>
       <TabOne items={service_list} setService={setService} service={service} />
+
       <CoreFeatures />
+      <PricingOne />
        {/* <ServiceTypes service={service}/> */}
       <Features service={service} />
       <ServiceFAQ service={service} />
