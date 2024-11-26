@@ -9,7 +9,7 @@ import Features from "@components/services/Features";
 import DigiContact from "@components/contact-us/DigiContact";
 import CoreFeatures from "./corefeatures";
 import PageHeader from "@components/common/PageHeader";
-import PricingOne from "@components/pricing/PricingOne";
+// import PricingOne from "@components/pricing/PricingOne";
 // import ServiceTypes from "@components/services/ServiceTypes";
 
 const Services = () => {
@@ -20,10 +20,21 @@ const Services = () => {
       title="Expert Performance Engineering & Cyber Security Services"
       desc="Enhance system performance with our specialized services in Performance Engineering, Testing, Chaos Engineering, and Cyber Security for unbeatable efficiency."
     >
-      <div id="pageHeaderCarousel" className="carousel slide" data-bs-ride="carousel">
+      <div
+        id="pageHeaderCarousel"
+        className="carousel slide"
+        data-bs-ride="carousel"
+      >
         <div className="carousel-indicators">
-          <span data-bs-target="#pageHeaderCarousel" data-bs-slide-to="0" className="active"></span>
-          <span data-bs-target="#pageHeaderCarousel" data-bs-slide-to="1"></span>
+          <span
+            data-bs-target="#pageHeaderCarousel"
+            data-bs-slide-to="0"
+            className="active"
+          ></span>
+          <span
+            data-bs-target="#pageHeaderCarousel"
+            data-bs-slide-to="1"
+          ></span>
         </div>
 
         <div className="carousel-inner">
@@ -41,21 +52,36 @@ const Services = () => {
           </div>
         </div>
 
-        <a className="carousel-control-prev" href="#pageHeaderCarousel" role="button" data-bs-slide="prev">
-          <span className="carousel-control-prev-icon" aria-hidden="true"></span>
+        <a
+          className="carousel-control-prev"
+          href="#pageHeaderCarousel"
+          role="button"
+          data-bs-slide="prev"
+        >
+          <span
+            className="carousel-control-prev-icon"
+            aria-hidden="true"
+          ></span>
           <span className="visually-hidden">Previous</span>
         </a>
-        <a className="carousel-control-next" href="#pageHeaderCarousel" role="button" data-bs-slide="next">
-          <span className="carousel-control-next-icon" aria-hidden="true"></span>
+        <a
+          className="carousel-control-next"
+          href="#pageHeaderCarousel"
+          role="button"
+          data-bs-slide="next"
+        >
+          <span
+            className="carousel-control-next-icon"
+            aria-hidden="true"
+          ></span>
           <span className="visually-hidden">Next</span>
         </a>
       </div>
       <TabOne items={service_list} setService={setService} service={service} />
-
-      <CoreFeatures />
-      <PricingOne />
-       {/* <ServiceTypes service={service}/> */}
+      {/* <PricingOne /> */}
+      {/* <ServiceTypes service={service}/> */}
       <Features service={service} />
+      <CoreFeatures />
       <ServiceFAQ service={service} />
       {/* <ContactForm/> */}
       <DigiContact />
