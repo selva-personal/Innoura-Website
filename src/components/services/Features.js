@@ -1,14 +1,15 @@
+import PricingOne from "@components/pricing/PricingOne";
 import { service_list } from "@utils/data";
 import React from "react";
 
 export default function Features({ service }) {
   const content = service_list?.find((x) => x.title === service);
   if (service === "TestFlexi") {
-    return null;
+    return <PricingOne />;
   }
   return (
     <section
-      className="ptb-60"
+      className="ptb-60 mt-5"
       style={{
         background: "url('/payment-step.jpg')no-repeat center center / cover",
       }}

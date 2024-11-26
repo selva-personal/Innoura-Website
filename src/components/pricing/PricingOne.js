@@ -6,10 +6,11 @@ import Image from "next/image";
 // import Circle from "../common/Circle";
 import { pricingData } from "../../utils/data";
 
+
 const PricingOne = ({ ptClass }) => {
   return (
     <section
-      className={`pricing-section pb-80  position-relative z-2 ${
+      className={`pricing-section pb-80  position-relative z-2  ${
         ptClass ? ptClass : ""
       }`}
     >
