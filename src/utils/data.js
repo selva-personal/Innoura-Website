@@ -685,7 +685,7 @@ const testimonialOne = [
 //pricing data
 const pricingData = [
   {
-    title: "Reduced Production Issues",
+    title: "Reduced Frequent Production Issues",
     price: "$25",
     time: "/month",
     desc: "Achieve a 30-50% reduction in production incidents, enhancing system reliability.",

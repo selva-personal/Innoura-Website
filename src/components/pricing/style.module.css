@@ -1,0 +1,34 @@
+#pricingCarousel {
+  position: relative;
+}
+
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ddd;
+}
+
+.carousel-indicators .active {
+  background-color: #555;
+}
+
+.carousel-inner {
+  display: flex;
+  align-items: center;
+}
+
+.single-pricing-wrap {
+  background-color: #f8f9fa;
+  transition: transform 0.3s ease-in-out;
+}
+
+.single-pricing-wrap:hover {
+  transform: translateY(-10px);
+}
+
+@media (max-width: 576px) {
+  .single-pricing-wrap {
+    margin-bottom: 16px;
+  }
+}
