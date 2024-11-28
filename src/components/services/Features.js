@@ -9,7 +9,7 @@ export default function Features({ service }) {
   }
   return (
     <section
-      className="ptb-60 mt-5"
+      className="ptb-60"
       style={{
         background: "url('/payment-step.jpg')no-repeat center center / cover",
       }}

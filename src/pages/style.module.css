@@ -30,3 +30,10 @@
   .blogHeader{
     cursor: pointer;
   }
+
+  @media (max-width: 768px) {
+    .carousel_control_next,
+    .carousel_control_prev {
+      display: none;
+    }
+  }

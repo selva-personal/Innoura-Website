@@ -405,6 +405,7 @@ const TabOne = ({ setService, service }) => {
           </div>
         </div>
       </div>
+      <br /><br />
     </section>
   );
 };

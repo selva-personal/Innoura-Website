@@ -11,7 +11,7 @@ import CoreFeatures from "./corefeatures";
 import PageHeader from "@components/common/PageHeader";
 // import PricingOne from "@components/pricing/PricingOne";
 // import ServiceTypes from "@components/services/ServiceTypes";
-
+import styles from "./style.module.css";
 const Services = () => {
   const [service, setService] = useState("Performance Engineering");
 
@@ -51,31 +51,34 @@ const Services = () => {
             />
           </div>
         </div>
-
-        <a
-          className="carousel-control-prev"
-          href="#pageHeaderCarousel"
-          role="button"
-          data-bs-slide="prev"
-        >
-          <span
-            className="carousel-control-prev-icon"
-            aria-hidden="true"
-          ></span>
-          <span className="visually-hidden">Previous</span>
-        </a>
-        <a
-          className="carousel-control-next"
-          href="#pageHeaderCarousel"
-          role="button"
-          data-bs-slide="next"
-        >
-          <span
-            className="carousel-control-next-icon"
-            aria-hidden="true"
-          ></span>
-          <span className="visually-hidden">Next</span>
-        </a>
+        <div className={`${styles.carousel_control_prev}`}>
+          <a
+            className={`carousel-control-prev `}
+            href="#pageHeaderCarousel"
+            role="button"
+            data-bs-slide="prev"
+          >
+            <span
+              className={`carousel-control-prev-icon `}
+              aria-hidden="true"
+            ></span>
+            <span className="visually-hidden">Previous</span>
+          </a>
+        </div>
+        <div className={`${styles.carousel_control_next}`}>
+          <a
+            className={`carousel-control-next`}
+            href="#pageHeaderCarousel"
+            role="button"
+            data-bs-slide="next"
+          >
+            <span
+              className="carousel-control-next-icon"
+              aria-hidden="true"
+            ></span>
+            <span className="visually-hidden">Next</span>
+          </a>
+        </div>
       </div>
       <TabOne items={service_list} setService={setService} service={service} />
       {/* <PricingOne /> */}
