@@ -4,7 +4,6 @@ Disallow:
 Disallow: /cgi-bin/
 
 # Ensure these are accessible
-Allow: /blogs
-Allow: /contact-us
+Disallow: /blogs
 
 Sitemap: https://innoura.com/sitemap.xml

@@ -52,6 +52,7 @@ function MyApp({ Component, pageProps }) {
             }),
           }}
         />
+        <meta name="robots" content="noindex" />
       </Head>
       <Component {...pageProps} />
     </Fragment>
