@@ -23,6 +23,7 @@ const Layout = ({ children, title, desc, hasClass, classOpt }) => {
       <Head>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDesc} />
+        <meta name="robots" content="index, follow" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Navbar classOption="navbar-light" />
