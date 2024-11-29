@@ -198,7 +198,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                Sign In 
               </div>
             </Link> */}
-            <Link href="contact-us">
+            <Link href="/contact-us">
               <div
                 className={
                   insurance ? "ins-btn ins-primary-btn" : "btn rounded-pill bg-orange me-3"
