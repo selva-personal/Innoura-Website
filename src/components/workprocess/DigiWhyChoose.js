@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import style from "./style.module.css"
+import Link from "next/link";
 
 export default function DigiWhyChoose() {
 
@@ -146,7 +147,14 @@ export default function DigiWhyChoose() {
                 revenue, productivity, uptime, and competitive edge. Deliver
                 zero-defect systems, accelerate user experience, and streamline
                 time-to-market.
-              </p>
+              </p> 
+              <Link href='/blogs' >
+                                <div className="btn-gradient-sqr">BLOG BUTTON</div>
+                            </Link>
+                            <Link href='/contact-us' >
+                                <div className="btn-gradient-sqr">CONTACT BUTTON</div>
+                            </Link>
+
               {/* <div>
                 <ul className="list-unstyled mb-0 mt-5">
                   <li className="d-flex p-3 align-items-center" 
