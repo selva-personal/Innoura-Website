@@ -2,16 +2,17 @@ import React, { useEffect, useState } from "react";
 // import Image from "next/image";
 import Link from "next/link";
 import { HiMenu, HiOutlineX } from "react-icons/hi";
-import mobileLogo from "../../../public/logo/innouraLogo_1.png"
+import mobileLogo from "../../../public/logo/innouraLogo_1.png";
 
 import OffCanvasMenu from "./OffCanvasMenu";
 import { navHomeOne } from "../../utils/data";
 import dynamic from "next/dynamic";
 
+import { useRouter } from "next/router";
 const Navbar = ({ navDark, insurance, classOption }) => {
   const [scroll, setScroll] = useState(0);
   const [headerTop, setHeaderTop] = useState(0);
-
+  const router = useRouter();
   useEffect(() => {
     const stickyheader = document.querySelector(".main-header");
     setHeaderTop(stickyheader.offsetTop);
@@ -44,7 +45,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
               {scroll > headerTop || !navDark ? (
                 <div style={{ width: "60%" }}>
                   <img
-                  style={{width:"142px", height:"55px"}}
+                    style={{ width: "142px", height: "55px" }}
                     src="/logo/innouraLogo.png"
                     alt="innouraLogo"
                     className="logo-color"
@@ -53,7 +54,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
               ) : (
                 <div style={{ width: "60%" }}>
                   <img
-                    style={{width:"142px", height:"55px"}}
+                    style={{ width: "142px", height: "55px" }}
                     src="/logo/innouraLogo.png"
                     alt="logo"
                     className="logo-white"
@@ -107,12 +108,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 </Link>
               </li>
 
-              <li className="nav-item dropdown " 
-              
-              
-              style={{marginTop:"11px" }}
-              
-              >
+              <li className="nav-item dropdown " style={{ marginTop: "11px" }}>
                 <a
                   className="headernavbardrop  dropdown-toggle"
                   href="#"
@@ -121,7 +117,9 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                   aria-expanded="false"
                   style={{
                     color:
-                      window.location.pathname.includes("shift-left-perf-testing") ||
+                      window.location.pathname.includes(
+                        "shift-left-perf-testing"
+                      ) ||
                       window.location.pathname.includes("java-profiler") ||
                       window.location.pathname.includes(
                         "java-memory-optimizer"
@@ -129,8 +127,6 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                       window.location.pathname.includes("continuous-profiling")
                         ? "rgba(var(--bs-primary-rgb)"
                         : "#575757",
-
-                       
                   }}
                 >
                   Products
@@ -166,7 +162,7 @@ const Navbar = ({ navDark, insurance, classOption }) => {
                 <Link href="/blogs">
                   <div
                     className={
-                      window.location.pathname.includes("blogs")
+                      router.pathname.includes("blogs")
                         ? "nav-link text-primary"
                         : "nav-link"
                     }
@@ -201,7 +197,9 @@ const Navbar = ({ navDark, insurance, classOption }) => {
             <Link href="/contact-us">
               <div
                 className={
-                  insurance ? "ins-btn ins-primary-btn" : "btn rounded-pill bg-orange me-3"
+                  insurance
+                    ? "ins-btn ins-primary-btn"
+                    : "btn rounded-pill bg-orange me-3"
                 }
               >
                 Contact Us
