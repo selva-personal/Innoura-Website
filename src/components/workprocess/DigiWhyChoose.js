@@ -1,28 +1,22 @@
 import React, { useEffect, useRef, useState } from "react";
-import style from "./style.module.css"
-import Link from "next/link";
+import style from "./style.module.css";
+// import Link from "next/link";
 
 export default function DigiWhyChoose() {
-
-
-
   const [count, setCount] = useState(0);
   const [count1, setCount1] = useState(0);
   const [count2, setCount2] = useState(0);
   const [count3, setCount3] = useState(0);
-
 
   const targetCount = 150;
   const targetCount1 = 100;
   const targetCount2 = 90;
   const targetCount3 = 200;
 
-
   const increment = Math.ceil(targetCount / 100); // Adjust the increment value as needed
   const increment1 = Math.ceil(targetCount1 / 100);
   const increment2 = Math.ceil(targetCount2 / 100);
   const increment3 = Math.ceil(targetCount3 / 100);
-
 
   const counterRef = useRef(null);
 
@@ -102,29 +96,27 @@ export default function DigiWhyChoose() {
         <div className="row align-content-center justify-content-between">
           <div className="col-lg-6 col-md-12">
             <div className="digi-why-left">
-           
-                   <img
-                    src="home-choose/why-choose-us.jpg"
-                    className={`shadow img-fluid ${style.imgRadius}`}
-                    alt="why-choose-us"
-                  />
+              <img
+                src="home-choose/why-choose-us.jpg"
+                className={`shadow img-fluid ${style.imgRadius}`}
+                alt="why-choose-us"
+              />
               {/* <img src="/d-girl-w-p.png" className="img-fluid" alt="Girl" /> */}
               <ul className="list-unstyled d-none d-md-block">
-              
-                <li >
-                {/* <img
+                <li>
+                  {/* <img
                     src="/home-choose/image.png" 
                     className="img-fluid"
                     alt="shape"
                   /> */}
                 </li>
                 <li>
-                <img
-                    src="/home-choose/home.png" 
+                  <img
+                    src="/home-choose/home.png"
                     className="img-fluid"
                     alt="home"
                   />
-                  </li>
+                </li>
               </ul>
             </div>
           </div>
@@ -134,7 +126,10 @@ export default function DigiWhyChoose() {
                 <span className="span-arrow">Why Choose Us</span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div> */}
-              <h2>Why <span style={{color:"rgb(253, 3, 90)"}}>Working</span> With Us?</h2>
+              <h2>
+                Why <span style={{ color: "rgb(253, 3, 90)" }}>Working</span>{" "}
+                With Us?
+              </h2>
               <p>
                 {/* Compellingly orchestrate resource sucking leadership skills
                 without collaborative technology. Holisticly pontificate
@@ -147,13 +142,13 @@ export default function DigiWhyChoose() {
                 revenue, productivity, uptime, and competitive edge. Deliver
                 zero-defect systems, accelerate user experience, and streamline
                 time-to-market.
-              </p> 
-              <Link href='/blogs' >
+              </p>
+              {/* <Link href='/blogs' >
                                 <div className="btn-gradient-sqr">BLOG BUTTON</div>
                             </Link>
                             <Link href='/contact-us' >
                                 <div className="btn-gradient-sqr">CONTACT BUTTON</div>
-                            </Link>
+                            </Link> */}
 
               {/* <div>
                 <ul className="list-unstyled mb-0 mt-5">
