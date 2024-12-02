@@ -40,8 +40,7 @@ export default function DigiSerives() {
             />
             <h3 className="h5 mt-2">Performance Engineering</h3>
             <p>
-              Performance Engineering involves methodically designing, developing,
-              and fine-tuning systems to meet specific performance benchmarks.
+            Performance engineering focuses on systematically designing, developing, and optimizing systems to achieve specific performance benchmarks effectively.
             </p>
           </div>
         </div>
