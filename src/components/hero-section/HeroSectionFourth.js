@@ -22,8 +22,8 @@ const HeroSectionFourth = ({ bgDark }) => {
                     <span>
                       <span
                         style={{
-                          color: "#fff",
-                          background: "#141414",
+                          color: "#007aff",
+                          background: "#fff",
                           fontSize: "24px",
                           padding: "11px 24px",
                           borderRadius: "50px",

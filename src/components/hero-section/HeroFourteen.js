@@ -19,8 +19,8 @@ export default function HeroFourteen() {
 
   const spanContent = [
     {
-      text: "\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 Your",
-      highlight: "\u00A0On-Demand managed \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 staging Environment",
+      text: "Customizing your",
+      highlight: "On-Demand Managed Staging Environment",
     },
     {
       text: "identifying your systems",
@@ -29,8 +29,8 @@ export default function HeroFourteen() {
   ];
 
   const paragraphContent = [
-    "Streamline your development process with our customizable,\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0\u00A0 \u00A0 \u00A0 on-demand managed staging environments today.",
-    "Complete performance Engineering, Testing Solutions, and Security testing.",
+    "Streamline your development process with our customizable, on-demand managed staging environments today.",
+    "Performance engineering optimizes systems, testing solutions ensure functionality, and security testing prevents threats.",
   ];
 
   useEffect(() => {
