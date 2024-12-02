@@ -19,7 +19,7 @@ export default function HeroFourteen() {
 
   const spanContent = [
     {
-      text: "Customizing your",
+      text: "Customizing your ",
       highlight: "On-Demand Managed Staging Environment",
     },
     {
