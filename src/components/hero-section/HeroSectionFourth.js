@@ -6,14 +6,37 @@ import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
 import styles from "./style.module.css";
 
-const HeroSectionFourth = ({ bgDark }) => {
+const HeroSectionFourth = () => {
   return (
     <section
-      className={`hero-section ptb-100 ${bgDark ? "bg-dark" : "bg-white"}`}
+      className={`hero-section ptb-100`}
     >
+        <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
+        <SectionTitle
+          subtitle=""
+          title={
+            <span>
+              Explore Our  <span style={{ color: "#fd035a" }}>Advanced Solutions</span>
+            </span>
+          }
+        />
+      </div>
       <div className="container">
         <div className="row align-items-center justify-content-lg-between">
-          <div className="col-xl-5 col-lg-5">
+          <div className="col-xl-6 col-lg-6 order-lg-1 order-2">
+            <div className="hero-img-wrap position-relative">
+              <div className="hero-screen-wrap">
+                <div className="mac-screen">
+                  <img
+                    src="/screen/testflexi-website.png"
+                    alt="hero"
+                    className="position-relative img-fluid rounded-custom"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="col-xl-5 col-lg-5 order-lg-2 order-1">
             <div className="hero-content-wrap mt-5 text-center text-xl-start text-lg-start">
               <div className="col-lg-12 col-md-12">
                 <SectionTitle
@@ -23,7 +46,7 @@ const HeroSectionFourth = ({ bgDark }) => {
                       <span
                         style={{
                           color: "#007aff",
-                          background: "#fff",
+                          background: "black",
                           fontSize: "24px",
                           padding: "11px 24px",
                           borderRadius: "50px",
@@ -103,21 +126,6 @@ const HeroSectionFourth = ({ bgDark }) => {
                     Know More
                   </div>
                 </Link>
-              </div>
-            </div>
-          </div>
-
-          {/* Image Section */}
-          <div className="col-xl-6 col-lg-6">
-            <div className="hero-img-wrap position-relative">
-              <div className="hero-screen-wrap">
-                <div className="mac-screen">
-                  <img
-                    src="/screen/testflexi-website.png"
-                    alt="hero"
-                    className="position-relative img-fluid rounded-custom"
-                  />
-                </div>
               </div>
             </div>
           </div>
