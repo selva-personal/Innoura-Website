@@ -9,7 +9,7 @@ import styles from "./style.module.css";
 const HeroSectionFourth = ({ bgDark }) => {
   return (
     <section
-      className={`hero-section ptb-120 ${bgDark ? "bg-dark" : "bg-white"}`}
+      className={`hero-section ptb-100 ${bgDark ? "bg-dark" : "bg-white"}`}
     >
       <div className="container">
         <div className="row align-items-center justify-content-lg-between">
