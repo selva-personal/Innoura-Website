@@ -47,37 +47,49 @@ const HeroSectionFourth = ({ bgDark }) => {
                 >
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Automate Testing
                     </span>
                   </li>
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Rapid Feedback Loops
                     </span>
                   </li>
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Deploy with Confidence
                     </span>
                   </li>
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Managed Services
                     </span>
                   </li>
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Comprehensive Reporting
                     </span>
                   </li>
                   <li className="nav-item">
                     <span className="d-flex align-items-center">
-                      <FaRegCheckCircle className="far me-2 text-primary" />
+                      <FaRegCheckCircle
+                        className={`far me-2 text-primary ${styles.imgColor}`}
+                      />
                       Scalable Solutions
                     </span>
                   </li>
@@ -101,7 +113,7 @@ const HeroSectionFourth = ({ bgDark }) => {
               <div className="hero-screen-wrap">
                 <div className="mac-screen">
                   <img
-                    src="/screen/TESTFLEXI.png"
+                    src="/screen/testflexi-website.png"
                     alt="hero"
                     className="position-relative img-fluid rounded-custom"
                   />
