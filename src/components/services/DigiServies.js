@@ -20,8 +20,8 @@ export default function DigiSerives() {
         <div className="col-lg-4 col-md-6 mb-4">
           <div className="digi-service-single">
             <img
-              src="/service/performance-engineering.png"
-              alt="performance-engineering"
+              src="/service/manageStage.png"
+              alt="manage-stage"
               style={{ width: "20%" }}
             />
             <h3 className="h5 mt-2">Managed Stage</h3>
