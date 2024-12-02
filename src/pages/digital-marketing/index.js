@@ -6,6 +6,7 @@ import ContinuousProfilingThree from "@components/feature-img-content/Continuous
 import JMOTwo from "@components/feature-img-content/JMOTwo";
 import SLPTOne from "@components/feature-img-content/SLPTOne";
 import HeroFourteen from "@components/hero-section/HeroFourteen";
+import HeroSectionFourth from "@components/hero-section/HeroSectionFourth";
 import DigiIntegration from "@components/integration/DigiIntegration";
 import DigiSerives from "@components/services/DigiServies";
 import DigiWhyChoose from "@components/workprocess/DigiWhyChoose";
@@ -20,6 +21,7 @@ const DigitalMarketing = () => {
       <HeroFourteen />
       <CustomerBrand />
       <DigiSerives />
+      <HeroSectionFourth  bgDark={true}/>
       <NewsLetterTwo />
       <section style={{background:"#f8f9fa"}}>
       <SLPTOne />

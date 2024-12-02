@@ -1,10 +1,12 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Link from "next/link";
-
 import ModalVideo from "react-modal-video";
+import styles from "./style.module.css";
 
 export default function HeroFourteen() {
   const [isOpen, setOpen] = useState(false);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isAnimating, setIsAnimating] = useState(false);
 
   const handleScroll = (e) => {
     e.preventDefault();
@@ -14,8 +16,37 @@ export default function HeroFourteen() {
       section.getBoundingClientRect().top + window.pageYOffset - offset;
     window.scrollTo({ top: yOffset, behavior: "smooth" });
   };
+
+  const spanContent = [
+    {
+      text: "\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 Your",
+      highlight: "\u00A0On-Demand managed \u00A0 \u00A0 \u00A0 \u00A0 \u00A0 staging Environment",
+    },
+    {
+      text: "identifying your systems",
+      highlight: "\u00A0 Performance Bottlenecks",
+    },
+  ];
+
+  const paragraphContent = [
+    "Streamline your development process with our customizable,\u00A0 \u00A0 \u00A0 \u00A0 \u00A0 \u00A0\u00A0 \u00A0 \u00A0 on-demand managed staging environments today.",
+    "Complete performance Engineering, Testing Solutions, and Security testing.",
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIsAnimating(true);
+      setTimeout(() => {
+        setCurrentIndex((prevIndex) => (prevIndex + 1) % spanContent.length);
+        setTimeout(() => setIsAnimating(false), 750);
+      }, 750);
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
-    <section className="digi-hero " style={{ paddingTop: "10px" }}>
+    <section className="digi-hero" style={{ paddingTop: "10px" }}>
       <ModalVideo
         channel="youtube"
         isOpen={isOpen}
@@ -26,18 +57,18 @@ export default function HeroFourteen() {
         <div className="row align-items-center">
           <div className="col-lg-5 col-md-6">
             <div className="digi-hero-text mt-5 mt-lg-0">
-              <div>
-                {/* <span className="span-arrow">Best Digital Agency</span> */}
-                {/* <img src="/arro-right.svg" alt="arrow" /> */}
-              </div>
-              <h1 className="display-5 fw-bold mb-3">
-                We help in identifying your system{" "}
-                <span className="text-pink"> Performance Bottlenecks </span>
-                {/* <span className="text-orange fw-bold"> Brilliants </span> */}
+              <h1
+                className={`display-5 fw-bold mb-3 ${
+                  isAnimating ? styles.slideUp : ""
+                }`}
+              >
+                We help in <span>{spanContent[currentIndex].text}</span>
+                <span className="text-pink">
+                  {spanContent[currentIndex].highlight}
+                </span>
               </h1>
-              <p className="m-0">
-                Complete performance Engineering, Testing Solutions and Security
-                testing
+              <p className={`m-0 ${isAnimating ? styles.slideUp : ""}`}>
+                {paragraphContent[currentIndex]}
               </p>
               <div className="action-btns mt-4 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
                 <Link href="#digi-contact" onClick={handleScroll}>
@@ -45,23 +76,15 @@ export default function HeroFourteen() {
                     Let&apos;s Connect
                   </div>
                 </Link>
-                {/* <a
-                  href="#!"
-                  onClick={() => setOpen(true)}
-                  type="button"
-                  className="text-decoration-none popup-youtube d-inline-flex align-items-center watch-now-btn mt-3 mt-lg-0 mt-md-0"
-                >
-                  <FiPlay className="me-2 text-dark fs-xl" /> How It Works
-                </a> */}
               </div>
             </div>
           </div>
           <div className="col-lg-7 cool-md-6">
             <div className="digi-hero-img text-center position-relative mt-5">
               <img
-                src="/Hero-Image.png"
+                src="/innouraHeroImage.png"
                 className="img-fluid"
-                alt="Hero-Image.png"
+                alt="innouraHeroImage"
                 style={{ borderRadius: "20px" }}
               />
               <ul className="list-unstyled d-none d-xl-block">

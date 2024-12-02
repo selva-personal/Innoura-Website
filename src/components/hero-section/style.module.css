@@ -1,0 +1,127 @@
+.slideUp {
+  animation: slideUp 1.5s ease-in-out;
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.list_left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; 
+    list-style: none;
+    padding: 0;
+    justify-content: space-between; 
+}
+
+/* List Item */
+.list_left li {
+    flex: 0 0 calc(50% - 10px); 
+    font-size: 18px;
+    color: #fff;
+    font-family: var(--zf-primary-medium);
+    display: flex;
+    align-items: center;
+    border-radius: 40px;
+    background: #013782;
+    padding: 15px 0px; 
+    transition: 0.6s ease;
+    border: 1px solid transparent;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+
+
+
+.list_left li span {
+    display: flex;
+    align-items: center;
+}
+
+.list_left li .far {
+    font-size: 24px;
+    color: #4caf50;
+    margin-right: 15px;
+}
+@media (max-width: 767px) {
+    .list_left li {
+        flex: 0 0 calc(50% - 10px); 
+    }
+}
+
+@media (max-width: 480px) {
+    .list_left li {
+        flex: 0 0 100%; 
+    }
+}
+/* Hero section styling */
+.hero-section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+    background-color: #fff;
+}
+
+.hero-content-wrap {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero-img-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img-wrap img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+}
+
+/* Button styling */
+.btn {
+    padding: 10px 20px;
+    background-color: #ff5722;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 30px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #e64a19;
+}
+
+/* Additional spacing and layout adjustments */
+.hero-content-wrap .mt-4 {
+    margin-top: 20px;
+}
+
+.hero-content-wrap .hero-subscribe-form-wrap {
+    margin-top: 30px;
+}
+
+
+@media (max-width: 767px) {
+    .hero-content-wrap {
+        text-align: center;
+    }
+
+    .hero-img-wrap img {
+        max-width: 80%;
+    }
+}
+
