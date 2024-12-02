@@ -33,11 +33,11 @@ const TabOne = ({ setService, service }) => {
               role="tablist"
             >
               {[
+                "Managed Stage",
                 "Performance Engineering",
                 "Performance Testing",
                 "Chaos Engineering",
                 "Cyber Security",
-                "TestFlexi",
               ].map((item) => (
                 <li className="nav-item" key={item}>
                   <div
@@ -61,6 +61,72 @@ const TabOne = ({ setService, service }) => {
               ))}
             </ul>
             <div className="tab-content" id="nav-tabContent">
+            {service === "Managed Stage" && (
+                <div
+                  className="tab-pane fade pt-60 active show"
+                  id="tab-1"
+                  role="tabpanel"
+                >
+                  <div className="row justify-content-center align-items-center justify-content-around">
+                    <div className="col-lg-5">
+                      <div className="feature-tab-info">
+                        <h3>TestFlexi</h3>
+                        <p>
+                        Testflexi accelerates development by enabling on-demand, dynamic staging environments, improving collaboration, and boosting deployment speed, ultimately increasing revenue.
+                        </p>
+                        <p>
+                        Traditional static staging environments hinder efficiency, while Testflexi provides scalable, isolated environments tailored to modern CI/CD workflows.
+                        </p>
+                      </div>
+                      <div className="col-lg-12 col-md-12 order-0 order-lg-1">
+                        <div className="why-choose-content">
+                          <ul className="list-unstyled d-flex flex-wrap list-two-col">
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              On-demand creation
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Isolated testing
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Scalable infrastructure
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Faster feedback
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Cost-effective environments
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Team collaboration
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Automatic teardown
+                            </li>
+                            <li className="py-1">
+                              <FaCheckCircle className="far me-2 text-primary" />
+                              Seamless integration
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="col-lg-5">
+                      <img
+                        src="/screen/testflexi-website.png"
+                        alt="testflexi-website"
+                        className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
+                      />
+                    </div>
+                  </div>
+                </div>
+              )}
               {service === "Performance Engineering" && (
                 <div
                   className="tab-pane fade pt-60 active show"
@@ -331,72 +397,6 @@ const TabOne = ({ setService, service }) => {
                           </ul>
                         </div>
                       </div>
-                    </div>
-                  </div>
-                </div>
-              )}
-              {service === "TestFlexi" && (
-                <div
-                  className="tab-pane fade pt-60 active show"
-                  id="tab-1"
-                  role="tabpanel"
-                >
-                  <div className="row justify-content-center align-items-center justify-content-around">
-                    <div className="col-lg-5">
-                      <div className="feature-tab-info">
-                        <h3>TestFlexi</h3>
-                        <p>
-                        Testflexi accelerates development by enabling on-demand, dynamic staging environments, improving collaboration, and boosting deployment speed, ultimately increasing revenue.
-                        </p>
-                        <p>
-                        Traditional static staging environments hinder efficiency, while Testflexi provides scalable, isolated environments tailored to modern CI/CD workflows.
-                        </p>
-                      </div>
-                      <div className="col-lg-12 col-md-12 order-0 order-lg-1">
-                        <div className="why-choose-content">
-                          <ul className="list-unstyled d-flex flex-wrap list-two-col">
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              On-demand creation
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Isolated testing
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Scalable infrastructure
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Faster feedback
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Cost-effective environments
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Team collaboration
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Automatic teardown
-                            </li>
-                            <li className="py-1">
-                              <FaCheckCircle className="far me-2 text-primary" />
-                              Seamless integration
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="col-lg-5">
-                      <img
-                        src="/screen/testflexi-website.png"
-                        alt="testflexi-website"
-                        className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
-                      />
                     </div>
                   </div>
                 </div>

@@ -689,8 +689,8 @@ const pricingData = [
     price: "$25",
     time: "/month",
     desc: "Achieve a 30-50% reduction in production incidents, enhancing system reliability.",
-    bgColor: "bg-white",
-    textColor: "text-primary",
+    bgColor: "bg-gradient",
+    textColor: "text-warning",
     btnColor: "btn-outline-primary",
     shape: "left--40 bottom--40",
     listItem: [
@@ -757,8 +757,8 @@ const pricingData = [
     price: "$75",
     time: "/month",
     desc:"Enhance development efficiency by 20-30%, resulting in swifter rollout of essential features and updates.",
-    bgColor: "bg-white",
-    textColor: "text-primary",
+    bgColor: "bg-gradient",
+    textColor: "text-warning",
     btnColor: "btn-outline-primary",
     shape: "right--40 top--40",
     listItem: [
@@ -793,8 +793,8 @@ const pricingData = [
     price: "$25",
     time: "/month",
     desc:"Save up to 40% on infrastructure costs by transitioning to dynamic, ephemeral environments.",
-    bgColor: "bg-white",
-    textColor: "text-primary",
+    bgColor: "bg-gradient",
+    textColor: "text-warning",
     btnColor: "btn-outline-primary",
     shape: "left--40 bottom--40",
     listItem: [
@@ -859,8 +859,8 @@ const pricingData = [
     price: "$75",
     time: "/month",
     desc:"Enhance collaboration and communication for successful stakeholder engagement solutions.",
-    bgColor: "bg-white",
-    textColor: "text-primary",
+    bgColor: "bg-gradient",
+    textColor: "text-warning",
     btnColor: "btn-outline-primary",
     shape: "right--40 top--40",
     listItem: [

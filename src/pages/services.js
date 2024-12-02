@@ -13,7 +13,7 @@ import PageHeader from "@components/common/PageHeader";
 // import ServiceTypes from "@components/services/ServiceTypes";
 import styles from "./style.module.css";
 const Services = () => {
-  const [service, setService] = useState("Performance Engineering");
+  const [service, setService] = useState("Managed Stage");
 
   return (
     <Layout

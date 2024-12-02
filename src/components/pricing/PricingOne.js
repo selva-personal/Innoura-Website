@@ -1,16 +1,23 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { pricingData } from "../../utils/data";
-// import styles from "./style.module.css";
 
 const PricingOne = ({ ptClass }) => {
   const [isMobile, setIsMobile] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
     const updateView = () => setIsMobile(window.innerWidth <= 576);
-    updateView(); 
-    window.addEventListener("resize", updateView); 
+    updateView();
+    window.addEventListener("resize", updateView);
     return () => window.removeEventListener("resize", updateView);
+  }, []);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveIndex((prevIndex) => (prevIndex + 1) % pricingData.length);
+    }, 3000); 
+    return () => clearInterval(interval);
   }, []);
 
   const cardsPerSlide = isMobile ? 1 : 3;
@@ -23,6 +30,10 @@ const PricingOne = ({ ptClass }) => {
     result[groupIndex].push(item);
     return result;
   }, []);
+
+  const handleIndicatorClick = (index) => {
+    setActiveIndex(index);
+  };
 
   return (
     <section
@@ -41,26 +52,30 @@ const PricingOne = ({ ptClass }) => {
           </div>
         </div>
 
-        <div
-          id="pricingCarousel"
-          className="carousel slide"
-          data-bs-ride="carousel"
-        >
+        <div id="pricingCarousel" className="carousel slide">
           {/* Carousel Items */}
           <div className="carousel-inner">
-            {groupedData.map((group, index) => (
+            {groupedData.map((group, groupIndex) => (
               <div
-                className={`carousel-item ${index === 0 ? "active" : ""}`}
-                key={index}
+                className={`carousel-item ${
+                  Math.floor(activeIndex / cardsPerSlide) === groupIndex
+                    ? "active"
+                    : ""
+                }`}
+                key={groupIndex}
               >
                 <div className="row">
-                  {group.map((pricing, i) => (
+                  {group.map((pricing, itemIndex) => (
                     <div
-                      key={i}
+                      key={itemIndex}
                       className={`col-12 ${isMobile ? "" : "col-lg-4"}`}
                     >
                       <div
-                        className={`position-relative single-pricing-wrap rounded-custom ${pricing.bgColor} custom-shadow p-5 mb-4`}
+                        className={`position-relative single-pricing-wrap rounded-custom ${
+                          activeIndex === groupIndex * cardsPerSlide + itemIndex
+                            ? "bg-gradient"
+                            : "bg-white"
+                        } custom-shadow p-5 mb-4`}
                       >
                         <div className="pricing-header mb-32">
                           <h3
@@ -90,46 +105,32 @@ const PricingOne = ({ ptClass }) => {
                 </div>
               </div>
             ))}
-          </div>
-<br ></br>
-          <div className="carousel-indicators">
-            {groupedData.map((_, index) => (
+          </div>   
+        </div>
+        {/* Carousel Indicators */}
+        <div className="carousel-indicators">
+            {groupedData.map((_, indicatorIndex) => (
               <button
+                key={indicatorIndex}
                 type="button"
                 data-bs-target="#pricingCarousel"
-                data-bs-slide-to={index}
-                className={index === 0 ? "active" : ""}
-                aria-current={index === 0 ? "true" : ""}
-                aria-label={`Slide ${index + 1}`}
-                key={index}
+                data-bs-slide-to={indicatorIndex}
+                className={
+                  Math.floor(activeIndex / cardsPerSlide) === indicatorIndex
+                    ? "active"
+                    : ""
+                }
+                aria-current={
+                  Math.floor(activeIndex / cardsPerSlide) === indicatorIndex
+                    ? "true"
+                    : ""
+                }
+                aria-label={`Slide ${indicatorIndex + 1}`}
+                onClick={() => handleIndicatorClick(indicatorIndex * cardsPerSlide)} 
                 style={{ filter: "invert(50%) brightness(60%)" }}
               ></button>
             ))}
           </div>
-
-          {!isMobile && (
-            <>
-              {/* <button
-                className="carousel-control-prev"
-                type="button"
-                data-bs-target="#pricingCarousel"
-                data-bs-slide="prev"
-              >
-                <span className="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span className="visually-hidden">Previous</span>
-              </button>
-              <button
-                className="carousel-control-next"
-                type="button"
-                data-bs-target="#pricingCarousel"
-                data-bs-slide="next"
-              >
-                <span className="carousel-control-next-icon" aria-hidden="true"></span>
-                <span className="visually-hidden">Next</span>
-              </button> */}
-            </>
-          )}
-        </div>
       </div>
     </section>
   );

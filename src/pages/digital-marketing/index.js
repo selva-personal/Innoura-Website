@@ -21,9 +21,9 @@ const DigitalMarketing = () => {
       <HeroFourteen />
       <CustomerBrand />
       <DigiSerives />
-      <HeroSectionFourth  bgDark={true}/>
       <NewsLetterTwo />
       <section style={{background:"#f8f9fa"}}>
+      <HeroSectionFourth />  
       <SLPTOne />
       <JMOTwo />
       <ContinuousProfilingThree />
