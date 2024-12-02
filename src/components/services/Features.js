@@ -4,7 +4,7 @@ import React from "react";
 
 export default function Features({ service }) {
   const content = service_list?.find((x) => x.title === service);
-  if (service === "TestFlexi") {
+  if (service === "Managed Stage") {
     return <PricingOne />;
   }
   return (
