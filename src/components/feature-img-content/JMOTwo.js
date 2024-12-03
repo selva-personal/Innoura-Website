@@ -7,9 +7,8 @@ export default function JMOTwo() {
     <section className="payment-feature-img pt-100">
       <div className="container">
         <div className="row align-items-center">
-          {/* Image Section */}
-          <div className="col-12 col-md-6 col-lg-7 mb-4 mb-md-0 order-2 order-md-1">
-            <div className="text-center position-relative">
+          <div className="col-12 col-md-6 col-lg-7 mb-4 mb-md-0 order-1 order-md-1 text-center text-md-start">
+            <div className="position-relative">
               <img
                 src="/java-memory-optimizer.jpeg"
                 className="img-fluid"
@@ -18,15 +17,12 @@ export default function JMOTwo() {
               />
             </div>
           </div>
-
-          {/* Content Section */}
-          <div className="col-12 col-md-6 col-lg-5 order-1 order-md-2">
+          <div className="col-12 col-md-6 col-lg-5 order-2 order-md-2 text-center text-md-start">
             <div className="payment-feature-img-left">
               <SectionTitle
                 subtitle=""
                 title={
                   <span>
-                    {" "}
                     <span
                       style={{
                         color: "#fff",
@@ -38,7 +34,7 @@ export default function JMOTwo() {
                       }}
                     >
                       JMO
-                    </span>{" "}
+                    </span>
                   </span>
                 }
               />

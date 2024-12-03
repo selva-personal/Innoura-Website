@@ -1,4 +1,3 @@
-// import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
 import React from "react";
 import SectionTitle from "@components/common/SectionTitle";
@@ -6,27 +5,29 @@ import SectionTitle from "@components/common/SectionTitle";
 export default function ContinuousProfilingThree() {
   return (
     <section className="payment-feature-img pt-100">
-      {/* <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
-        <SectionTitle
-          subtitle=""
-          title={
-            <span>
-              Check Our{" "}
-              <span style={{ color: "#fd035a" }}>Continuous Profiling</span>
-            </span>
-          }
-        />
-      </div>
-      <br /> */}
       <div className="container">
         <div className="row align-items-center">
-          <div className="col-lg-5">
-            <div className="payment-feature-img-left mb-5 mb-lg-0">
+          {/* Image Section */}
+          <div className="col-12 col-lg-7 text-center text-lg-start order-1 order-lg-2">
+            <div className="payment-feature-img-right position-relative">
+              <img
+                style={{ borderRadius: "20px", maxWidth: "100%" }}
+                src="/continous-profiling.png"
+                className="img-fluid"
+                alt="continous-profiling"
+              />
+            </div>
+            <br />
+          </div>
+
+          {/* Content Section */}
+          <div className="col-12 col-lg-5 text-center text-lg-start mb-5 mb-lg-0 order-2 order-lg-1">
+            <div className="payment-feature-img-left">
+              <br />
               <SectionTitle
                 subtitle=""
                 title={
                   <span>
-                    {" "}
                     <span
                       style={{
                         color: "#fff",
@@ -34,11 +35,11 @@ export default function ContinuousProfilingThree() {
                         fontSize: "24px",
                         padding: "11px 24px",
                         borderRadius: "50px",
+                        display: "inline-block",
                       }}
                     >
-                      {" "}
-                      Continous Profiling{" "}
-                    </span>{" "}
+                      Continous Profiling
+                    </span>
                   </span>
                 }
               />
@@ -46,11 +47,11 @@ export default function ContinuousProfilingThree() {
                 Optimize applications with real-time performance data
               </h3>
               <p className="mb-4">
-                {`  Enhance app performance with Innoura's Continuous Profiling,
-                which uncovers inefficiencies and supports quick, informed
-                decisions. Gain real-time insights into CPU, memory, and I/O
-                operations for optimized applications and improved user
-                satisfaction.`}
+                {`Enhance app performance with Innoura's Continuous Profiling,
+                  which uncovers inefficiencies and supports quick, informed
+                  decisions. Gain real-time insights into CPU, memory, and I/O
+                  operations for optimized applications and improved user
+                  satisfaction.`}
               </p>
               <Link href="/continuous-profiling">
                 <div className="btn rounded-pill bg-orange me-3">
@@ -59,19 +60,9 @@ export default function ContinuousProfilingThree() {
               </Link>
             </div>
           </div>
-          <div className="col-lg-7">
-            <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">
-              <img
-                style={{ borderRadius: "20px" }}
-                src="/continous-profiling.png"
-                className="img-fluid"
-                alt="continous-profiling"
-              />
-            </div>
-          </div>
+          <br />
         </div>
       </div>
-      <br />
     </section>
   );
 }

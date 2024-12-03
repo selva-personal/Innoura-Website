@@ -23,7 +23,8 @@ const HeroSectionFourth = () => {
       </div>
       <div className="container">
         <div className="row align-items-center justify-content-lg-between">
-          <div className="col-xl-6 col-lg-6 order-lg-1 order-2">
+          {/* Image section */}
+          <div className="col-xl-6 col-lg-6 order-1 order-md-1 order-lg-1">
             <div className="hero-img-wrap position-relative">
               <div className="hero-screen-wrap">
                 <div className="mac-screen">
@@ -36,7 +37,9 @@ const HeroSectionFourth = () => {
               </div>
             </div>
           </div>
-          <div className="col-xl-5 col-lg-5 order-lg-2 order-1">
+
+          {/* Content and button section */}
+          <div className="col-xl-5 col-lg-5 order-2 order-md-2 order-lg-2">
             <div className="hero-content-wrap mt-5 text-center text-xl-start text-lg-start">
               <div className="col-lg-12 col-md-12">
                 <SectionTitle
@@ -64,12 +67,8 @@ const HeroSectionFourth = () => {
               <p className="mb-4">
                 {`Efficient testing is essential for delivering high-quality software. Leverage an on-demand staging environment that is customizable and isolated, promoting enhanced collaboration among teams while seamlessly integrating with CI/CD pipelines for streamlined development workflows.`}
               </p>
-              {/* <HeroTitle
-                title={<h3>Your Customizable Managed Staging Environment</h3>}
-                desc="Efficient testing is vital for high-quality software. Experience a customizable, isolated staging environment that enhances collaboration and integrates with CI/CD pipelines."
-              /> */}
 
-              {/* Feature List */}
+              {/* "Get Started" Button */}
               {/* <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
                 <ul
                   className={`nav subscribe-feature-list mt-3 ${styles.list_left}`}
@@ -124,7 +123,6 @@ const HeroSectionFourth = () => {
                   </li>
                 </ul>
               </div> */}
-
               {/* "Know More" Button */}
               <div className="mt-4">
                 <Link href={{ pathname: "/services" }} className="">

@@ -7,12 +7,12 @@ export default function SLPTOne() {
     <section className="payment-feature-img pt-80">
       <div className="container">
         <div className="row align-items-center">
-          <div className="col-lg-5">
+          <div className="col-lg-5 order-lg-1 order-2 text-center text-lg-start">
+          <br />
             <SectionTitle
               subtitle=""
               title={
                 <span>
-                  {" "}
                   <span
                     style={{
                       color: "#fff",
@@ -22,15 +22,13 @@ export default function SLPTOne() {
                       borderRadius: "50px",
                     }}
                   >
-                    {" "}
-                    SLPT{" "}
-                  </span>{" "}
+                    SLPT
+                  </span>
                 </span>
               }
             />
             <div className="payment-feature-img-left mb-5 mb-lg-0">
-              {/*  */}
-              <h3 className="mb-4 fs-2" style={{}}>
+              <h3 className="mb-4 fs-2">
                 Advanced Solutions for Continuous Performance Testing
               </h3>
               <p className="mb-4">
@@ -39,14 +37,16 @@ export default function SLPTOne() {
                 Platform, run scalable tests effortlessly with expert guidance
                 for seamless operations and improved application quality.
               </p>
-              <Link href="/shift-left-perf-testing">
-                <div className="btn rounded-pill bg-orange me-3">
-                  Get Started
-                </div>
-              </Link>
+              <div className="col-12 text-center mt-4">
+                <Link href="/shift-left-perf-testing">
+                  <div className="btn rounded-pill bg-orange me-3">
+                    Get Started
+                  </div>
+                </Link>
+              </div>
             </div>
           </div>
-          <div className="col-lg-7">
+          <div className="col-lg-7 order-lg-2 order-1 text-center">
             <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">
               <img
                 style={{ borderRadius: "20px" }}
