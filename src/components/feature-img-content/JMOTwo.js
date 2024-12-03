@@ -7,8 +7,17 @@ export default function JMOTwo() {
     <section className="payment-feature-img pt-100">
       <div className="container">
         <div className="row align-items-center">
-          {/* Content Section */}
-          <div className="col-12 col-md-6 col-lg-5 order-2 order-md-1 text-center text-md-start">
+          <div className="col-12 col-md-6 col-lg-7 mb-4 mb-md-0 order-1 order-md-1 text-center text-md-start">
+            <div className="position-relative">
+              <img
+                src="/java-memory-optimizer.jpeg"
+                className="img-fluid"
+                alt="java-memory-optimizer"
+                style={{ borderRadius: "20px", maxWidth: "100%" }}
+              />
+            </div>
+          </div>
+          <div className="col-12 col-md-6 col-lg-5 order-2 order-md-2 text-center text-md-start">
             <div className="payment-feature-img-left">
               <SectionTitle
                 subtitle=""
@@ -46,18 +55,6 @@ export default function JMOTwo() {
               </Link>
             </div>
             <br />
-          </div>
-
-          {/* Image Section */}
-          <div className="col-12 col-md-6 col-lg-7 mb-4 mb-md-0 order-1 order-md-2 text-center text-md-start">
-            <div className="position-relative">
-              <img
-                src="/java-memory-optimizer.jpeg"
-                className="img-fluid"
-                alt="java-memory-optimizer"
-                style={{ borderRadius: "20px", maxWidth: "100%" }}
-              />
-            </div>
           </div>
         </div>
       </div>
