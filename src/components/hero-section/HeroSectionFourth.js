@@ -8,8 +8,9 @@ import Link from "next/link";
 
 const HeroSectionFourth = () => {
   return (
-    <section className={`hero-section ptb-100`}>
+    <section className={`hero-section ptb-80`}>
       <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
+        <br />
         <SectionTitle
           subtitle=""
           title={
@@ -44,8 +45,8 @@ const HeroSectionFourth = () => {
                     <span>
                       <span
                         style={{
-                          color: "#007aff",
-                          background: "black",
+                          color: "#fff",
+                          background: "#076b81",
                           fontSize: "24px",
                           padding: "11px 24px",
                           borderRadius: "50px",
@@ -132,6 +133,7 @@ const HeroSectionFourth = () => {
                   </div>
                 </Link>
               </div>
+              <br />
             </div>
           </div>
         </div>

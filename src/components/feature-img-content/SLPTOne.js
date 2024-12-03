@@ -15,8 +15,8 @@ export default function SLPTOne() {
                   {" "}
                   <span
                     style={{
-                      color: "#007aff",
-                      background: "black",
+                      color: "#fff",
+                      background: "#076b81",
                       fontSize: "24px",
                       padding: "11px 24px",
                       borderRadius: "50px",

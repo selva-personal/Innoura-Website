@@ -5,7 +5,7 @@ import SectionTitle from "@components/common/SectionTitle";
 
 export default function ContinuousProfilingThree() {
   return (
-    <section className="payment-feature-img pt-200">
+    <section className="payment-feature-img pt-100">
       {/* <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
         <SectionTitle
           subtitle=""
@@ -29,8 +29,8 @@ export default function ContinuousProfilingThree() {
                     {" "}
                     <span
                       style={{
-                        color: "#007aff",
-                        background: "black",
+                        color: "#fff",
+                        background: "#076b81",
                         fontSize: "24px",
                         padding: "11px 24px",
                         borderRadius: "50px",
