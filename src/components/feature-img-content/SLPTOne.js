@@ -1,12 +1,33 @@
 import Link from "next/link";
 import React from "react";
+import SectionTitle from "@components/common/SectionTitle";
 
 export default function SLPTOne() {
   return (
-    <section className="payment-feature-img pt-80"> 
+    <section className="payment-feature-img pt-80">
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-5">
+            <SectionTitle
+              subtitle=""
+              title={
+                <span>
+                  {" "}
+                  <span
+                    style={{
+                      color: "#007aff",
+                      background: "black",
+                      fontSize: "24px",
+                      padding: "11px 24px",
+                      borderRadius: "50px",
+                    }}
+                  >
+                    {" "}
+                    SLPT{" "}
+                  </span>{" "}
+                </span>
+              }
+            />
             <div className="payment-feature-img-left mb-5 mb-lg-0">
               {/*  */}
               <h3 className="mb-4 fs-2" style={{}}>
@@ -14,13 +35,14 @@ export default function SLPTOne() {
               </h3>
               <p className="mb-4">
                 Enhance app performance and user experience while minimizing
-                costs with our on-demand SLPT services. Hosted on the
-                Cloud Platform, run scalable tests effortlessly with expert
-                guidance for seamless operations and improved application
-                quality.
+                costs with our on-demand SLPT services. Hosted on the Cloud
+                Platform, run scalable tests effortlessly with expert guidance
+                for seamless operations and improved application quality.
               </p>
               <Link href="/shift-left-perf-testing">
-                <div className="btn rounded-pill bg-orange me-3">Get Started</div>
+                <div className="btn rounded-pill bg-orange me-3">
+                  Get Started
+                </div>
               </Link>
             </div>
           </div>

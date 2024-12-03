@@ -1,22 +1,21 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import { FaRegCheckCircle } from "react-icons/fa";
-import HeroTitle from "../common/HeroTitle";
+// import { FaRegCheckCircle } from "react-icons/fa";
+// import HeroTitle from "../common/HeroTitle";
 import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
-import styles from "./style.module.css";
+// import styles from "./style.module.css";
 
 const HeroSectionFourth = () => {
   return (
-    <section
-      className={`hero-section ptb-100`}
-    >
-        <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
+    <section className={`hero-section ptb-100`}>
+      <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
         <SectionTitle
           subtitle=""
           title={
             <span>
-              Explore Our  <span style={{ color: "#fd035a" }}>Advanced Solutions</span>
+              Explore Our{" "}
+              <span style={{ color: "#fd035a" }}>Advanced Solutions</span>
             </span>
           }
         />
@@ -58,13 +57,19 @@ const HeroSectionFourth = () => {
                   }
                 />
               </div>
-              <HeroTitle
-                title="Your Customizable Managed Staging Environment"
+              <h3 className="mb-4 fs-2">
+                Your Customizable Managed Staging Environment
+              </h3>
+              <p className="mb-4">
+                {`Efficient testing is essential for delivering high-quality software. Leverage an on-demand staging environment that is customizable and isolated, promoting enhanced collaboration among teams while seamlessly integrating with CI/CD pipelines for streamlined development workflows.`}
+              </p>
+              {/* <HeroTitle
+                title={<h3>Your Customizable Managed Staging Environment</h3>}
                 desc="Efficient testing is vital for high-quality software. Experience a customizable, isolated staging environment that enhances collaboration and integrates with CI/CD pipelines."
-              />
+              /> */}
 
               {/* Feature List */}
-              <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
+              {/* <div className="hero-subscribe-form-wrap pt-4 position-relative m-auto m-xl-0 d-none d-md-block d-lg-block d-xl-block">
                 <ul
                   className={`nav subscribe-feature-list mt-3 ${styles.list_left}`}
                 >
@@ -117,13 +122,13 @@ const HeroSectionFourth = () => {
                     </span>
                   </li>
                 </ul>
-              </div>
+              </div> */}
 
               {/* "Know More" Button */}
               <div className="mt-4">
                 <Link href={{ pathname: "/services" }} className="">
                   <div className="btn rounded-pill bg-orange me-3">
-                    Know More
+                    Get Started
                   </div>
                 </Link>
               </div>
