@@ -1,37 +1,27 @@
-// import SectionTitle from "@components/common/SectionTitle";
 import Link from "next/link";
 import React from "react";
 import SectionTitle from "@components/common/SectionTitle";
 
 export default function JMOTwo() {
   return (
-    <section className="payment-feature-img pt-200">
-      {/* <div className="col-lg-12 col-md-12" style={{ textAlign: "center" }}>
-        <SectionTitle
-          subtitle="" 
-          title={
-            <span>
-              Check Our {" "}
-              <span style={{ color: "#fd035a" }}>JMO's</span>
-            </span>
-          }
-        />
-      </div>
-      <br /> */}
+    <section className="payment-feature-img pt-100">
       <div className="container">
         <div className="row align-items-center">
-          <div className="col-lg-7">
-            <div className="payment-feature-img-right text-center position-relative mt-5 mt-lg-0">
+          {/* Image Section */}
+          <div className="col-12 col-md-6 col-lg-7 mb-4 mb-md-0 order-2 order-md-1">
+            <div className="text-center position-relative">
               <img
-                style={{ borderRadius: "20px" }}
                 src="/java-memory-optimizer.jpeg"
                 className="img-fluid"
                 alt="java-memory-optimizer"
+                style={{ borderRadius: "20px", maxWidth: "100%" }}
               />
             </div>
           </div>
-          <div className="col-lg-5">
-            <div className="payment-feature-img-left mb-5 mb-lg-0">
+
+          {/* Content Section */}
+          <div className="col-12 col-md-6 col-lg-5 order-1 order-md-2">
+            <div className="payment-feature-img-left">
               <SectionTitle
                 subtitle=""
                 title={
@@ -39,20 +29,20 @@ export default function JMOTwo() {
                     {" "}
                     <span
                       style={{
-                        color: "#007aff",
-                        background: "black",
+                        color: "#fff",
+                        background: "#076b81",
                         fontSize: "24px",
                         padding: "11px 24px",
                         borderRadius: "50px",
+                        display: "inline-block",
                       }}
                     >
-                      {" "}
-                      JMO{" "}
+                      JMO
                     </span>{" "}
                   </span>
                 }
               />
-              <h3 className="mb-4 fs-2">
+              <h3 className="mb-3 fs-4 fs-md-3 fs-lg-2">
                 Advanced Memory Management Using AI-GC Analyzer
               </h3>
               <p className="mb-4">
@@ -63,11 +53,12 @@ export default function JMOTwo() {
                 DevOps companion!`}
               </p>
               <Link href="/java-memory-optimizer">
-                <div className="btn rounded-pill bg-orange me-3">
+                <button className="btn rounded-pill bg-orange text-white px-4 py-2">
                   Get Started
-                </div>
+                </button>
               </Link>
             </div>
+            <br />
           </div>
         </div>
       </div>
