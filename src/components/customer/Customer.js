@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Autoplay } from "swiper";
+import {  Autoplay } from "swiper";
 import "swiper/css";
 import "swiper/css/navigation";
 import styles from "./style.module.css";
@@ -99,39 +99,44 @@ const Customer = ({ gray }) => {
         </div>
       ) : (
         <div className={`${styles.customerSection} pb-100`}>
-          <br />
-          <div className="container">
-            <div className="row justify-content-center">
-              <div className="col-lg-8 col-12 mt-5">
-                <h2 style={{ textAlign: "center" }}>
+           <br />
+      <div className="container">
+        <div className="row justify-content-center">
+          <div className="col-lg-12 col-12 mt-5">
+          <h2 style={{ textAlign: "center" }}>
                 Our <span style={{ color: "#fd035a" }}>Trusted</span> Partners</h2>
-                <Swiper
-                  modules={[Navigation, Autoplay]}
-                  navigation={false}
-                  autoplay={{ delay: 3000, disableOnInteraction: false }}
-                  loop
-                  spaceBetween={16}
-                  slidesPerView={3}
-                  className={styles.swiperWrapper}
-                >
-                  {logos.map((logo, index) => (
-                    <SwiperSlide key={index}>
-                      <div className={styles.swiperSlide}>
-                        <img
-                          src={logo}
-                          alt={`client logo ${index + 1}`}
-                          className={`img-fluid ${
-                            gray ? styles.customerLogoGray : styles.customerLogo
-                          }`}
-                        />
-                      </div>
-                    </SwiperSlide>
-                  ))}
-                </Swiper>
-              </div>
-            </div>
+                
+            <Swiper
+              modules={[Autoplay]}
+              autoplay={{
+                delay: 0, 
+                disableOnInteraction: false,
+              }}
+              speed={5000} 
+              loop
+              spaceBetween={30} 
+              slidesPerView={4} 
+              allowTouchMove={false} 
+              className={styles.swiperWrapper}
+            >
+              {logos.map((logo, index) => (
+                <SwiperSlide key={index}>
+                  <div className={styles.swiperSlide}>
+                    <img
+                      src={logo}
+                      alt={`client logo ${index + 1}`}
+                      className={`img-fluid ${
+                        gray ? styles.customerLogoGray : styles.customerLogo
+                      }`}
+                    />
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
           </div>
         </div>
+      </div>
+    </div>
       )}
     </>
   );
