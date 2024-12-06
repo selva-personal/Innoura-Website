@@ -3,11 +3,10 @@
   }
   
   .swiperWrapper {
-    border-radius: 20px; /* Rounded effect */
-    overflow: hidden; /* Ensure content stays within rounded border */
+    border-radius: 20px; 
+    overflow: hidden;
     padding: 1rem;
-    background: #f9f9f9; /* Optional background color */
-  }
+}
   
   .swiperSlide {
     display: flex;
@@ -22,7 +21,6 @@
   }
   
   .customerLogoGray {
-    width: 100%;
     max-width: 150px;
     padding: 8px;
     filter: grayscale(100%);
