@@ -1,6 +1,7 @@
 import DigiBlog from "@components/blogs/DigiBlog";
 import DigiContact from "@components/contact-us/DigiContact";
 import NewsLetterTwo from "@components/cta/NewsLetterTwo";
+import Customer from "@components/customer/Customer";
 import CustomerBrand from "@components/customer/CustomerBrand";
 import ContinuousProfilingThree from "@components/feature-img-content/ContinuousProfilingThree";
 import JMOTwo from "@components/feature-img-content/JMOTwo";
@@ -19,6 +20,7 @@ const DigitalMarketing = () => {
   return (
     <Layout title="Boost Your System's Performance with Expert Testing Solutions" desc={`Eliminate performance bottlenecks with our comprehensive engineering and testing services. Our experts ensure your system operates efficiently and securely.`}>
       <HeroFourteen />
+      <Customer gray={false}/>
       <CustomerBrand />
       <DigiSerives />
       <NewsLetterTwo />
