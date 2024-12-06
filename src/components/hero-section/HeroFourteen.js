@@ -82,9 +82,9 @@ export default function HeroFourteen() {
           <div className="col-lg-7 cool-md-6">
             <div className="digi-hero-img text-center position-relative mt-5">
               <img
-                src="/innouraHeroImage.png"
+                src="/innoura-banner.png"
                 className="img-fluid"
-                alt="innouraHeroImage"
+                alt="innoura-banner"
                 style={{ borderRadius: "20px" }}
               />
               <ul className="list-unstyled d-none d-xl-block">
@@ -100,16 +100,16 @@ export default function HeroFourteen() {
                   style={{ marginLeft: "98px", marginBottom: "183px" }}
                 >
                   <img
-                    src="/digital-marketing/hero-shape-2_2.png"
-                    alt="shape"
+                    src="/hero-shape-2_2.png"
+                    alt="hero-shape-2_2"
                     style={{ borderRadius: "15px" }}
                   />
                 </li>
                 <li>
-                  <img src="/digital-marketing/hero-shape-3.png" alt="shape" />
+                  <img src="/hero-shape-3.png" alt="hero-shape-3" />
                 </li>
                 <li>
-                  <img src="/digital-marketing/hero-shape-4.png" alt="shape" />
+                  <img src="/hero-shape-4.png" alt="hero-shape-4" />
                 </li>
               </ul>
             </div>
