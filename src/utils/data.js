@@ -572,11 +572,11 @@ const navCompanyPage = [
     icon: <FaLaptopCode />,
     href: "request-demo",
   },
-  {
-    title: "User Login",
-    icon: <BiLogIn />,
-    href: "login",
-  },
+  // {
+  //   title: "User Login",
+  //   icon: <BiLogIn />,
+  //   href: "login",
+  // },
   {
     title: "User SignUp",
     icon: <BiUser />,
