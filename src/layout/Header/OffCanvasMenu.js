@@ -77,13 +77,13 @@ const OffCanvasMenu = () => {
         </li>
       </ul>
       <div className="action-btns mt-4 ps-3">
-        <span data-bs-dismiss="offcanvas" aria-label="Close">
+        {/* <span data-bs-dismiss="offcanvas" aria-label="Close">
           <Link href="/login" >
             <div className="btn btn-outline-primary text-decoration-none me-2">
               Sign In
             </div>
           </Link>
-        </span>
+        </span> */}
         <span data-bs-dismiss="offcanvas" aria-label="Close">
           <Link href="/contact-us" >
             <div className="btn btn-primary">Contact Us</div>
