@@ -90,8 +90,8 @@ export default function HeroFourteen() {
               <ul className="list-unstyled d-none d-xl-block">
                 <li>
                   <img
-                    src="/digital-marketing/hero-shape-1.png"
-                    alt="shape"
+                    src="/innoura-banner/hero-shape-1.png"
+                    alt="hero-shape-1"
                     className=""
                   />
                 </li>
