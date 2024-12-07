@@ -8,11 +8,11 @@ import styles from "./style.module.css";
 
 const Customer = ({ gray }) => {
   const logos = [
-    "/clients/4370_Health.png",
+    "/3470-health.png",
     "/clients/microsoft.png",
-    "/clients/western_digital.png",
-    "/clients/Encipher.png",
-    "/clients/Alpine.png",
+    "/western-digital.png",
+    "/encipher-health.png",
+    "/Alpine.png",
     "/clients/healthmedpro.png",
     // "/clients/4370_Health.png",
     // "/clients/microsoft.png",
