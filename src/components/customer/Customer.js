@@ -13,7 +13,7 @@ const Customer = ({ gray }) => {
     "/clients/western_digital.png",
     "/clients/Encipher.png",
     "/clients/Alpine.png",
-    "/clients/247_Health.png",
+    "/clients/healthmedpro.png",
     // "/clients/4370_Health.png",
     // "/clients/microsoft.png",
   ];
