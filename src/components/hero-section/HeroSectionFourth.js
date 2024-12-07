@@ -29,8 +29,8 @@ const HeroSectionFourth = () => {
               <div className="hero-screen-wrap">
                 <div className="mac-screen">
                   <img
-                    src="/screen/testflexi-website.png"
-                    alt="hero"
+                    src="/home/testflexi.png"
+                    alt="testflexi"
                     className="position-relative img-fluid rounded-custom"
                   />
                 </div>

@@ -119,8 +119,8 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <img
-                        src="/screen/testflexi-website.png"
-                        alt="testflexi-website"
+                        src="/home/testflexi.png"
+                        alt="testflexi"
                         className={`${styles.imgBorderRadius} img-fluid mt-4 mt-lg-0 mt-xl-0`}
                       />
                     </div>

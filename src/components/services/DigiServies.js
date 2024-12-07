@@ -20,7 +20,7 @@ export default function DigiSerives() {
         <div className="col-lg-4 col-md-6 mb-4">
           <div className="digi-service-single">
             <img
-              src="/service/manageStage.png"
+              src="/services/managed-stage.png"
               alt="manage-stage"
               style={{ width: "20%" }}
             />
