@@ -9,13 +9,14 @@ import styles from "./style.module.css";
 const Customer = ({ gray }) => {
   const logos = [
     "/3470-health.png",
-    "/clients/microsoft.png",
+    "/microsoft.png",
     "/western-digital.png",
     "/encipher-health.png",
-    "/Alpine.png",
-    "/clients/healthmedpro.png",
-    // "/clients/4370_Health.png",
-    // "/clients/microsoft.png",
+    "/alpineprohealth.png",
+    "/247healthmedpro.png",
+    "/mind-bridge.png",
+    "/dew-software.png",
+    
   ];
   return (
     <>
@@ -99,44 +100,45 @@ const Customer = ({ gray }) => {
         </div>
       ) : (
         <div className={`${styles.customerSection} pb-100`}>
-           <br />
-      <div className="container">
-        <div className="row justify-content-center">
-          <div className="col-lg-12 col-12 mt-5">
-          <h2 style={{ textAlign: "center" }}>
-                Our <span style={{ color: "#fd035a" }}>Trusted</span> Partners</h2>
-                
-            <Swiper
-              modules={[Autoplay]}
-              autoplay={{
-                delay: 0, 
-                disableOnInteraction: false,
-              }}
-              speed={5000} 
-              loop
-              spaceBetween={30} 
-              slidesPerView={4} 
-              allowTouchMove={false} 
-              className={styles.swiperWrapper}
-            >
-              {logos.map((logo, index) => (
-                <SwiperSlide key={index}>
-                  <div className={styles.swiperSlide}>
-                    <img
-                      src={logo}
-                      alt={`client logo ${index + 1}`}
-                      className={`img-fluid ${
-                        gray ? styles.customerLogoGray : styles.customerLogo
-                      }`}
-                    />
-                  </div>
-                </SwiperSlide>
-              ))}
-            </Swiper>
+          <br />
+          <div className="container">
+            <div className="row justify-content-center">
+              <div className="col-lg-12 col-12 mt-5">
+                <h2 style={{ textAlign: "center" }}>
+                  Our <span style={{ color: "#fd035a" }}>Trusted</span> Partners
+                </h2>
+
+                <Swiper
+                  modules={[Autoplay]}
+                  autoplay={{
+                    delay: 0,
+                    disableOnInteraction: false,
+                  }}
+                  speed={5000}
+                  loop
+                  spaceBetween={30}
+                  slidesPerView={4}
+                  allowTouchMove={false}
+                  className={styles.swiperWrapper}
+                >
+                  {logos.map((logo, index) => (
+                    <SwiperSlide key={index}>
+                      <div className={styles.swiperSlide}>
+                        <img
+                          src={logo}
+                          alt={`client logo ${index + 1}`}
+                          className={`img-fluid ${
+                            gray ? styles.customerLogoGray : styles.customerLogo
+                          }`}
+                        />
+                      </div>
+                    </SwiperSlide>
+                  ))}
+                </Swiper>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
       )}
     </>
   );

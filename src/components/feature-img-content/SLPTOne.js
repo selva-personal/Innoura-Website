@@ -1,28 +1,20 @@
 import Link from "next/link";
 import React from "react";
 import SectionTitle from "@components/common/SectionTitle";
-
+import styles from "./style.module.css";
 export default function SLPTOne() {
   return (
     <section className="payment-feature-img pt-80">
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-5 order-lg-1 order-2 text-center text-lg-start">
-          <br />
+            <br />
             <SectionTitle
-              subtitle=""
               title={
                 <span>
-                  <span
-                    style={{
-                      color: "#fff",
-                      background: "#076b81",
-                      fontSize: "24px",
-                      padding: "11px 24px",
-                      borderRadius: "50px",
-                    }}
-                  >
-                    SLPT
+                  <span className={`${styles.badge} ${styles.gradientBadge}`}>
+                    <span className={styles.shineEffect} />
+                    <span>{"SLPT"}</span>
                   </span>
                 </span>
               }

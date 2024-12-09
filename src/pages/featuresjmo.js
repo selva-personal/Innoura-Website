@@ -37,7 +37,7 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-primary  iconspaceright">                          
-                          <img src="/gc-luning-insights.png" alt="gc-luning-insights" style={{width:"46%" }}  />
+                          <img src="/gc-tuning-insights.png" alt="gc-tuning-insights" style={{width:"46%" }}  />
                        </div>
                         <div className="featureicon"> GC Tuning Insights </div>
                       </div>
