@@ -1,6 +1,6 @@
 import Link from "next/link";
 import React from "react";
-import SectionTitle from "@components/common/SectionTitle";
+// import SectionTitle from "@components/common/SectionTitle";
 
 export default function ContinuousProfilingThree() {
   return (
@@ -24,7 +24,7 @@ export default function ContinuousProfilingThree() {
           <div className="col-12 col-lg-5 text-center text-lg-start mb-5 mb-lg-0 order-2 order-lg-1">
             <div className="payment-feature-img-left">
               <br />
-              <SectionTitle
+              {/* <SectionTitle
                 subtitle=""
                 title={
                   <span>
@@ -42,7 +42,10 @@ export default function ContinuousProfilingThree() {
                     </span>
                   </span>
                 }
-              />
+              /> */}
+              <h2 style={{ color: "#FD035A", fontWeight: "700" }}>
+                Continous Profiling
+              </h2>
               <h3 className="mb-4 fs-2">
                 Optimize applications with real-time performance data
               </h3>

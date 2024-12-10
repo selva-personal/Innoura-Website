@@ -1,6 +1,6 @@
 import Link from "next/link";
 import React from "react";
-import SectionTitle from "@components/common/SectionTitle";
+// import SectionTitle from "@components/common/SectionTitle";
 
 export default function JMOTwo() {
   return (
@@ -19,7 +19,7 @@ export default function JMOTwo() {
           </div>
           <div className="col-12 col-md-6 col-lg-5 order-2 order-md-2 text-center text-md-start">
             <div className="payment-feature-img-left">
-              <SectionTitle
+              {/* <SectionTitle
                 subtitle=""
                 title={
                   <span>
@@ -37,7 +37,8 @@ export default function JMOTwo() {
                     </span>
                   </span>
                 }
-              />
+              /> */}
+              <h2 style={{ color: "#FD035A", fontWeight: "700" }}>JMO</h2>
               <h3 className="mb-3 fs-4 fs-md-3 fs-lg-2">
                 Advanced Memory Management Using AI-GC Analyzer
               </h3>
