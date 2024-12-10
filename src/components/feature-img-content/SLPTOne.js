@@ -1,6 +1,6 @@
 import Link from "next/link";
 import React from "react";
-import SectionTitle from "@components/common/SectionTitle";
+// import SectionTitle from "@components/common/SectionTitle";
 // import styles from "./style.module.css";
 export default function SLPTOne() {
   return (
@@ -9,7 +9,7 @@ export default function SLPTOne() {
         <div className="row align-items-center">
           <div className="col-lg-5 order-lg-1 order-2 text-center text-lg-start">
             <br />
-            <SectionTitle
+            {/* <SectionTitle
               title={
                 <span>
                   <span
@@ -24,14 +24,9 @@ export default function SLPTOne() {
                     SLPT
                   </span>
                 </span>
-                // <span>
-                //   <span className={`${styles.badge} ${styles.gradientBadge}`}>
-                //     <span className={styles.shineEffect} />
-                //     <span>{"SLPT"}</span>
-                //   </span>
-                // </span>
               }
-            />
+            /> */}
+                <h2 style={{color:"#FD035A",fontWeight:"700"}}>SLPT</h2>
             <div className="payment-feature-img-left mb-5 mb-lg-0">
               <h3 className="mb-4 fs-2">
                 Advanced Solutions for Continuous Performance Testing

@@ -42,24 +42,19 @@ const HeroSectionFourth = () => {
           <div className="col-xl-5 col-lg-5 order-2 order-md-2 order-lg-2">
             <div className="hero-content-wrap mt-5 text-center text-xl-start text-lg-start">
               <div className="col-lg-12 col-md-12">
-                <SectionTitle
+                {/* <SectionTitle
                   subtitle=""
                   title={
                     <span>
-                      <span
-                        style={{
-                          color: "#fff",
-                          background: "#076b81",
-                          fontSize: "24px",
-                          padding: "11px 24px",
-                          borderRadius: "50px",
-                        }}
-                      >
-                        TestFlexi
+                      <span>
+                        <span className={`${styles.customDesign} `}>
+                          TestFlexi
+                        </span>
                       </span>
                     </span>
                   }
-                />
+                /> */}
+                <h2 style={{color:"#FD035A",fontWeight:"700"}}>TestFlexi</h2>
               </div>
               <h3 className="mb-4 fs-2">
                 Your Customizable Managed Staging Environment
