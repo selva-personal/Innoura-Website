@@ -1,7 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import SectionTitle from "@components/common/SectionTitle";
-import styles from "./style.module.css";
+// import styles from "./style.module.css";
 export default function SLPTOne() {
   return (
     <section className="payment-feature-img pt-80">
@@ -12,11 +12,24 @@ export default function SLPTOne() {
             <SectionTitle
               title={
                 <span>
-                  <span className={`${styles.badge} ${styles.gradientBadge}`}>
-                    <span className={styles.shineEffect} />
-                    <span>{"SLPT"}</span>
+                  <span
+                    style={{
+                      color: "#fff",
+                      background: "#076b81",
+                      fontSize: "24px",
+                      padding: "11px 24px",
+                      borderRadius: "50px",
+                    }}
+                  >
+                    SLPT
                   </span>
                 </span>
+                // <span>
+                //   <span className={`${styles.badge} ${styles.gradientBadge}`}>
+                //     <span className={styles.shineEffect} />
+                //     <span>{"SLPT"}</span>
+                //   </span>
+                // </span>
               }
             />
             <div className="payment-feature-img-left mb-5 mb-lg-0">
@@ -29,7 +42,7 @@ export default function SLPTOne() {
                 Platform, run scalable tests effortlessly with expert guidance
                 for seamless operations and improved application quality.
               </p>
-              <div className="col-12 text-center mt-4">
+              <div className="col-12 mt-4">
                 <Link href="/shift-left-perf-testing">
                   <div className="btn rounded-pill bg-orange me-3">
                     Get Started
