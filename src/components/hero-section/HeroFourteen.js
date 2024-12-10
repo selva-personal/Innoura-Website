@@ -100,8 +100,8 @@ export default function HeroFourteen() {
                   style={{ marginLeft: "98px", marginBottom: "183px" }}
                 >
                   <img
-                    src="/hero-shape-2_2.png"
-                    alt="hero-shape-2_2"
+                    src="/hero-shape-2-2.png"
+                    alt="hero-shape-2-2"
                     style={{ borderRadius: "15px" }}
                   />
                 </li>
