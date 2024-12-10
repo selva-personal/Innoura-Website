@@ -32,8 +32,8 @@ const CoreFeatures = () => {
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
                   className={`${styles.zoomImage}`}
-                  src="/service/capacity-planninf-features_2.png"
-                  alt="icons"
+                  src="/capacity-planning-features-2.png"
+                  alt="capacity-planning-features-2"
                   style={{ width: "70%" }}
                 />
               </div>
@@ -60,8 +60,8 @@ const CoreFeatures = () => {
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
                   className={`${styles.zoomImage}`}
-                  src="/service/load_testing.png"
-                  alt="icons"
+                  src="/load-testing.png"
+                  alt="load-testing"
                   style={{ width: "70%" }}
                 />
               </div>
@@ -116,8 +116,8 @@ const CoreFeatures = () => {
                 {/* <RiStackLine className="text-white fa-2x" /> */}
                 <img
                   className={`${styles.zoomImage}`}
-                  src="/service/performance-optimization-features_2.png"
-                  alt="icons"
+                  src="/performance-optimization-features-2.png"
+                  alt="performance-optimization-features-2"
                   style={{ width: "70%" }}
                 />
               </div>

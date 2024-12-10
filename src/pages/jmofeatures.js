@@ -23,7 +23,7 @@ const JmoThree = () => {
               <div className="why-choose-content">
                 <div className="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
                   <span className="fas text-white">
-                    <img src="/jmo/log-analy.png" alt="log-analy" />
+                    <img src="/jmo/log-analyser.png" alt="log-analyser" />
                   </span>
                 </div>
                 <h2>Automated GC Log Analysis</h2>
