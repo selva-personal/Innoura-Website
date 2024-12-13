@@ -14,7 +14,7 @@ const HeroSectionFourth = () => {
         <SectionTitle
           subtitle=""
           title={
-            <span>
+            <span className="" style={{ fontSize: "45px" }}>
               Explore Our{" "}
               <span style={{ color: "#fd035a" }}>Advanced Solutions</span>
             </span>
@@ -66,7 +66,9 @@ const HeroSectionFourth = () => {
                 </h3>
               </div>
               <h4 className="mb-4 fs-2">
-                Your Customizable Managed Staging Environment
+                <span className="" style={{ fontSize: "30px" }}>
+                  Your Customizable Managed Staging Environment
+                </span>
               </h4>
               <p className="mb-4">
                 {`Efficient testing is essential for delivering high-quality software. Leverage an on-demand staging environment that is customizable and isolated, promoting enhanced collaboration among teams while seamlessly integrating with CI/CD pipelines for streamlined development workflows.`}

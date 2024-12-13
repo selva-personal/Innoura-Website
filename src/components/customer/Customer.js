@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import {  Autoplay } from "swiper";
+import { Autoplay } from "swiper";
 import "swiper/css";
 import "swiper/css/navigation";
 import styles from "./style.module.css";
@@ -16,7 +16,6 @@ const Customer = ({ gray }) => {
     "/247healthmedpro.png",
     "/mind-bridge.png",
     "/dew-software.png",
-    
   ];
   return (
     <>
@@ -104,7 +103,7 @@ const Customer = ({ gray }) => {
           <div className="container">
             <div className="row justify-content-center">
               <div className="col-lg-12 col-12 mt-5">
-                <h2 style={{ textAlign: "center" }}>
+                <h2 style={{ textAlign: "center", fontSize: "45px" }}>
                   Our <span style={{ color: "#fd035a" }}>Trusted</span> Partners
                 </h2>
 

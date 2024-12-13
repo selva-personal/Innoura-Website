@@ -38,7 +38,9 @@ export default function SLPTOne() {
             </h3>
             <div className="payment-feature-img-left mb-5 mb-lg-0">
               <h4 className="mb-4 fs-2">
-                Advanced Solutions for Continuous Performance Testing
+                <span className="" style={{ fontSize: "30px" }}>
+                  Advanced Solutions for Continuous Performance Testing
+                </span>
               </h4>
               <p className="mb-4">
                 Enhance app performance and user experience while minimizing
