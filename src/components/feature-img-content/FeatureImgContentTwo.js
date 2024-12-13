@@ -4,7 +4,7 @@ import { FaBezierCurve, FaCheckCircle } from "react-icons/fa";
 import { FiTruck } from "react-icons/fi";
 import { GrResources } from "react-icons/gr";
 import { RiNodeTree } from "react-icons/ri";
-import { BiBarChartAlt } from "react-icons/bi"; 
+import { BiBarChartAlt } from "react-icons/bi";
 import { FaRegThumbsUp } from "react-icons/fa";
 
 const FeatureImgContentTwo = ({ bgWhite }) => {
@@ -68,9 +68,11 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
             </div>
           </div> */}
           <div className="col-lg-6 col-md-12 order-0 order-lg-1">
-          <h4 className="h5 text-primary mt-5">Our Values</h4>
-          <h2>The Core Values that Drive Everything</h2>
-          <br />
+            <h4 className="h5 text-primary mt-5">Our Values</h4>
+            <h2 style={{ fontSize: "45px" }}>
+              The Core Values that Drive Everything
+            </h2>
+            <br />
             <ul
               className="work-process-list list-unstyled"
               style={{ height: "646px", overflowX: "auto" }}
@@ -78,7 +80,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
               <li className="d-flex align-items-start mb-4">
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-2x">
-                    <RiNodeTree style={{color:"red", fontSize:"32px"}}/>
+                    <RiNodeTree style={{ color: "red", fontSize: "32px" }} />
                   </i>
                 </div>
                 <div className="icon-content">
@@ -95,7 +97,9 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-3x">
                     {" "}
-                    <FaBezierCurve  style={{color:"blue", fontSize:"32px"}}/>
+                    <FaBezierCurve
+                      style={{ color: "blue", fontSize: "32px" }}
+                    />
                   </i>
                 </div>
                 <div className="icon-content">
@@ -114,7 +118,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
               <li className="d-flex align-items-start mb-4">
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-2x">
-                    <GrResources style={{color:"green", fontSize:"32px"}}/>
+                    <GrResources style={{ color: "green", fontSize: "32px" }} />
                   </i>
                 </div>
                 <div className="icon-content">
@@ -132,7 +136,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-2x">
                     {" "}
-                    <FiTruck style={{color:"purple", fontSize:"32px"}}/>
+                    <FiTruck style={{ color: "purple", fontSize: "32px" }} />
                   </i>
                 </div>
                 <div className="icon-content">
@@ -150,7 +154,9 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-2x">
                     {" "}
-                    <FaRegThumbsUp style={{color:"#00eaff", fontSize:"32px"}}/>
+                    <FaRegThumbsUp
+                      style={{ color: "#00eaff", fontSize: "32px" }}
+                    />
                   </i>
                 </div>
                 <div className="icon-content">
@@ -167,7 +173,9 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <div className="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
                   <i className="far fa-2x">
                     {" "}
-                    <BiBarChartAlt style={{color:"#ff00ff" , fontSize:"32px"}}/>
+                    <BiBarChartAlt
+                      style={{ color: "#ff00ff", fontSize: "32px" }}
+                    />
                   </i>
                 </div>
                 <div className="icon-content">

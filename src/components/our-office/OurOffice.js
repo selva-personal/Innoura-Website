@@ -7,8 +7,8 @@ const OurOffice = () => {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-12">
             <div className="section-heading text-center">
-              <h4 className="h5 text-primary">Our Office</h4>
-              <h2>Located Around the World</h2>
+              <h5 className="h5 text-primary">Our Office</h5>
+              <h2 style={{ fontSize: "45px" }}>Located Around the World</h2>
               <p>
                 Dynamically technically sound technologies with parallel task
                 convergence quality vectors through excellent relationships.{" "}
@@ -33,8 +33,8 @@ const OurOffice = () => {
                 <div className="office-info">
                   <h5>Singapore</h5>
                   <address>
-                  3 Shenton Way, #09-07 <br /> Shenton House, <br />
-                  Singapore 068805
+                    3 Shenton Way, #09-07 <br /> Shenton House, <br />
+                    Singapore 068805
                   </address>
                 </div>
               </div>

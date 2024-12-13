@@ -14,8 +14,10 @@ const OurStory = () => {
         <div className="row justify-content-between">
           <div className="col-lg-6 col-md-12 order-lg-0">
             <div className="section-heading sticky-sidebar">
-              <h4 className="h5 text-primary">Our Vision</h4>
-              <h2>Innovative AI Quality Solutions</h2>
+              <h5 className="h5 text-primary">Our Vision</h5>
+              <h2 className="fs-1" style={{ fontSize: "45px" }}>
+                Innovative AI Quality Solutions
+              </h2>
               <p>
                 To be the leading global provider of innovative, cost-effective
                 software quality solutions, leveraging AI technology to drive
@@ -35,7 +37,7 @@ const OurStory = () => {
               <h4 className="h5 text-primary" style={{ marginTop: "20px" }}>
                 Our Mission
               </h4>
-              <h2>Revolutionizing Software Quality with AI</h2>
+              <h2 className="fs-1">Revolutionizing Software Quality with AI</h2>
               <p>
                 To revolutionize the software quality assurance industry through
                 innovative, AI-driven, cost-effective solutions, early and
