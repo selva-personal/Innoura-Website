@@ -33,7 +33,7 @@ export default function DigiBlog() {
             <SectionTitle
               subtitle=""
               title={
-                <span>
+                <span className="" style={{ fontSize: "45px" }}>
                   Check Our Latest{" "}
                   <span style={{ color: "#fd035a" }}>Blogs</span>
                 </span>
@@ -59,11 +59,13 @@ export default function DigiBlog() {
                     </span>
                     <Link href="/performance-testing-techniques-for-high-quality-software-solutions">
                       <h4 className={`${styles.hoverLink}`}>
-                      Performance Testing Techniques for High-Quality Software Solutions
+                        Performance Testing Techniques for High-Quality Software
+                        Solutions
                       </h4>
                     </Link>
                     <p>
-                    In software development, ensuring top performance is essential. Continuous profiling provides insights.
+                      In software development, ensuring top performance is
+                      essential. Continuous profiling provides insights.
                     </p>
                     {/* move arrow */}
                     <Link href="/performance-testing-techniques-for-high-quality-software-solutions">
@@ -98,11 +100,14 @@ export default function DigiBlog() {
                     </span>
                     <Link href="/optimizing-java-performance-through-effective-gc-log-analysis">
                       <h4 className={`${styles.hoverLink}`}>
-                      Optimizing Java Performance Through Effective GC Log Analysis
+                        Optimizing Java Performance Through Effective GC Log
+                        Analysis
                       </h4>
                     </Link>
                     <p>
-                    Discover how memory reclamation in Java enhances application performance through effective log monitoring and analysis tools.
+                      Discover how memory reclamation in Java enhances
+                      application performance through effective log monitoring
+                      and analysis tools.
                     </p>
                     <Link href="/optimizing-java-performance-through-effective-gc-log-analysis">
                       <div className="read-more-link text-decoration-none">
@@ -136,12 +141,15 @@ export default function DigiBlog() {
                       <i className="fal fa-calendar-minus me-2"></i>28 Apr, 2024
                     </span>
                     <Link href="/enhancing-application-efficiency-through-continuous-profiling">
-                      <h4 className={`${styles.hoverLink}`} >
-                      Enhancing Application Efficiency Through Continuous Profiling
+                      <h4 className={`${styles.hoverLink}`}>
+                        Enhancing Application Efficiency Through Continuous
+                        Profiling
                       </h4>
                     </Link>
                     <p>
-                    In software development, high-performance apps are crucial. Stress testing uncovers weaknesses, enhancing overall performance.
+                      In software development, high-performance apps are
+                      crucial. Stress testing uncovers weaknesses, enhancing
+                      overall performance.
                     </p>
                     <Link href="/enhancing-application-efficiency-through-continuous-profiling">
                       <div className="read-more-link text-decoration-none">

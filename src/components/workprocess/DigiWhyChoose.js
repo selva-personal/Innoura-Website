@@ -126,7 +126,7 @@ export default function DigiWhyChoose() {
                 <span className="span-arrow">Why Choose Us</span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div> */}
-              <h2>
+              <h2 className="" style={{ fontSize: "45px" }}>
                 Why <span style={{ color: "rgb(253, 3, 90)" }}>Working</span>{" "}
                 With Us?
               </h2>

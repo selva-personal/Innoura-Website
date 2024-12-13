@@ -54,7 +54,9 @@ export default function ContinuousProfilingThree() {
                 Continous Profiling
               </h3>
               <h4 className="mb-4 fs-2">
-                Optimize applications with real-time performance data
+                <span className="" style={{ fontSize: "30px" }}>
+                  Optimize applications with real-time performance data
+                </span>
               </h4>
               <p className="mb-4">
                 {`Enhance app performance with Innoura's Continuous Profiling,
