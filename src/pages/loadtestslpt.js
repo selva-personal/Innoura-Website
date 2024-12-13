@@ -145,7 +145,7 @@ const LoadTestSlpt = () => {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6">
             <div className="text-center">
-              <h2 style={{ marginTop: "40px" }}>
+              <h2 style={{ marginTop: "40px", fontSize: "45px" }}>
                 Why SLPT <span style={{ color: "#fd035a" }}>Load Test</span>?
               </h2>
               <p style={{ marginBottom: "60px" }}>
@@ -233,9 +233,16 @@ const LoadTestSlpt = () => {
                         </div>
                         <div className="col-md-6">
                           <div className="tab-right-content">
-                            <h2 className="headingfont2">{item.label}</h2>
-                            {/* <h1 className="headingfont">{item.header}</h1> */}
-                            <h3 className="headingfont3">{item.subHeader}</h3>
+                            <h3 className="headingfont2 fs-2">
+                              <span style={{ fontWeight: "700" }}>
+                                {item.label}
+                              </span>
+                            </h3>
+                            <h4 className="headingfont3">
+                              <span style={{ fontSize: "20px" }}>
+                                {item.subHeader}
+                              </span>
+                            </h4>
                             {item.description}
                             <ul className="list-unstyled">
                               {item.features.map((feature, index) => (

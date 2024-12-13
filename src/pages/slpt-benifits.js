@@ -1,7 +1,6 @@
 import React from "react";
 import styles from "./style.module.css";
 
-
 export default function SlptBenifitsSeconds() {
   return (
     <section className="digi-services pb-60">
@@ -14,7 +13,10 @@ export default function SlptBenifitsSeconds() {
                 {/* <img src="/arro-right.svg" alt="arrow" /> */}
               </div>
               <h2>
-                <span className="" style={{ color: "#fd035a" }}>
+                <span
+                  className=""
+                  style={{ color: "#fd035a", fontSize: "45px" }}
+                >
                   {" "}
                   Benefits
                 </span>{" "}
@@ -25,7 +27,7 @@ export default function SlptBenifitsSeconds() {
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6 col-xl-3">
-            <div className={`digi-service-single mb-4 mb-xl-0 cardIcon`} >
+            <div className={`digi-service-single mb-4 mb-xl-0 cardIcon`}>
               <img
                 src="/slpt/identify-bottlenecks.png"
                 alt="identify-bottlenecks"
