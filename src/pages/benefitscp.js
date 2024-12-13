@@ -17,7 +17,7 @@ export default function BenifitsContProfiling() {
           <div className="row  align-items-center">
             <div className="col-lg-5 col-md-8">
               <div className="section-title mb-5 mb-lg-0">
-                <h2 className="text-white mb-4">
+                <h2 className="text-white mb-4" style={{ fontSize: "45px" }}>
                   Why Choose Innoura for Continuous Profiling?
                 </h2>
                 <p className="m-0 text-off-white">

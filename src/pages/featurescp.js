@@ -6,7 +6,6 @@ import SectionTitle from "../components/common/SectionTitle";
 import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
 import style from "./style.module.css"; // Import your CSS module
 
-
 const FeaturesContProfiling = () => {
   const [currentFeature, setCurrentFeature] = useState(1);
 
@@ -23,9 +22,7 @@ const FeaturesContProfiling = () => {
   };
 
   return (
-    <section
-      className="feature-section two-bg-dark-light ptb-120 featuresbottomremove"
-    >
+    <section className="feature-section two-bg-dark-light ptb-120 featuresbottomremove">
       <div className="container">
         <div className="row align-items-center justify-content-between">
           <div className="col-lg-6 col-md-6">
@@ -39,29 +36,47 @@ const FeaturesContProfiling = () => {
             </div>
           </div>
           <div className="col-lg-5 col-md-6">
-            <div className="digi-nav-control" style={{marginRight:"100px"}}>
+            <div className="digi-nav-control" style={{ marginRight: "100px" }}>
               <span
-                 className={`swiper-button-prev shadow-sm ${style.swiperButtonPrev} ${currentFeature === 1 ? style.disabled : ""}`}
+                className={`swiper-button-prev shadow-sm ${
+                  style.swiperButtonPrev
+                } ${currentFeature === 1 ? style.disabled : ""}`}
                 onClick={handlePrevClick}
               >
-                 <i className={`arrow-left ${style.arrowIcon}`}>
-                 <FiArrowLeft className={currentFeature === 1 ? style.disabledIcon : ""} />
+                <i className={`arrow-left ${style.arrowIcon}`}>
+                  <FiArrowLeft
+                    className={currentFeature === 1 ? style.disabledIcon : ""}
+                  />
                 </i>
               </span>
               <span
-                className={`swiper-button-next shadow-sm ${style.swiperButtonNext} ${currentFeature === 3 ? style.disabled : ""}`}
+                className={`swiper-button-next shadow-sm ${
+                  style.swiperButtonNext
+                } ${currentFeature === 3 ? style.disabled : ""}`}
                 onClick={handleNextClick}
               >
-               <i className={` ${style.arrowIcon}`}>
-                  <FiArrowRight className={currentFeature === 3 ? style.disabledIcon : ""} />
+                <i className={` ${style.arrowIcon}`}>
+                  <FiArrowRight
+                    className={currentFeature === 3 ? style.disabledIcon : ""}
+                  />
                 </i>
               </span>
             </div>
             {currentFeature === 1 && (
-              <div className="feature-content-wrap" style={{ marginTop: "50px" }}>
+              <div
+                className="feature-content-wrap"
+                style={{ marginTop: "50px" }}
+              >
                 <SectionTitle
                   subtitle="Comprehensive Profiling Solutions"
-                  title="Maximize performance with comprehensive real-time data insights"
+                  title={
+                    <>
+                      <span style={{ fontSize: "45px" }}>
+                        Maximize performance with comprehensive real-time data
+                        insights
+                      </span>
+                    </>
+                  }
                   description="Explore CPU metrics, optimize compute-heavy processes, address memory leaks, refine I/O operations, boost performance"
                   leftAlign
                 />
@@ -69,7 +84,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/cpu-utilization.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/cpu-utilization.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -83,7 +102,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/memory-allocation.png" alt="icons" style={{ width: "70%", height: "100%" }} />
+                        <img
+                          src="/cont-profile/memory-allocation.png"
+                          alt="icons"
+                          style={{ width: "70%", height: "100%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -97,7 +120,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/io-operations.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/io-operations.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -111,7 +138,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/real-time.png" alt="icons" style={{ width: "70%", height: "70%" }} />
+                        <img
+                          src="/cont-profile/real-time.png"
+                          alt="icons"
+                          style={{ width: "70%", height: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -126,10 +157,20 @@ const FeaturesContProfiling = () => {
               </div>
             )}
             {currentFeature === 2 && (
-              <div className="feature-content-wrap" style={{ marginTop: "50px" }}>
+              <div
+                className="feature-content-wrap"
+                style={{ marginTop: "50px" }}
+              >
                 <SectionTitle
                   subtitle="Data Visualization"
-                  title="Interactive visualizations reveal resource-intensive operations and performance metrics"
+                  title={
+                    <>
+                      <span style={{ fontSize: "40px" }}>
+                        Interactive visualizations reveal resource-intensive
+                        operations and performance metrics
+                      </span>
+                    </>
+                  }
                   description="Visualize profiling data, uncovering resource-intensive operations and performance metrics, and interact for deeper understanding"
                   leftAlign
                 />
@@ -137,7 +178,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/Flame-Graphs.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/Flame-Graphs.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -151,7 +196,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/Interactivedashboards.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/Interactivedashboards.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -166,7 +215,10 @@ const FeaturesContProfiling = () => {
               </div>
             )}
             {currentFeature === 3 && (
-              <div className="feature-content-wrap" style={{ marginTop: "50px" }}>
+              <div
+                className="feature-content-wrap"
+                style={{ marginTop: "50px" }}
+              >
                 <SectionTitle
                   subtitle="Integration and Support"
                   title="Simplify integration, expert guidance for profiling data optimization"
@@ -178,7 +230,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-primary rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/seamless-integrations.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/seamless-integrations.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">
@@ -192,7 +248,11 @@ const FeaturesContProfiling = () => {
                   <li className="d-flex align-items-start mb-4">
                     <div className="icon-box bg-danger rounded me-4">
                       <span className="fas text-white">
-                        <img src="/cont-profile/Expertsupport.png" alt="icons" style={{ width: "70%" }} />
+                        <img
+                          src="/cont-profile/Expertsupport.png"
+                          alt="icons"
+                          style={{ width: "70%" }}
+                        />
                       </span>
                     </div>
                     <div className="icon-content">

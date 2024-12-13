@@ -11,10 +11,12 @@ const OurContProfiling = () => {
                 Trusted Expertise
               </span> */}
               <div>
-                <span className="span-arrow" style={{color:"#ff3951"}}>Trusted Expertise</span>
+                <span className="span-arrow" style={{ color: "#ff3951" }}>
+                  Trusted Expertise
+                </span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div>
-              <h3 className="mk-heading lh-lg mb-3">
+              <h3 className="mk-heading lh-lg mb-3 fs-2">
                 Partner with Performance Management Experts!
               </h3>
               <p className="mb-0">

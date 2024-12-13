@@ -9,9 +9,13 @@ const FaqCP = () => {
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
               <h4 className="h5 text-primary">FAQ</h4>
-              <h2>Frequently Asked Questions</h2>
+              <h2 style={{ fontSize: "45px", whiteSpace: "nowrap" }}>
+                Frequently Asked Questions
+              </h2>
               <p>
-              Have questions? Our FAQ section provides clear answers to common inquiries, helping you understand our services and support better.{" "}
+                Have questions? Our FAQ section provides clear answers to common
+                inquiries, helping you understand our services and support
+                better.{" "}
               </p>
             </div>
           </div>
@@ -47,11 +51,14 @@ const FaqCP = () => {
               <div className="faq-item">
                 <h5>
                   <span className="h3 text-primary me-2">3.</span>
-                  How often does continuous profiling collect performance data from production systems?
+                  How often does continuous profiling collect performance data
+                  from production systems?
                 </h5>
                 <p>
                   {" "}
-                  Continuous profiling collects performance data continuously or at regular intervals, ensuring up-to-date insights into application behavior.
+                  Continuous profiling collects performance data continuously or
+                  at regular intervals, ensuring up-to-date insights into
+                  application behavior.
                 </p>
               </div>
             </div>

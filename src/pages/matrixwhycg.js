@@ -61,8 +61,12 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
     // Increment both minCount1 and maxCount1 until they reach 40% and 50% respectively
     const interval1 = setInterval(() => {
       if (minCount1 < targetMinCount1 || maxCount1 < targetMaxCount1) {
-        setMinCount1((prevMin) => Math.min(prevMin + incrementMin1, targetMinCount1)); // Increment minCount1 to 40
-        setMaxCount1((prevMax) => Math.min(prevMax + incrementMax1, targetMaxCount1)); // Increment maxCount1 to 50
+        setMinCount1((prevMin) =>
+          Math.min(prevMin + incrementMin1, targetMinCount1)
+        ); // Increment minCount1 to 40
+        setMaxCount1((prevMax) =>
+          Math.min(prevMax + incrementMax1, targetMaxCount1)
+        ); // Increment maxCount1 to 50
       } else {
         clearInterval(interval1);
       }
@@ -88,7 +92,12 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
         <div className="row justify-content-center">
           <div className="col-md-10 col-lg-6">
             <SectionTitle
-             title={<span>Our Customers Get <span style={{color:"#fd035a"}}>Results</span></span>}
+              title={
+                <span style={{ fontSize: "45px" }}>
+                  Our Customers Get{" "}
+                  <span style={{ color: "#fd035a" }}>Results</span>
+                </span>
+              }
               description="Progressively deploy market positioning catalysts for change and technically sound. Authoritatively with backward-compatible e-services."
               centerAlign
             />
@@ -102,7 +111,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
             <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
               <div className="promo-card-info mb-4">
                 <h3 className="display-5 fw-bold mb-4 text-white">
-                  {count}X {" "} +
+                  {count}X +
                 </h3>
                 <h4>Response Time Improvement</h4>
                 <p className="text-white">
@@ -132,9 +141,7 @@ const WhyMatrixContProfiling = ({ bgWhite }) => {
           <div className="col-md-6 col-lg-4 mt-4 mt-lg-0" ref={counterRef}>
             <div className="bg-dark p-5 text-center d-flex flex-column h-100 rounded-custom">
               <div className="promo-card-info mb-4">
-                <h3 className="display-5 fw-bold mb-4 text-white">
-                  {count2}%
-                </h3>
+                <h3 className="display-5 fw-bold mb-4 text-white">{count2}%</h3>
                 <h4>Enhancement in Memory Usage</h4>
                 <p className="text-white">
                   Improvement in memory consumption efficiency
