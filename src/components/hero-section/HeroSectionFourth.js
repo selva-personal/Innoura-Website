@@ -54,11 +54,20 @@ const HeroSectionFourth = () => {
                     </span>
                   }
                 /> */}
-                <h2 style={{color:"#FD035A",fontWeight:"700"}}>TestFlexi</h2>
+                <h3
+                  style={{
+                    color: "#FD035A",
+                    fontWeight: "700",
+                    fontSize: "40px",
+                    textShadow: "2px 2px 2px rgba(0, 0, 0, 0.3)",
+                  }}
+                >
+                  TestFlexi
+                </h3>
               </div>
-              <h3 className="mb-4 fs-2">
+              <h4 className="mb-4 fs-2">
                 Your Customizable Managed Staging Environment
-              </h3>
+              </h4>
               <p className="mb-4">
                 {`Efficient testing is essential for delivering high-quality software. Leverage an on-demand staging environment that is customizable and isolated, promoting enhanced collaboration among teams while seamlessly integrating with CI/CD pipelines for streamlined development workflows.`}
               </p>
