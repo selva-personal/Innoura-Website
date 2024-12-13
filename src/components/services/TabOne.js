@@ -15,8 +15,12 @@ const TabOne = ({ setService, service }) => {
         <div className="row justify-content-center align-content-center">
           <div className="col-md-10 col-lg-6">
             <div className={`${"text-center"} mt-5`}>
-              <h2>
-                <span className="text-orange">Services</span> We Offer
+              <h2 className="">
+                <span className="text-orange" style={{ fontSize: "45px" }}>
+                  {" "}
+                  Services
+                </span>{" "}
+                We Offer
               </h2>
             </div>
             <SectionTitle
@@ -61,7 +65,7 @@ const TabOne = ({ setService, service }) => {
               ))}
             </ul>
             <div className="tab-content" id="nav-tabContent">
-            {service === "Managed Stage" && (
+              {service === "Managed Stage" && (
                 <div
                   className="tab-pane fade pt-60 active show"
                   id="tab-1"
@@ -70,12 +74,22 @@ const TabOne = ({ setService, service }) => {
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
-                        <h3>TestFlexi</h3>
+                        <h3 className="">
+                          <span className="" style={{ fontSize: "30px" }}>
+                            TestFlexi
+                          </span>
+                        </h3>
                         <p>
-                        Testflexi accelerates development by enabling on-demand, dynamic staging environments, improving collaboration, and boosting deployment speed, ultimately increasing revenue.
+                          Testflexi accelerates development by enabling
+                          on-demand, dynamic staging environments, improving
+                          collaboration, and boosting deployment speed,
+                          ultimately increasing revenue.
                         </p>
                         <p>
-                        Traditional static staging environments hinder efficiency, while Testflexi provides scalable, isolated environments tailored to modern CI/CD workflows.
+                          Traditional static staging environments hinder
+                          efficiency, while Testflexi provides scalable,
+                          isolated environments tailored to modern CI/CD
+                          workflows.
                         </p>
                       </div>
                       <div className="col-lg-12 col-md-12 order-0 order-lg-1">
@@ -136,7 +150,11 @@ const TabOne = ({ setService, service }) => {
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
-                        <h3>Performance Engineering</h3>
+                        <h3>
+                          <span className="" style={{ fontSize: "30px" }}>
+                            Performance Engineering
+                          </span>
+                        </h3>
                         <p>
                           Performance Engineering involves methodically
                           designing, developing, and fine-tuning systems to meet
@@ -211,7 +229,11 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
-                        <h3>Performance Testing</h3>
+                        <h3>
+                          <span className="" style={{ fontSize: "30px" }}>
+                            Performance Testing
+                          </span>
+                        </h3>
                         <p>
                           Performance Testing is a comprehensive evaluation
                           process that scrutinizes the responsiveness,
@@ -272,7 +294,12 @@ const TabOne = ({ setService, service }) => {
                   <div className="row justify-content-center align-items-center justify-content-around">
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
-                        <h3>Chaos Engineering</h3>
+                        <h3>
+                          <span className="" style={{ fontSize: "30px" }}>
+                            Chaos Engineering
+                          </span>
+                        </h3>
+
                         <p>
                           Chaos Engineering is a practice of intentionally
                           causing system failures to uncover weaknesses and
@@ -346,7 +373,11 @@ const TabOne = ({ setService, service }) => {
                     </div>
                     <div className="col-lg-5">
                       <div className="feature-tab-info">
-                        <h3>Cyber Security</h3>
+                        <h3>
+                          <span className="" style={{ fontSize: "30px" }}>
+                            Cyber Security
+                          </span>
+                        </h3>
                         <p>
                           Cyber Security is to protect digital systems,
                           networks, and data from unauthorized access, cyber
@@ -405,7 +436,8 @@ const TabOne = ({ setService, service }) => {
           </div>
         </div>
       </div>
-      <br /><br />
+      <br />
+      <br />
     </section>
   );
 };

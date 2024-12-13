@@ -135,7 +135,7 @@ export default function ServiceFAQ() {
                 <div className="mt-5">
                 <h4 className="h5 text-primary mt-5">FAQ</h4>
                 </div>
-                <h2>Frequently Asked Questions</h2>
+                <h2><span className="" style={{fontSize:"45px",whiteSpace: "nowrap"}}>Frequently Asked Questions</span></h2>
                 <p>
                 Have questions? Our FAQ section provides clear answers to common inquiries, helping you understand our services and support better.{" "}
                 </p>
