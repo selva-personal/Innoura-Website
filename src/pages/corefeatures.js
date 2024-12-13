@@ -9,10 +9,23 @@ const CoreFeatures = () => {
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-10">
-            <br /><br />
+            <br />
+            <br />
             <SectionTitle
               classNam="text-center"
-              title="With all the Features You Need"
+              title={
+                <>
+                  <span
+                    style={{
+                      fontSize: "45px",
+                      fontWeight: "bold",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
+                    With all the Features You Need
+                  </span>
+                </>
+              }
               description="Credibly grow premier ideas rather than bricks-and-clicks strategic theme areas distributed for stand-alone web-readiness."
             />
           </div>

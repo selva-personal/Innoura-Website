@@ -18,7 +18,7 @@ export default function Features({ service }) {
         <div className="row justify-content-center">
           <div className="col-lg-6">
             <div className="text-center mb-5">
-              <h2 className="text-white mb-3">{content?.feature_title}</h2>
+              <h2 className="text-white mb-3" ><span style={{fontSize:"45px"}}>{content?.feature_title}</span></h2>
               <p className="text-off-white">{content?.feature_content}</p>
             </div>
           </div>
