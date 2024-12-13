@@ -38,10 +38,19 @@ export default function JMOTwo() {
                   </span>
                 }
               /> */}
-              <h2 style={{ color: "#FD035A", fontWeight: "700" }}>JMO</h2>
-              <h3 className="mb-3 fs-4 fs-md-3 fs-lg-2">
-                Advanced Memory Management Using AI-GC Analyzer
+              <h3
+                style={{
+                  color: "#FD035A",
+                  fontWeight: "700",
+                  fontSize: "40px",
+                  textShadow: "2px 2px 2px rgba(0, 0, 0, 0.3)",
+                }}
+              >
+                JMO
               </h3>
+              <h4 className="mb-3 fs-4 fs-md-3 fs-lg-2">
+                Advanced Memory Management Using AI-GC Analyzer
+              </h4>
               <p className="mb-4">
                 {`Optimize Java application performance effortlessly with JMO's
                 AI-driven insights and tailored heap settings. Streamline GC
