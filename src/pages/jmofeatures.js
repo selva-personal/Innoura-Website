@@ -26,7 +26,9 @@ const JmoThree = () => {
                     <img src="/jmo/log-analyser.png" alt="log-analyser" />
                   </span>
                 </div>
-                <h2>Automated GC Log Analysis</h2>
+                <h2 style={{ fontSize: "40px", whiteSpace: "nowrap" }}>
+                  Automated GC Log Analysis
+                </h2>
                 <p>
                   In today&apos;s modern landscape, Garbage Collection logs
                   continue to be scrutinized through labor-intensive manual
@@ -88,7 +90,9 @@ const JmoThree = () => {
                     <img src="/jmo/robust-jmo.png" alt="robust-jmo" />
                   </span>
                 </div>
-                <h2>Robust JMO GC Log Analyzer</h2>
+                <h2 style={{ fontSize: "40px", whiteSpace: "nowrap" }}>
+                  Robust JMO GC Log Analyzer
+                </h2>
                 <p>
                   Depending on the GC algorithm, Java version, JMO provider, and
                   memory arguments provided, the format of the GC log will vary.

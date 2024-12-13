@@ -29,7 +29,7 @@ const HighlightsJmo = () => {
                 </span>
                 <img src="/arro-right.svg" className="img-fluid" alt="arrow" />
               </div> */}
-              <h2 className="mt-3 mb-0 mk-heading">
+              <h2 className="mt-3 mb-0 mk-heading" style={{ fontSize: "45px" }}>
                 Boosting App Performance by{" "}
                 <span className="text-pink">Automated Memory Management</span>
               </h2>
@@ -104,8 +104,8 @@ const HighlightsJmo = () => {
                 <div className="col-md-10 col-lg-6">
                   <div className="section-heading text-center">
                     <h4 className="h5 text-primary">Process</h4>
-                    <h2>Implement Java GC Logs</h2>
-                    <p style={{color:"black"}}>
+                    <h2 style={{ fontSize: "40px" }}>Implement Java GC Logs</h2>
+                    <p style={{ color: "black" }}>
                       Initiate GC logging effortlessly to analyze JVM memory
                       behavior and optimize garbage collection for improved
                       application performance{" "}
@@ -122,7 +122,11 @@ const HighlightsJmo = () => {
                 >
                   <div
                     style={{
-                      background: hoveredCard === 1 || (hoveredCard === null && !hoveredCard) ? "white" : "none"
+                      background:
+                        hoveredCard === 1 ||
+                        (hoveredCard === null && !hoveredCard)
+                          ? "white"
+                          : "none",
                     }}
                     className="process-card text-center px-4 py-lg-4 py-4 rounded-custom shadow-hover mt-5 mb-lg-0 hovercolor"
                   >
@@ -140,21 +144,33 @@ const HighlightsJmo = () => {
                         1
                       </span>
                     </div>
-                    
-                    <h3 className="h3">Activate GC Logging</h3>
+
+                    <h3
+                      className="h3 fs-4"
+                      //  style={{fontSize:"30px"}}
+                    >
+                      Activate GC Logging
+                    </h3>
                     <p className={``}>
-                     <span className="" style={{color:"black", fontSize:"15px"}}>
-                      Activate GC logging by specifying the appropriate Java
-                      memory arguments: For Java versions up to 8:
-                      -XX:+PrintGCDetails -Xloggc:&lt;GC-log-file-path&gt; For
-                      Java 9 and later: -Xlog:gc*:file=&lt;gc-log-file-path&gt;
+                      <span
+                        className=""
+                        style={{ color: "black", fontSize: "15px" }}
+                      >
+                        Activate GC logging by specifying the appropriate Java
+                        memory arguments: For Java versions up to 8:
+                        -XX:+PrintGCDetails -Xloggc:&lt;GC-log-file-path&gt; For
+                        Java 9 and later:
+                        -Xlog:gc*:file=&lt;gc-log-file-path&gt;
                       </span>
                     </p>
                   </div>
                 </div>
 
                 {/* Second card with hover logic */}
-                <div className="dots-line first" style={{ marginLeft: "-24px" }}></div>
+                <div
+                  className="dots-line first"
+                  style={{ marginLeft: "-24px" }}
+                ></div>
                 <div
                   className="col-md-6 col-lg-3"
                   onMouseEnter={() => handleMouseEnter(2)}
@@ -162,24 +178,36 @@ const HighlightsJmo = () => {
                 >
                   <div
                     style={{
-                      background: hoveredCard === 2 ? "white" : "none"
+                      background: hoveredCard === 2 ? "white" : "none",
                     }}
                     className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor"
                   >
                     <div
                       className="process-icon rounded-custom p-3"
-                      style={{ border: "1px solid rgb(138 138 138)",background:"#E0F7FA" }}
+                      style={{
+                        border: "1px solid rgb(138 138 138)",
+                        background: "#E0F7FA",
+                      }}
                     >
-                      <span className="h2 mb-0 fw-bold numClr" style={{color:"black"}}>2</span>
+                      <span
+                        className="h2 mb-0 fw-bold numClr"
+                        style={{ color: "black" }}
+                      >
+                        2
+                      </span>
                     </div>
-                    <h3 className="h3">Transfer GC Logs to GCeasy</h3>
+                    <h3
+                      className="h3 fs-4"
+                      // style={{fontSize:"30px"}}
+                    >
+                      Transfer GC Logs to GCeasy
+                    </h3>
                     <p className="" style={{ marginBottom: "67px" }}>
-                    <span className="" style={{color:"black"}}>
-                      Transfer the generated GC logs to GCeasy and instantly
-                      access top-tier GC reports.
+                      <span className="" style={{ color: "black" }}>
+                        Transfer the generated GC logs to GCeasy and instantly
+                        access top-tier GC reports.
                       </span>
                     </p>
-                    
                   </div>
                 </div>
 
@@ -192,21 +220,37 @@ const HighlightsJmo = () => {
                 >
                   <div
                     style={{
-                      background: hoveredCard === 3 ? "white" : "none"
+                      background: hoveredCard === 3 ? "white" : "none",
                     }}
                     className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0 hovercolor"
                   >
                     <div
                       className="process-icon rounded-custom p-3"
-                      style={{ border: "1px solid rgb(138 138 138)", background:"#E0F7FA" }}
+                      style={{
+                        border: "1px solid rgb(138 138 138)",
+                        background: "#E0F7FA",
+                      }}
                     >
-                      <span className="h2 mb-0 fw-bold numClr" style={{color:"black"}}>3</span>
+                      <span
+                        className="h2 mb-0 fw-bold numClr"
+                        style={{ color: "black" }}
+                      >
+                        3
+                      </span>
                     </div>
-                    <h3 className="h3">Employ JMO</h3>
-                    <p className="mt-4" style={{ marginBottom: "67px",color:"gray !important" }}>
-                    <span className="" style={{color:"black"}}>
-                     For proactive analysis of numerous JVMs&apos; GC logs,
-                      utilize our JMO tool.
+                    <h3
+                      className="h3 fs-4"
+                      // style={{fontSize:"30px"}}
+                    >
+                      Employ JMO
+                    </h3>
+                    <p
+                      className="mt-4"
+                      style={{ marginBottom: "67px", color: "gray !important" }}
+                    >
+                      <span className="" style={{ color: "black" }}>
+                        For proactive analysis of numerous JVMs&apos; GC logs,
+                        utilize our JMO tool.
                       </span>
                     </p>
                   </div>

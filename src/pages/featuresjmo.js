@@ -14,7 +14,7 @@ const JmoFeatures = () => {
               /> */}
         <div className="col-lg-12">
           <div className="mk-title text-center">
-            <h2 className="mt-3 mb-0 mk-heading">
+            <h2 className="mt-3 mb-0 mk-heading" style={{ fontSize: "45px" }}>
               With all the <span className="text-pink">Features</span>
               You Need
             </h2>
@@ -36,9 +36,13 @@ const JmoFeatures = () => {
                   >
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
-                        <div className="feature-icon  pb-5 rounded-custom bg-primary  iconspaceright">                          
-                          <img src="/gc-tuning-insights.png" alt="gc-tuning-insights" style={{width:"46%" }}  />
-                       </div>
+                        <div className="feature-icon  pb-5 rounded-custom bg-primary  iconspaceright">
+                          <img
+                            src="/gc-tuning-insights.png"
+                            alt="gc-tuning-insights"
+                            style={{ width: "46%" }}
+                          />
+                        </div>
                         <div className="featureicon"> GC Tuning Insights </div>
                       </div>
                       <p>
@@ -50,7 +54,11 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
-                          <img src="/jmo/g1-garbage-support.png" alt="g1-garbage-support" style={{width:"46%" }} />
+                          <img
+                            src="/jmo/g1-garbage-support.png"
+                            alt="g1-garbage-support"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon"> G1 Garbage Support </div>
                       </div>
@@ -64,16 +72,13 @@ const JmoFeatures = () => {
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
                           <img
-                          style={{width:"46%"}}
+                            style={{ width: "46%" }}
                             src="/jmo/kernel-performance-insights.png"
                             alt="kernel-performance-insights"
                             className="fa-2x text-white"
                           />
                         </div>
-                        <div className="featureicon">
-                          {" "}
-                          Kernel Performance {" "}
-                        </div>
+                        <div className="featureicon"> Kernel Performance </div>
                       </div>
                       <p>
                         Offers deeper insights intokernel and user space
@@ -83,7 +88,11 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-dark iconspaceright">
-                          <img src="/jmo/java-memory-evaluation.png" alt="java-memory-evaluation" style={{width:"46%" }}  />
+                          <img
+                            src="/jmo/java-memory-evaluation.png"
+                            alt="java-memory-evaluation"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon">
                           Java Memory Evaluation{" "}
@@ -106,20 +115,30 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-dark iconspaceright">
-                          <img src="/jmo/java-9-logging-compatibility.png" alt="java-9-logging-compatibility" style={{width:"46%" }} />
+                          <img
+                            src="/jmo/java-9-logging-compatibility.png"
+                            alt="java-9-logging-compatibility"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon">
                           Java 9 Logging Compatibility{" "}
                         </div>
                       </div>
                       <p>
-                      Java 9 introduced modifications to GC logging, and we demonstrate exceptional proficiency in adapting to and supporting its revised format{" "}
+                        Java 9 introduced modifications to GC logging, and we
+                        demonstrate exceptional proficiency in adapting to and
+                        supporting its revised format{" "}
                       </p>
                     </li>
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-primary iconspaceright">
-                          <img src="/jmo/efficiency-monitoring-tool.png" alt="efficiency-monitoring-tool" style={{width:"46%" }} />
+                          <img
+                            src="/jmo/efficiency-monitoring-tool.png"
+                            alt="efficiency-monitoring-tool"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon">
                           Efficiency Monitoring Tool{" "}
@@ -133,7 +152,11 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-primary iconspaceright">
-                          <img src="/jmo/instant-gc-log-review.png" alt="instant-gc-log-review" style={{width:"46%" }}  />
+                          <img
+                            src="/jmo/instant-gc-log-review.png"
+                            alt="instant-gc-log-review"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon">
                           {" "}
@@ -148,7 +171,11 @@ const JmoFeatures = () => {
                     <li className="py-3">
                       <div className="feature-number  mb-2 d-flex lineboldicon">
                         <div className="feature-icon  pb-5 rounded-custom bg-danger iconspaceright">
-                          <img src="/jmo/streamlined-gc-logging.png" alt="streamlined-gc-logging" style={{width:"46%" }}  />
+                          <img
+                            src="/jmo/streamlined-gc-logging.png"
+                            alt="streamlined-gc-logging"
+                            style={{ width: "46%" }}
+                          />
                         </div>
                         <div className="featureicon">
                           Streamlined GC Logging{" "}
