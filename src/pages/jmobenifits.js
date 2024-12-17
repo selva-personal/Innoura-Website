@@ -14,7 +14,7 @@ const JmoBenifits = () => {
               classNam="text-center"
               title={
                 <>
-                  <span style={{ fontSize: "45px", whiteSpace: "nowrap" }}>
+                  <span style={{ fontSize: "40px" }}>
                     Definitive DevOps Toolbox Addition
                   </span>
                 </>

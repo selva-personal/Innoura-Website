@@ -17,9 +17,8 @@ const CoreFeatures = () => {
                 <>
                   <span
                     style={{
-                      fontSize: "45px",
+                      fontSize: "40px",
                       fontWeight: "bold",
-                      whiteSpace: "nowrap",
                     }}
                   >
                     With all the Features You Need

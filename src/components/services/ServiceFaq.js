@@ -133,11 +133,17 @@ export default function ServiceFAQ() {
               <div className="section-heading text-center">
                 <br />
                 <div className="mt-5">
-                <h4 className="h5 text-primary mt-5">FAQ</h4>
+                  <h4 className="h5 text-primary mt-5">FAQ</h4>
                 </div>
-                <h2><span className="" style={{fontSize:"45px",whiteSpace: "nowrap"}}>Frequently Asked Questions</span></h2>
+                <h2>
+                  <span className="" style={{ fontSize: "44px" }}>
+                    Frequently Asked Questions
+                  </span>
+                </h2>
                 <p>
-                Have questions? Our FAQ section provides clear answers to common inquiries, helping you understand our services and support better.{" "}
+                  Have questions? Our FAQ section provides clear answers to
+                  common inquiries, helping you understand our services and
+                  support better.{" "}
                 </p>
               </div>
             </div>
@@ -173,7 +179,8 @@ export default function ServiceFAQ() {
                 <div className="faq-item mb-5">
                   <h5>
                     <span className="h3 text-primary me-2">3.</span>
-                    What significance does performance engineering hold for a website?
+                    What significance does performance engineering hold for a
+                    website?
                   </h5>
                   <p>
                     Performance engineering is crucial for websites as it
