@@ -9,9 +9,7 @@ const FaqCP = () => {
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
               <h4 className="h5 text-primary">FAQ</h4>
-              <h2 style={{ fontSize: "45px", whiteSpace: "nowrap" }}>
-                Frequently Asked Questions
-              </h2>
+              <h2 style={{ fontSize: "44px" }}>Frequently Asked Questions</h2>
               <p>
                 Have questions? Our FAQ section provides clear answers to common
                 inquiries, helping you understand our services and support
