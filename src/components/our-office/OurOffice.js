@@ -33,8 +33,9 @@ const OurOffice = () => {
                 <div className="office-info">
                   <h5>Singapore</h5>
                   <address>
-                    3 Shenton Way, #09-07 <br /> Shenton House, <br />
-                    Singapore 068805
+                    <span>10 Anson Road,</span> <br />
+                    <span>#16-04 International Plaza,</span> <br />
+                    <span>Singapore - 079903</span>
                   </address>
                 </div>
               </div>
@@ -73,9 +74,10 @@ const OurOffice = () => {
                 <div className="office-info">
                   <h5>India</h5>
                   <address>
-                    No 11, Ground Floor,
-                    <br /> Tek Tower, OMR <br />
-                    Thoraipakkam, Chennai, TN- 600097
+                    <span>No 11, Ground Floor,</span>
+                    <br /> <span>Tek Tower,</span> OMR <br />
+                    Thoraipakkam, Chennai, <br />
+                    TN - 600097
                   </address>
                 </div>
               </div>
